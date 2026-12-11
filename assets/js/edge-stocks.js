@@ -104,3 +104,4 @@ document.querySelectorAll("[data-edge-tab]").forEach(btn=>btn.addEventListener("
  EDGE_ACTIVE_TAB=btn.dataset.edgeTab;renderEdge();
 }));
 
+loadEdge();
