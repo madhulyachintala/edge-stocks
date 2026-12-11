@@ -6,7 +6,7 @@
     "Mid Cap": "( {cash} ( 1 quarter ago net profit/reported profit after tax > 5 quarters ago net profit/reported profit after tax * 1.2 and quarterly net profit/reported profit after tax > 1 quarter ago net profit/reported profit after tax and yearly debt equity ratio < 0.5 and 31 days ago close > 20 and daily count(30, 1 where daily high = daily low) = 0 and market cap >= 30000 and market cap < 60000 ) )",
     "Large Cap": "( {cash} ( 1 quarter ago net profit/reported profit after tax > 5 quarters ago net profit/reported profit after tax * 1.2 and quarterly net profit/reported profit after tax > 1 quarter ago net profit/reported profit after tax and yearly debt equity ratio < 0.5 and 31 days ago close > 20 and daily count(30, 1 where daily high = daily low) = 0 and market cap >= 60000 and market cap <= 200000 ) )"
   },
-  "scanned_at": "2026-12-11T07:23:55+05:30",
+  "scanned_at": "2026-12-11T07:33:58+05:30",
   "scan_date": "2026-12-11",
   "total": 250.0,
   "stocks": [
@@ -28,7 +28,7 @@
         "per_chg": 1.45,
         "volume": 1223110.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "AUBANK",
@@ -48,7 +48,7 @@
         "per_chg": -1.76,
         "volume": 919107.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "AUROPHARMA",
@@ -68,7 +68,7 @@
         "per_chg": -1.83,
         "volume": 938762.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "BANKINDIA",
@@ -88,7 +88,7 @@
         "per_chg": -1.72,
         "volume": 9354222.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "BHEL",
@@ -108,7 +108,7 @@
         "per_chg": 0.13,
         "volume": 5277921.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "CANBK",
@@ -128,7 +128,7 @@
         "per_chg": -0.15,
         "volume": 29765756.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "COFORGE",
@@ -148,7 +148,7 @@
         "per_chg": -1.89,
         "volume": 2564248.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "CUPID",
@@ -168,7 +168,7 @@
         "per_chg": 0.13,
         "volume": 13283439.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ENRIN",
@@ -188,7 +188,7 @@
         "per_chg": 1.16,
         "volume": 561246.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "FEDERALBNK",
@@ -208,7 +208,7 @@
         "per_chg": -0.45,
         "volume": 5548477.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "FLUOROCHEM",
@@ -228,7 +228,7 @@
         "per_chg": -0.77,
         "volume": 145809.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "GAIL",
@@ -248,7 +248,7 @@
         "per_chg": 1.45,
         "volume": 17810394.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "GVT&D",
@@ -268,7 +268,7 @@
         "per_chg": -0.19,
         "volume": 742867.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "INDIANB",
@@ -288,7 +288,7 @@
         "per_chg": -0.2,
         "volume": 1420993.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "INDUSINDBK",
@@ -308,7 +308,7 @@
         "per_chg": -0.83,
         "volume": 2014207.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "IOB",
@@ -328,7 +328,7 @@
         "per_chg": 3.98,
         "volume": 22367308.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MAHABANK",
@@ -348,7 +348,7 @@
         "per_chg": -0.25,
         "volume": 22861594.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MANKIND",
@@ -368,7 +368,7 @@
         "per_chg": -0.87,
         "volume": 326834.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MCX",
@@ -388,7 +388,7 @@
         "per_chg": -1.13,
         "volume": 1681839.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MOTHERSON",
@@ -408,7 +408,7 @@
         "per_chg": -2.83,
         "volume": 43029379.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "NAUKRI",
@@ -428,7 +428,7 @@
         "per_chg": -1.31,
         "volume": 1192167.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "OBEROIRLTY",
@@ -448,7 +448,7 @@
         "per_chg": -1.43,
         "volume": 166942.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "PAYTM",
@@ -468,7 +468,7 @@
         "per_chg": -0.83,
         "volume": 2481985.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "PHOENIXLTD",
@@ -488,7 +488,7 @@
         "per_chg": 0.1,
         "volume": 484451.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "PNB",
@@ -508,7 +508,7 @@
         "per_chg": -1.52,
         "volume": 27408678.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "POLYCAB",
@@ -528,7 +528,7 @@
         "per_chg": -1.19,
         "volume": 386585.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "POWERINDIA",
@@ -548,7 +548,7 @@
         "per_chg": 1.45,
         "volume": 138392.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "RADICO",
@@ -568,7 +568,7 @@
         "per_chg": 1.2,
         "volume": 391689.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SONACOMS",
@@ -588,7 +588,7 @@
         "per_chg": -0.99,
         "volume": 783444.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "TATACONSUM",
@@ -608,7 +608,7 @@
         "per_chg": -1.18,
         "volume": 868457.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "UNIONBANK",
@@ -628,7 +628,7 @@
         "per_chg": 1.38,
         "volume": 13479967.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ACUTAAS",
@@ -648,7 +648,7 @@
         "per_chg": -1.68,
         "volume": 305506.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "AJANTPHARM",
@@ -668,7 +668,7 @@
         "per_chg": 1.55,
         "volume": 85125.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ASTRAL",
@@ -688,7 +688,7 @@
         "per_chg": -1.59,
         "volume": 248610.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "BDL",
@@ -708,7 +708,7 @@
         "per_chg": 0.58,
         "volume": 4078511.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "CPPLUS",
@@ -728,7 +728,7 @@
         "per_chg": -2.42,
         "volume": 307357.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "EMCURE",
@@ -748,7 +748,7 @@
         "per_chg": 0.41,
         "volume": 140267.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "FORCEMOT",
@@ -768,7 +768,7 @@
         "per_chg": 0.6,
         "volume": 119988.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "HINDCOPPER",
@@ -788,7 +788,7 @@
         "per_chg": -0.87,
         "volume": 3942629.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "HSCL",
@@ -808,7 +808,7 @@
         "per_chg": -1.15,
         "volume": 1607513.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ITCHOTELS",
@@ -828,7 +828,7 @@
         "per_chg": 1.51,
         "volume": 11980064.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "KARURVYSYA",
@@ -848,7 +848,7 @@
         "per_chg": -1.31,
         "volume": 3675587.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "KPRMILL",
@@ -868,7 +868,7 @@
         "per_chg": 0.96,
         "volume": 738467.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "LALPATHLAB",
@@ -888,7 +888,7 @@
         "per_chg": -1.59,
         "volume": 213367.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "NAVINFLUOR",
@@ -908,7 +908,7 @@
         "per_chg": -0.5,
         "volume": 124349.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "PATANJALI",
@@ -928,7 +928,7 @@
         "per_chg": -0.64,
         "volume": 2026180.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "PETRONET",
@@ -948,7 +948,7 @@
         "per_chg": -0.33,
         "volume": 2508856.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "POLICYBZR",
@@ -968,7 +968,7 @@
         "per_chg": -0.28,
         "volume": 2993718.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "PTCIL",
@@ -988,7 +988,7 @@
         "per_chg": 2.91,
         "volume": 133225.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SAILIFE",
@@ -1008,7 +1008,7 @@
         "per_chg": 1.38,
         "volume": 1219622.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SANSERA",
@@ -1028,7 +1028,7 @@
         "per_chg": -0.52,
         "volume": 154817.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SHYAMMETL",
@@ -1048,7 +1048,7 @@
         "per_chg": -0.83,
         "volume": 108170.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SYRMA",
@@ -1068,7 +1068,7 @@
         "per_chg": -1.46,
         "volume": 2052188.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ACE",
@@ -1088,7 +1088,7 @@
         "per_chg": 0.43,
         "volume": 176771.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "AEROFLEX",
@@ -1108,7 +1108,7 @@
         "per_chg": 0.34,
         "volume": 1095046.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "AETHER",
@@ -1128,7 +1128,7 @@
         "per_chg": -2.04,
         "volume": 242142.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "AFFLE",
@@ -1148,7 +1148,7 @@
         "per_chg": -2.37,
         "volume": 87105.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "AGIIL",
@@ -1168,7 +1168,7 @@
         "per_chg": -0.84,
         "volume": 1070795.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "AHCL",
@@ -1188,7 +1188,7 @@
         "per_chg": -2.61,
         "volume": 2047662.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "AKUMS",
@@ -1208,7 +1208,7 @@
         "per_chg": 0.89,
         "volume": 333769.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ALIVUS",
@@ -1228,7 +1228,7 @@
         "per_chg": 1.01,
         "volume": 309156.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ALLDIGI",
@@ -1248,7 +1248,7 @@
         "per_chg": -3.75,
         "volume": 14207.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ANTELOPUS",
@@ -1268,7 +1268,7 @@
         "per_chg": -1.66,
         "volume": 55096.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "APOLLO",
@@ -1288,7 +1288,7 @@
         "per_chg": -2.02,
         "volume": 5008342.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ARIS",
@@ -1308,7 +1308,7 @@
         "per_chg": 4.78,
         "volume": 4294018.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ASIANENE",
@@ -1328,7 +1328,7 @@
         "per_chg": -1.29,
         "volume": 136240.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ASKAUTOLTD",
@@ -1348,7 +1348,7 @@
         "per_chg": -1.39,
         "volume": 144618.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "AUTOAXLES",
@@ -1368,7 +1368,7 @@
         "per_chg": -0.18,
         "volume": 7292.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "AVALON",
@@ -1388,7 +1388,7 @@
         "per_chg": 0.3,
         "volume": 186813.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "AVANTEL",
@@ -1408,7 +1408,7 @@
         "per_chg": -2.46,
         "volume": 1055209.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "AYMSYNTEX",
@@ -1428,7 +1428,7 @@
         "per_chg": 0.41,
         "volume": 28842.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "BALAJITELE",
@@ -1448,7 +1448,7 @@
         "per_chg": -0.56,
         "volume": 75687.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "BANDHANBNK",
@@ -1468,7 +1468,7 @@
         "per_chg": -2.21,
         "volume": 8736453.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "BECTORFOOD",
@@ -1488,7 +1488,7 @@
         "per_chg": -5.94,
         "volume": 962623.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "BEML",
@@ -1508,7 +1508,7 @@
         "per_chg": -1.37,
         "volume": 553921.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "BHAGERIA",
@@ -1528,7 +1528,7 @@
         "per_chg": -8.27,
         "volume": 198360.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "BLUSPRING",
@@ -1548,7 +1548,7 @@
         "per_chg": 3.43,
         "volume": 311427.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "BUTTERFLY",
@@ -1568,7 +1568,7 @@
         "per_chg": 0.0,
         "volume": 2496.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "CAPITALSFB",
@@ -1588,7 +1588,7 @@
         "per_chg": -1.08,
         "volume": 18563.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "CARERATING",
@@ -1608,7 +1608,7 @@
         "per_chg": 1.55,
         "volume": 38682.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "CARTRADE",
@@ -1628,7 +1628,7 @@
         "per_chg": 0.89,
         "volume": 784891.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "CHENNPETRO",
@@ -1648,7 +1648,7 @@
         "per_chg": -3.32,
         "volume": 604277.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "CLSEL",
@@ -1668,7 +1668,7 @@
         "per_chg": -0.55,
         "volume": 33547.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "CONCORDBIO",
@@ -1688,7 +1688,7 @@
         "per_chg": 2.06,
         "volume": 302618.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "CSBBANK",
@@ -1708,7 +1708,7 @@
         "per_chg": -2.24,
         "volume": 381751.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "CUB",
@@ -1728,7 +1728,7 @@
         "per_chg": -2.96,
         "volume": 3684738.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "CYIENTDLM",
@@ -1748,7 +1748,7 @@
         "per_chg": -0.62,
         "volume": 99167.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "DATAMATICS",
@@ -1768,7 +1768,7 @@
         "per_chg": -1.71,
         "volume": 31282.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "DCBBANK",
@@ -1788,7 +1788,7 @@
         "per_chg": -2.1,
         "volume": 1298204.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "DEEPAKNTR",
@@ -1808,7 +1808,7 @@
         "per_chg": -2.91,
         "volume": 128565.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "DHANBANK",
@@ -1828,7 +1828,7 @@
         "per_chg": -3.74,
         "volume": 8401423.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "DIACABS",
@@ -1848,7 +1848,7 @@
         "per_chg": 2.53,
         "volume": 2583608.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "DIVGIITTS",
@@ -1868,7 +1868,7 @@
         "per_chg": -0.19,
         "volume": 91463.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "DOLLAR",
@@ -1888,7 +1888,7 @@
         "per_chg": -0.37,
         "volume": 67103.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "E2E",
@@ -1908,7 +1908,7 @@
         "per_chg": -3.78,
         "volume": 934063.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "EIHOTEL",
@@ -1928,7 +1928,7 @@
         "per_chg": 1.97,
         "volume": 1132937.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ELGIEQUIP",
@@ -1948,7 +1948,7 @@
         "per_chg": 0.55,
         "volume": 147199.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ENGINERSIN",
@@ -1968,7 +1968,7 @@
         "per_chg": -2.17,
         "volume": 5804474.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ENTERO",
@@ -1988,7 +1988,7 @@
         "per_chg": 0.03,
         "volume": 104026.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "EQUITASBNK",
@@ -2008,7 +2008,7 @@
         "per_chg": -1.97,
         "volume": 12599642.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ESAFSFB",
@@ -2028,7 +2028,7 @@
         "per_chg": 1.32,
         "volume": 431930.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ETHOSLTD",
@@ -2048,7 +2048,7 @@
         "per_chg": -2.09,
         "volume": 17816.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "EUREKAFORB",
@@ -2068,7 +2068,7 @@
         "per_chg": 0.28,
         "volume": 132313.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "EUROPRATIK",
@@ -2088,7 +2088,7 @@
         "per_chg": -1.09,
         "volume": 155569.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "EXPLEOSOL",
@@ -2108,7 +2108,7 @@
         "per_chg": 3.71,
         "volume": 111743.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "FINCABLES",
@@ -2128,7 +2128,7 @@
         "per_chg": 0.19,
         "volume": 451723.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "FIRSTCRY",
@@ -2148,7 +2148,7 @@
         "per_chg": -1.75,
         "volume": 2124243.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "FOSECOIND",
@@ -2168,7 +2168,7 @@
         "per_chg": -0.41,
         "volume": 2696.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "GALAPREC",
@@ -2188,7 +2188,7 @@
         "per_chg": 1.65,
         "volume": 52589.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "GMBREW",
@@ -2208,7 +2208,7 @@
         "per_chg": -0.36,
         "volume": 7621.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "GNA",
@@ -2228,7 +2228,7 @@
         "per_chg": -2.23,
         "volume": 72319.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "GOKULAGRO",
@@ -2248,7 +2248,7 @@
         "per_chg": -0.27,
         "volume": 81483.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "GOPAL",
@@ -2268,7 +2268,7 @@
         "per_chg": -0.17,
         "volume": 73423.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "GPPL",
@@ -2288,7 +2288,7 @@
         "per_chg": -1.45,
         "volume": 726484.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "GPTHEALTH",
@@ -2308,7 +2308,7 @@
         "per_chg": 1.57,
         "volume": 38285.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "GRANULES",
@@ -2328,7 +2328,7 @@
         "per_chg": -0.11,
         "volume": 463760.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "GRINDWELL",
@@ -2348,7 +2348,7 @@
         "per_chg": -1.85,
         "volume": 51937.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "GUJALKALI",
@@ -2368,7 +2368,7 @@
         "per_chg": -0.66,
         "volume": 19855.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "HAPPYFORGE",
@@ -2388,7 +2388,7 @@
         "per_chg": 0.47,
         "volume": 231458.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "HEGAM",
@@ -2408,7 +2408,7 @@
         "per_chg": -0.26,
         "volume": 2077095.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "IBULLSLTD",
@@ -2428,7 +2428,7 @@
         "per_chg": 0.93,
         "volume": 15510785.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "IDEAFORGE",
@@ -2448,7 +2448,7 @@
         "per_chg": -2.21,
         "volume": 339835.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "IFGLEXPOR",
@@ -2468,7 +2468,7 @@
         "per_chg": 0.63,
         "volume": 7579.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "IGIL",
@@ -2488,7 +2488,7 @@
         "per_chg": -5.06,
         "volume": 1855037.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "IGPL",
@@ -2508,7 +2508,7 @@
         "per_chg": -2.66,
         "volume": 20024.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "IKIO",
@@ -2528,7 +2528,7 @@
         "per_chg": -2.27,
         "volume": 81687.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "IKS",
@@ -2548,7 +2548,7 @@
         "per_chg": -3.77,
         "volume": 81840.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "INDIACEM",
@@ -2568,7 +2568,7 @@
         "per_chg": -0.44,
         "volume": 253102.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "INDOTECH",
@@ -2588,7 +2588,7 @@
         "per_chg": -2.58,
         "volume": 18788.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "INDSWFTLAB",
@@ -2608,7 +2608,7 @@
         "per_chg": -3.57,
         "volume": 345347.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "INOXGREEN",
@@ -2628,7 +2628,7 @@
         "per_chg": -2.37,
         "volume": 1151608.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "IOLCP",
@@ -2648,7 +2648,7 @@
         "per_chg": -1.09,
         "volume": 780161.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "IRISDOREME",
@@ -2668,7 +2668,7 @@
         "per_chg": -1.81,
         "volume": 77907.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ISGEC",
@@ -2688,7 +2688,7 @@
         "per_chg": 0.0,
         "volume": 25590.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "IVALUE",
@@ -2708,7 +2708,7 @@
         "per_chg": -6.58,
         "volume": 9041766.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "IXIGO",
@@ -2728,7 +2728,7 @@
         "per_chg": -2.76,
         "volume": 474662.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "IZMO",
@@ -2748,7 +2748,7 @@
         "per_chg": 0.65,
         "volume": 118033.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "JASH",
@@ -2768,7 +2768,7 @@
         "per_chg": 5.1,
         "volume": 605140.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "JGCHEM",
@@ -2788,7 +2788,7 @@
         "per_chg": 0.22,
         "volume": 61324.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "JNKINDIA",
@@ -2808,7 +2808,7 @@
         "per_chg": -2.52,
         "volume": 82254.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "JSFB",
@@ -2828,7 +2828,7 @@
         "per_chg": 1.45,
         "volume": 346528.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "JUBLINGREA",
@@ -2848,7 +2848,7 @@
         "per_chg": 0.15,
         "volume": 337567.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "JUNIPER",
@@ -2868,7 +2868,7 @@
         "per_chg": 0.5,
         "volume": 140321.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "KABRAEXTRU",
@@ -2888,7 +2888,7 @@
         "per_chg": -4.55,
         "volume": 73925.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "KAJARIACER",
@@ -2908,7 +2908,7 @@
         "per_chg": -2.01,
         "volume": 150926.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "KDDL",
@@ -2928,7 +2928,7 @@
         "per_chg": -1.59,
         "volume": 33262.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "KENNAMET",
@@ -2948,7 +2948,7 @@
         "per_chg": -1.62,
         "volume": 10598.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "KICL",
@@ -2968,7 +2968,7 @@
         "per_chg": -0.16,
         "volume": 680.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "KIOCL",
@@ -2988,7 +2988,7 @@
         "per_chg": -1.41,
         "volume": 37751.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "KIRLPNU",
@@ -3008,7 +3008,7 @@
         "per_chg": 5.12,
         "volume": 1983142.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "KKCL",
@@ -3028,7 +3028,7 @@
         "per_chg": -1.6,
         "volume": 26283.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "KOVAI",
@@ -3048,7 +3048,7 @@
         "per_chg": -2.45,
         "volume": 5794.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "KROSS",
@@ -3068,7 +3068,7 @@
         "per_chg": -0.73,
         "volume": 1150708.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "KTKBANK",
@@ -3088,7 +3088,7 @@
         "per_chg": -1.65,
         "volume": 1053104.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "LMW",
@@ -3108,7 +3108,7 @@
         "per_chg": -1.55,
         "volume": 3432.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "LOTUSDEV",
@@ -3128,7 +3128,7 @@
         "per_chg": 4.17,
         "volume": 1802962.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MACPOWER",
@@ -3148,7 +3148,7 @@
         "per_chg": -3.03,
         "volume": 33707.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MANINDS",
@@ -3168,7 +3168,7 @@
         "per_chg": -2.47,
         "volume": 242913.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MARINE",
@@ -3188,7 +3188,7 @@
         "per_chg": 0.31,
         "volume": 731460.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MASTERTR",
@@ -3208,7 +3208,7 @@
         "per_chg": -0.08,
         "volume": 165302.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MATRIMONY",
@@ -3228,7 +3228,7 @@
         "per_chg": -0.7,
         "volume": 8367.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MAYURUNIQ",
@@ -3248,7 +3248,7 @@
         "per_chg": -2.15,
         "volume": 57426.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MBEL",
@@ -3268,7 +3268,7 @@
         "per_chg": 4.56,
         "volume": 536069.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MENONBE",
@@ -3288,7 +3288,7 @@
         "per_chg": 3.98,
         "volume": 232390.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "METROPOLIS",
@@ -3308,7 +3308,7 @@
         "per_chg": -2.02,
         "volume": 217940.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MICEL",
@@ -3328,7 +3328,7 @@
         "per_chg": -0.4,
         "volume": 217515.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MIDHANI",
@@ -3348,7 +3348,7 @@
         "per_chg": 2.07,
         "volume": 4721236.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MPSLTD",
@@ -3368,7 +3368,7 @@
         "per_chg": -2.71,
         "volume": 7930.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MSPL",
@@ -3388,7 +3388,7 @@
         "per_chg": -0.26,
         "volume": 843848.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MSTCLTD",
@@ -3408,7 +3408,7 @@
         "per_chg": -2.24,
         "volume": 143715.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "MTNL",
@@ -3428,7 +3428,7 @@
         "per_chg": -1.32,
         "volume": 630254.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "NDRAUTO",
@@ -3448,7 +3448,7 @@
         "per_chg": 0.02,
         "volume": 11966.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "NETWEB",
@@ -3468,7 +3468,7 @@
         "per_chg": -1.43,
         "volume": 552949.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "NEWGEN",
@@ -3488,7 +3488,7 @@
         "per_chg": -3.82,
         "volume": 486523.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "NILKAMAL",
@@ -3508,7 +3508,7 @@
         "per_chg": -1.66,
         "volume": 20013.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "NINSYS",
@@ -3528,7 +3528,7 @@
         "per_chg": 4.35,
         "volume": 16981.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "NPST",
@@ -3548,7 +3548,7 @@
         "per_chg": -3.43,
         "volume": 73144.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "NRL",
@@ -3568,7 +3568,7 @@
         "per_chg": 4.6,
         "volume": 710728.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "NSLNISP",
@@ -3588,7 +3588,7 @@
         "per_chg": -0.89,
         "volume": 2534248.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ONEPOINT",
@@ -3608,7 +3608,7 @@
         "per_chg": 0.81,
         "volume": 1427723.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ONESOURCE",
@@ -3628,7 +3628,7 @@
         "per_chg": -1.03,
         "volume": 369206.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ORCHPHARMA",
@@ -3648,7 +3648,7 @@
         "per_chg": -2.1,
         "volume": 101702.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ORISSAMINE",
@@ -3668,7 +3668,7 @@
         "per_chg": -0.19,
         "volume": 2097.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "PARAS",
@@ -3688,7 +3688,7 @@
         "per_chg": -0.07,
         "volume": 2175484.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "PGHL",
@@ -3708,7 +3708,7 @@
         "per_chg": -0.63,
         "volume": 3889.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "POLYPLEX",
@@ -3728,7 +3728,7 @@
         "per_chg": -1.33,
         "volume": 34750.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "PRABHA",
@@ -3748,7 +3748,7 @@
         "per_chg": -1.23,
         "volume": 35664.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "PRAJIND",
@@ -3768,7 +3768,7 @@
         "per_chg": -0.73,
         "volume": 548096.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "PRICOLLTD",
@@ -3788,7 +3788,7 @@
         "per_chg": 0.06,
         "volume": 256991.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "PRINCEPIPE",
@@ -3808,7 +3808,7 @@
         "per_chg": -1.73,
         "volume": 143743.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "PSPPROJECT",
@@ -3828,7 +3828,7 @@
         "per_chg": 0.24,
         "volume": 24356.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "QPOWER",
@@ -3848,7 +3848,7 @@
         "per_chg": -4.26,
         "volume": 254178.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "QUADFUTURE",
@@ -3868,7 +3868,7 @@
         "per_chg": -7.71,
         "volume": 1495472.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "QUICKHEAL",
@@ -3888,7 +3888,7 @@
         "per_chg": -0.22,
         "volume": 55079758.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "RAJRATAN",
@@ -3908,7 +3908,7 @@
         "per_chg": -1.58,
         "volume": 47687.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "RAYMONDLSL",
@@ -3928,7 +3928,7 @@
         "per_chg": 0.32,
         "volume": 216289.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "RGL",
@@ -3948,7 +3948,7 @@
         "per_chg": -0.31,
         "volume": 84750.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ROLEXRINGS",
@@ -3968,7 +3968,7 @@
         "per_chg": 0.23,
         "volume": 2325119.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "ROTO",
@@ -3988,7 +3988,7 @@
         "per_chg": 2.21,
         "volume": 3313793.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "RPEL",
@@ -4008,7 +4008,7 @@
         "per_chg": 0.21,
         "volume": 62084.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "RUSTOMJEE",
@@ -4028,7 +4028,7 @@
         "per_chg": -1.55,
         "volume": 14911.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SAGILITY",
@@ -4048,7 +4048,7 @@
         "per_chg": -4.9,
         "volume": 30585745.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SAKAR",
@@ -4068,7 +4068,7 @@
         "per_chg": 0.95,
         "volume": 128589.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SANDUMA",
@@ -4088,7 +4088,7 @@
         "per_chg": -0.57,
         "volume": 351420.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SANOFI",
@@ -4108,7 +4108,7 @@
         "per_chg": -0.43,
         "volume": 5090.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SAREGAMA",
@@ -4128,7 +4128,7 @@
         "per_chg": -2.12,
         "volume": 272615.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SASKEN",
@@ -4148,7 +4148,7 @@
         "per_chg": -2.25,
         "volume": 24730.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SBCL",
@@ -4168,7 +4168,7 @@
         "per_chg": 0.41,
         "volume": 172696.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SENORES",
@@ -4188,7 +4188,7 @@
         "per_chg": 0.39,
         "volume": 122049.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SESHAPAPER",
@@ -4208,7 +4208,7 @@
         "per_chg": 0.33,
         "volume": 9517.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SETL",
@@ -4228,7 +4228,7 @@
         "per_chg": 0.64,
         "volume": 329374.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SGMART",
@@ -4248,7 +4248,7 @@
         "per_chg": 0.8,
         "volume": 503296.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SIGACHI",
@@ -4268,7 +4268,7 @@
         "per_chg": -2.38,
         "volume": 1115479.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SILVERTUC",
@@ -4288,7 +4288,7 @@
         "per_chg": -1.84,
         "volume": 304469.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SIYSIL",
@@ -4308,7 +4308,7 @@
         "per_chg": -1.37,
         "volume": 49584.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SOMANYCERA",
@@ -4328,7 +4328,7 @@
         "per_chg": -2.23,
         "volume": 93125.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SPORTKING",
@@ -4348,7 +4348,7 @@
         "per_chg": -0.91,
         "volume": 537202.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "STYL",
@@ -4368,7 +4368,7 @@
         "per_chg": -2.01,
         "volume": 98177.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SUMMITSEC",
@@ -4388,7 +4388,7 @@
         "per_chg": 1.29,
         "volume": 1493.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SUNTECK",
@@ -4408,7 +4408,7 @@
         "per_chg": 0.85,
         "volume": 160731.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SURAKSHA",
@@ -4428,7 +4428,7 @@
         "per_chg": -1.06,
         "volume": 584508.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SURYAROSNI",
@@ -4448,7 +4448,7 @@
         "per_chg": -0.48,
         "volume": 106938.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SURYODAY",
@@ -4468,7 +4468,7 @@
         "per_chg": -0.43,
         "volume": 45276.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "SYNCOMF",
@@ -4488,7 +4488,7 @@
         "per_chg": -3.78,
         "volume": 17867128.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "TALBROAUTO",
@@ -4508,7 +4508,7 @@
         "per_chg": -1.23,
         "volume": 111359.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "TANLA",
@@ -4528,7 +4528,7 @@
         "per_chg": -4.4,
         "volume": 607352.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "TATVA",
@@ -4548,7 +4548,7 @@
         "per_chg": 0.44,
         "volume": 27762.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "TDPOWERSYS",
@@ -4568,7 +4568,7 @@
         "per_chg": -3.2,
         "volume": 2543847.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "TEXRAIL",
@@ -4588,7 +4588,7 @@
         "per_chg": -0.6,
         "volume": 1792034.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "THEJO",
@@ -4608,7 +4608,7 @@
         "per_chg": -0.86,
         "volume": 2225.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "TIMETECHNO",
@@ -4628,7 +4628,7 @@
         "per_chg": -2.02,
         "volume": 1824537.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "TITAGARH",
@@ -4648,7 +4648,7 @@
         "per_chg": 1.19,
         "volume": 913483.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "TMB",
@@ -4668,7 +4668,7 @@
         "per_chg": -0.84,
         "volume": 217600.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "TRAVELFOOD",
@@ -4688,7 +4688,7 @@
         "per_chg": 0.19,
         "volume": 25791.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "TTKHLTCARE",
@@ -4708,7 +4708,7 @@
         "per_chg": -0.87,
         "volume": 8842.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "TTKPRESTIG",
@@ -4728,7 +4728,7 @@
         "per_chg": 0.58,
         "volume": 84240.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "TTML",
@@ -4748,7 +4748,7 @@
         "per_chg": -0.59,
         "volume": 2139799.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "UJJIVANSFB",
@@ -4768,7 +4768,7 @@
         "per_chg": -0.97,
         "volume": 24517629.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "UNIMECH",
@@ -4788,7 +4788,7 @@
         "per_chg": -4.16,
         "volume": 253244.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "VENUSREM",
@@ -4808,7 +4808,7 @@
         "per_chg": 0.03,
         "volume": 55460.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "VHL",
@@ -4828,7 +4828,7 @@
         "per_chg": 0.1,
         "volume": 261.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "VIDHIING",
@@ -4848,7 +4848,7 @@
         "per_chg": -1.8,
         "volume": 10356.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "VIJAYA",
@@ -4868,7 +4868,7 @@
         "per_chg": -1.06,
         "volume": 37753.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "VINCOFE",
@@ -4888,7 +4888,7 @@
         "per_chg": 1.88,
         "volume": 1351151.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "VINDHYATEL",
@@ -4908,7 +4908,7 @@
         "per_chg": -0.02,
         "volume": 17704.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "VIYASH",
@@ -4928,7 +4928,7 @@
         "per_chg": -1.58,
         "volume": 554068.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "VSSL",
@@ -4948,7 +4948,7 @@
         "per_chg": 2.94,
         "volume": 7264939.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "VTL",
@@ -4968,7 +4968,7 @@
         "per_chg": 1.77,
         "volume": 497480.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "WABAG",
@@ -4988,7 +4988,7 @@
         "per_chg": 1.01,
         "volume": 349388.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     },
     {
       "symbol": "YUKEN",
@@ -5008,31 +5008,10 @@
         "per_chg": -3.11,
         "volume": 2583.0
       },
-      "last_seen_scan": "2026-12-11T07:23:55+05:30"
+      "last_seen_scan": "2026-12-11T07:33:58+05:30"
     }
   ],
-  "removed_from_scan": [
-    {
-      "symbol": "TECHM",
-      "name": "Tech Mahindra Limited",
-      "close": 962.25,
-      "change_pct": 0.4,
-      "volume": 8391086.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 59.0,
-        "nsecode": "TECHM",
-        "name": "Tech Mahindra Limited",
-        "bsecode": "532755",
-        "close": 962.25,
-        "per_chg": 0.4,
-        "volume": 8391086.0
-      },
-      "last_seen_scan": "2026-12-10T02:26:24+05:30"
-    }
-  ],
+  "removed_from_scan": [],
   "history": [
     {
       "scanned_at": "2026-12-01T07:11:21+05:30",
@@ -5089,6 +5068,14 @@
       "mid_cap": 22.0,
       "large_cap": 31.0,
       "removed_from_scan": 1.0
+    },
+    {
+      "scanned_at": "2026-12-11T07:33:58+05:30",
+      "total": 250.0,
+      "small_cap": 197.0,
+      "mid_cap": 22.0,
+      "large_cap": 31.0,
+      "removed_from_scan": 0.0
     }
   ],
   "metadata_notes": [
