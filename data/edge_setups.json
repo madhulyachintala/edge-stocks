@@ -1,16 +1,1013 @@
 {
-  "generated_at": "2026-12-11T19:55:25+05:30",
-  "source_scan_at": "2026-12-11T19:55:08+05:30",
+  "generated_at": "2026-12-12T01:31:18+05:30",
+  "source_scan_at": "2026-12-12T01:30:40+05:30",
   "universe_count": 250,
   "latest_candle_date": "2026-12-11",
   "candle_date_counts": {
     "2026-12-11": 249
   },
-  "repaired_candles": [],
-  "repaired_candle_count": 0,
+  "repaired_candles": [
+    {
+      "symbol": "ACE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ACUTAAS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "AEROFLEX",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "AETHER",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "AFFLE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "AGIIL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "AHCL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "AJANTPHARM",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "AKUMS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ALLDIGI",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ANTELOPUS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "APOLLO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ARIS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ASIANENE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ASKAUTOLTD",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ASTRAL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ATHERENERG",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "AUBANK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "AUTOAXLES",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "AVALON",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "AVANTEL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "AYMSYNTEX",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "BALAJITELE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "BANKINDIA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "BDL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "BECTORFOOD",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "BEML",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "BHAGERIA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "BHEL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "BLUSPRING",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "BUTTERFLY",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "CANBK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "CAPITALSFB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "CARERATING",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "CARTRADE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "CHENNPETRO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "CLSEL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "COFORGE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "CONCORDBIO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "CPPLUS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "CSBBANK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "CUB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "CUPID",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "CYIENTDLM",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "DATAMATICS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "DCBBANK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "DEEPAKNTR",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "DHANBANK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "DIACABS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "DIVGIITTS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "DOLLAR",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "E2E",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "EIHOTEL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ELGIEQUIP",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "EMCURE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ENRIN",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ENTERO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "EQUITASBNK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ESAFSFB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ETHOSLTD",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "EUREKAFORB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "EUROPRATIK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "EXPLEOSOL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "FINCABLES",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "FIRSTCRY",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "FLUOROCHEM",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "FORCEMOT",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "FOSECOIND",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "GAIL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "GALAPREC",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "GMBREW",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "GNA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "GOKULAGRO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "GOPAL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "GPPL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "GPTHEALTH",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "GRANULES",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "GRINDWELL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "GUJALKALI",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "GVT&D",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "HAPPYFORGE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "HEGAM",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "HINDCOPPER",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "HSCL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "IBULLSLTD",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "IDEAFORGE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "IFGLEXPOR",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "IGIL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "IGPL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "IKIO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "IKS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "INDIACEM",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "INDIANB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "INDOTECH",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "INDSWFTLAB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "INOXGREEN",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "IOB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "IOLCP",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "IRISDOREME",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ISGEC",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ITCHOTELS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "IVALUE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "IXIGO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "IZMO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "JASH",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "JGCHEM",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "JNKINDIA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "JSFB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "JUBLINGREA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "JUNIPER",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "KABRAEXTRU",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "KAJARIACER",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "KDDL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "KENNAMET",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "KICL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "KIOCL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "KIRLPNU",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "KKCL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "KOVAI",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "KPRMILL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "KROSS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "KTKBANK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "LALPATHLAB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "LMW",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "LOTUSDEV",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MACPOWER",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MAHABANK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MANINDS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MANKIND",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MARINE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MASTERTR",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MATRIMONY",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MAYURUNIQ",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MBEL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MCX",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MENONBE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "METROPOLIS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MICEL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MIDHANI",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MOTHERSON",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MPSLTD",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MSPL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MSTCLTD",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MTNL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "NAUKRI",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "NDRAUTO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "NETWEB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "NEWGEN",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "NILKAMAL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "NINSYS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "NPST",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "NRL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "NSLNISP",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ONEPOINT",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ONESOURCE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ORCHPHARMA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ORISSAMINE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PARAS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PATANJALI",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PAYTM",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PETRONET",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PGHL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PNB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "POLICYBZR",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "POLYCAB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "POLYPLEX",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "POWERINDIA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PRABHA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PRAJIND",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PRICOLLTD",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PRINCEPIPE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PSPPROJECT",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PTCIL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "QPOWER",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "QUADFUTURE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "RADICO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "RAJRATAN",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "RAYMONDLSL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "RGL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ROLEXRINGS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ROTO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "RPEL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "RUSTOMJEE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SAGILITY",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SAILIFE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SAKAR",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SANDUMA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SANOFI",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SANSERA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SAREGAMA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SASKEN",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SBCL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SENORES",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SESHAPAPER",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SETL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SGMART",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SHYAMMETL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SIGACHI",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SILVERTUC",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SIYSIL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SOMANYCERA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SONACOMS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SPORTKING",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "STYL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SUMMITSEC",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SUNTECK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SURAKSHA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SURYAROSNI",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SURYODAY",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SYNCOMF",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "SYRMA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "TALBROAUTO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "TANLA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "TATACONSUM",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "TATVA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "TDPOWERSYS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "TEXRAIL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "THEJO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "TIMETECHNO",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "TITAGARH",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "TMB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "TRAVELFOOD",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "TTKHLTCARE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "TTKPRESTIG",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "TTML",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "UJJIVANSFB",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "UNIMECH",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "UNIONBANK",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "VENUSREM",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "VHL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "VIDHIING",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "VIJAYA",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "VINCOFE",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "VINDHYATEL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "VIYASH",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "VSSL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "VTL",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "WABAG",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "YUKEN",
+      "date": "2026-12-11"
+    }
+  ],
+  "repaired_candle_count": 249,
   "counts": {
     "same_range": 5,
-    "inside_candles": 6,
+    "inside_candles": 7,
     "ema21_support": 61
   },
   "setups": {
@@ -21,7 +1018,7 @@
         "close": 201.72000122070312,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -77,7 +1074,7 @@
         "close": 1411.699951171875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -133,7 +1130,7 @@
         "close": 1705.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -189,7 +1186,7 @@
         "close": 3305.300048828125,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -245,7 +1242,7 @@
         "close": 157.02999877929688,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -303,7 +1300,7 @@
         "close": 1329.199951171875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -354,12 +1351,68 @@
         }
       },
       {
+        "symbol": "ATHERENERG",
+        "name": "Ather Energy Ltd",
+        "close": 2022.0,
+        "market_cap_category": "Large Cap",
+        "last_candle_date": "2026-12-11",
+        "last_candle_repaired": true,
+        "details": {
+          "same_range": {
+            "candles_checked": 3,
+            "high_variation_pct": 1.037,
+            "low_variation_pct": 0.778,
+            "total_range_pct": 3.777,
+            "max_high": 2063.6001,
+            "min_high": 2042.2,
+            "max_low": 2004.1,
+            "min_low": 1988.5,
+            "common_overlap_low": 2004.1,
+            "common_overlap_high": 2042.2,
+            "has_common_overlap": true,
+            "latest_close_breakout": false,
+            "previous_two_high": 2063.6001,
+            "previous_two_low": 1988.5,
+            "high_variation_pass": false,
+            "low_variation_pass": false,
+            "total_range_pass": true
+          },
+          "inside_candles": {
+            "candles_checked": 3,
+            "mother_high": 2063.6001,
+            "mother_low": 1988.5,
+            "inside_1_high": 2049.5,
+            "inside_1_low": 2004.1,
+            "inside_2_high": 2042.2,
+            "inside_2_low": 2000.0,
+            "lowest_inside_low": 2000.0,
+            "mother_high_to_lowest_inside_low_gap_pct": 3.082,
+            "both_inside_mother_range": true,
+            "tightness_pass": true,
+            "max_gap_pct": 6.0
+          },
+          "ema21_support": {
+            "evaluated_candle_date": "2026-12-11",
+            "ema21": 1931.61,
+            "ema21_3_sessions_ago": 1901.86,
+            "ema_rising": true,
+            "ema_slope_pct_3_sessions": 1.564,
+            "latest_low": 2000.0,
+            "latest_close": 2022.0,
+            "low_distance_pct": 3.54,
+            "low_in_support_zone": false,
+            "close_holds_ema": true,
+            "candles_evaluated": 1
+          }
+        }
+      },
+      {
         "symbol": "AYMSYNTEX",
         "name": "Aym Syntex Limited",
         "close": 249.89999389648438,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -415,7 +1468,7 @@
         "close": 1768.699951171875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -471,7 +1524,7 @@
         "close": 169.35000610351562,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -527,7 +1580,7 @@
         "close": 87.83000183105469,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -583,7 +1636,7 @@
         "close": 1275.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -641,7 +1694,7 @@
         "close": 1901.199951171875,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -697,7 +1750,7 @@
         "close": 1761.9000244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -753,7 +1806,7 @@
         "close": 1142.800048828125,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -809,7 +1862,7 @@
         "close": 136.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -865,7 +1918,7 @@
         "close": 594.9000244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -921,7 +1974,7 @@
         "close": 4309.2998046875,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -977,7 +2030,7 @@
         "close": 875.9000244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1033,7 +2086,7 @@
         "close": 1606.5,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1089,7 +2142,7 @@
         "close": 41.36000061035156,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1145,7 +2198,7 @@
         "close": 563.0499877929688,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1201,7 +2254,7 @@
         "close": 307.1000061035156,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1257,7 +2310,7 @@
         "close": 395.3999938964844,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1313,7 +2366,7 @@
         "close": 860.5499877929688,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1369,7 +2422,7 @@
         "close": 267.1000061035156,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1425,7 +2478,7 @@
         "close": 181.00999450683594,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1481,7 +2534,7 @@
         "close": 474.6000061035156,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1537,7 +2590,7 @@
         "close": 928.3499755859375,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1591,9 +2644,9 @@
         "symbol": "IOB",
         "name": "Indian Overseas Bank Ltd",
         "close": 31.1200008392334,
-        "market_cap_category": "Large Cap",
+        "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1649,7 +2702,7 @@
         "close": 782.25,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1705,7 +2758,7 @@
         "close": 557.7000122070312,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1761,7 +2814,7 @@
         "close": 797.2000122070312,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1817,7 +2870,7 @@
         "close": 4572.5,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1873,7 +2926,7 @@
         "close": 1241.199951171875,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1929,7 +2982,7 @@
         "close": 1999.5,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1985,7 +3038,7 @@
         "close": 235.3300018310547,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2041,7 +3094,7 @@
         "close": 2744.39990234375,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2097,7 +3150,7 @@
         "close": 87.83000183105469,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2153,7 +3206,7 @@
         "close": 538.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2209,7 +3262,7 @@
         "close": 294.04998779296875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2265,7 +3318,7 @@
         "close": 345.1499938964844,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2321,7 +3374,7 @@
         "close": 605.5499877929688,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2377,7 +3430,7 @@
         "close": 390.8999938964844,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2433,7 +3486,7 @@
         "close": 169.25,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2489,7 +3542,7 @@
         "close": 24.8799991607666,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2545,7 +3598,7 @@
         "close": 4372.10009765625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2601,7 +3654,7 @@
         "close": 1888.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2657,7 +3710,7 @@
         "close": 5790.5,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2713,7 +3766,7 @@
         "close": 2295.800048828125,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2769,7 +3822,7 @@
         "close": 150.9499969482422,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2825,7 +3878,7 @@
         "close": 1709.0999755859375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2881,7 +3934,7 @@
         "close": 430.79998779296875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2937,7 +3990,7 @@
         "close": 4650.39990234375,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2993,7 +4046,7 @@
         "close": 199.38999938964844,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3049,7 +4102,7 @@
         "close": 3305.300048828125,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3105,7 +4158,7 @@
         "close": 1183.0999755859375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3161,7 +4214,7 @@
         "close": 1350.300048828125,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3217,7 +4270,7 @@
         "close": 525.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3273,7 +4326,7 @@
         "close": 240.5500030517578,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3329,7 +4382,7 @@
         "close": 1411.199951171875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3385,7 +4438,7 @@
         "close": 330.70001220703125,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3441,7 +4494,7 @@
         "close": 1637.5,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3497,7 +4550,7 @@
         "close": 419.75,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3553,7 +4606,7 @@
         "close": 1146.0999755859375,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3609,7 +4662,7 @@
         "close": 120.73999786376953,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3665,7 +4718,7 @@
         "close": 1044.5,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3721,7 +4774,7 @@
         "close": 1896.199951171875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3777,7 +4830,7 @@
         "close": 213.33999633789062,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3833,7 +4886,7 @@
         "close": 1611.5999755859375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3889,7 +4942,7 @@
         "close": 157.02999877929688,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3945,7 +4998,7 @@
         "close": 233.64999389648438,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4001,7 +5054,7 @@
         "close": 526.2000122070312,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4081,6 +5134,6 @@
     }
   },
   "errors": [
-    "No daily OHLC data returned for ATHERENERG"
+    "No daily OHLC data returned for ALIVUS"
   ]
 }
