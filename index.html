@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="EDGE Stocks scanner with daily stock universe, candle tightness and 21 EMA support setups.">
+  <meta name="theme-color" content="#f5f7fa">
+  <title>EDGE Stocks | Trading Desk</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .showcase-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1200px;margin:0 auto;padding:16px 20px 0}
+    .showcase-brand{font-weight:600;letter-spacing:.02em}.showcase-note{color:var(--mut);font-size:12px}
+    .main{width:100%;min-width:0}.wrap{padding-top:18px}
+    @media(max-width:640px){.showcase-bar{padding:12px 14px 0;align-items:flex-start}.showcase-note{max-width:190px;text-align:right}}
+  </style>
+</head>
+<body>
+  <div class="showcase-bar"><div class="showcase-brand">Trading Desk <span class="sub">/ EDGE Stocks</span></div><button id="theme" type="button" title="Toggle light or dark theme">Toggle theme</button></div>
+  <main class="main">
+<section class="wrap view" id="v-edge">
+<header><div><h1>EDGE Stocks</h1><div class="sub" id="edge-meta">Earnings Surprise Acceleration · Chartink scan</div></div></header>
+<div class="ctl">
+ <span id="edge-status" class="sub" role="status">Loading latest scan…</span><span class="sp"></span>
+ <button id="edge-reload">Refresh results</button><button class="p" id="edge-run">Run Chartink scan</button>
+</div>
+<div class="cards" id="edge-cards"></div>
+<div class="edge-tabs" role="tablist" aria-label="EDGE Stocks subsections">
+ <button type="button" class="edge-tab active" id="edge-tab-all" data-edge-tab="all" role="tab" aria-selected="true" aria-controls="edge-panel-all">All Edge Stocks</button>
+ <button type="button" class="edge-tab" id="edge-tab-tightness" data-edge-tab="tightness" role="tab" aria-selected="false" aria-controls="edge-panel-tightness">Candle Tightness</button>
+ <button type="button" class="edge-tab" id="edge-tab-ema" data-edge-tab="ema" role="tab" aria-selected="false" aria-controls="edge-panel-ema">21 EMA Support</button>
+</div>
+<div class="edge-panel" id="edge-panel-all" role="tabpanel" aria-labelledby="edge-tab-all">
+ <div class="box">
+  <div class="bh"><h2>All Edge Stocks</h2><div class="edge-filters">
+   <label>Search<input id="edge-search" type="search" placeholder="Symbol or company"></label>
+   <label>Market-cap segment<select id="edge-filter"><option value="all">All segments</option><option value="Small Cap">Small Cap</option><option value="Mid Cap">Mid Cap</option><option value="Large Cap">Large Cap</option></select></label>
+  </div></div>
+  <div class="tw" style="max-height:65vh"><table class="edge-table"><thead><tr><th>Symbol</th><th>Company</th><th>Price (₹)</th><th>Change %</th><th>Volume</th><th>Market-cap segment</th></tr></thead><tbody id="edge-tbody"><tr><td colspan="6">Loading…</td></tr></tbody></table></div>
+  <div class="foot" id="edge-foot">All stocks from the latest EDGE scan are shown here, regardless of setup.</div>
+ </div>
+ <div class="box"><div class="bh"><h2>Removed since previous scan</h2><span class="sub">Matched previously, not in the latest scan</span></div>
+  <div class="tw" style="max-height:280px"><table class="edge-table"><thead><tr><th>Symbol</th><th>Company</th><th>Previous price (₹)</th></tr></thead><tbody id="edge-removed"><tr><td colspan="3">No previous scan yet.</td></tr></tbody></table></div>
+ </div>
+</div>
+<div class="edge-panel" id="edge-panel-tightness" role="tabpanel" aria-labelledby="edge-tab-tightness" hidden>
+ <div class="box edge-filter-box"><div class="bh"><h2>Filter setup results</h2><div class="edge-filters">
+  <label>Search<input id="edge-setup-search" type="search" placeholder="Symbol or company"></label>
+  <label>Market-cap segment<select id="edge-setup-filter"><option value="all">All segments</option><option value="Small Cap">Small Cap</option><option value="Mid Cap">Mid Cap</option><option value="Large Cap">Large Cap</option></select></label>
+ </div></div></div>
+ <div class="box edge-setup-box">
+  <div class="bh"><div><h2>Type 1 · Same Range Candles</h2><div class="sub">Three consecutive candles consolidating in the same tight price zone, with limited wick extension.</div></div><span class="edge-count" id="edge-count-same-range">—</span></div>
+  <div class="tw"><table class="edge-table"><thead><tr><th>Symbol</th><th>Company</th><th>Latest close (₹)</th><th>Market-cap segment</th></tr></thead><tbody id="edge-same-range"><tr><td colspan="4">Setup scan not run yet.</td></tr></tbody></table></div>
+ </div>
+ <div class="box edge-setup-box">
+  <div class="bh"><div><h2>Type 2 · Inside Candles</h2><div class="sub">The two latest completed candles are strictly inside the third-last (mother) candle; mother-high to the lower inside low must be ≤ 6%.</div></div><span class="edge-count" id="edge-count-inside-candles">—</span></div>
+  <div class="tw"><table class="edge-table"><thead><tr><th>Symbol</th><th>Company</th><th>Latest close (₹)</th><th>Market-cap segment</th></tr></thead><tbody id="edge-inside-candles"><tr><td colspan="4">Setup scan not run yet.</td></tr></tbody></table></div>
+ </div>
+</div>
+<div class="edge-panel" id="edge-panel-ema" role="tabpanel" aria-labelledby="edge-tab-ema" hidden>
+ <div class="box edge-filter-box"><div class="bh"><h2>Filter setup results</h2><div class="edge-filters">
+  <label>Search<input id="edge-ema-search" type="search" placeholder="Symbol or company"></label>
+  <label>Market-cap segment<select id="edge-ema-filter"><option value="all">All segments</option><option value="Small Cap">Small Cap</option><option value="Mid Cap">Mid Cap</option><option value="Large Cap">Large Cap</option></select></label>
+ </div></div></div>
+ <div class="box edge-setup-box">
+  <div class="bh"><div><h2>21 EMA Support</h2><div class="sub">Latest completed candle low is within ±2% of the 21 EMA, closes at/above it, and the EMA is higher than 3 sessions ago.</div></div><span class="edge-count" id="edge-count-ema21-support">—</span></div>
+  <div class="tw"><table class="edge-table"><thead><tr><th>Symbol</th><th>Company</th><th>Latest close (₹)</th><th>Market-cap segment</th><th>21 EMA (₹)</th><th>Low distance</th></tr></thead><tbody id="edge-ema21-support"><tr><td colspan="6">Setup scan not run yet.</td></tr></tbody></table></div>
+ </div>
+</div>
+</section>
+  </main>
+  <script type="module" src="assets/js/edge-stocks.js"></script>
+</body>
+</html>
