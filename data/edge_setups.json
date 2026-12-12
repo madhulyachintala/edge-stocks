@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12T01:31:18+05:30",
-  "source_scan_at": "2026-12-12T01:30:40+05:30",
+  "generated_at": "2026-12-12T13:28:49+05:30",
+  "source_scan_at": "2026-12-12T13:28:19+05:30",
   "universe_count": 250,
   "latest_candle_date": "2026-12-11",
   "candle_date_counts": {
-    "2026-12-11": 249
+    "2026-12-11": 250
   },
   "repaired_candles": [
     {
@@ -41,6 +41,10 @@
     },
     {
       "symbol": "AKUMS",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ALIVUS",
       "date": "2026-12-11"
     },
     {
@@ -1004,11 +1008,11 @@
       "date": "2026-12-11"
     }
   ],
-  "repaired_candle_count": 249,
+  "repaired_candle_count": 250,
   "counts": {
     "same_range": 5,
     "inside_candles": 7,
-    "ema21_support": 61
+    "ema21_support": 60
   },
   "setups": {
     "same_range": [
@@ -1071,7 +1075,7 @@
       {
         "symbol": "ONESOURCE",
         "name": "OneSource Specialty Pharma Ltd",
-        "close": 1411.699951171875,
+        "close": 1411.0999755859375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -1111,12 +1115,12 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 1497.71,
+            "ema21": 1497.66,
             "ema21_3_sessions_ago": 1523.09,
             "ema_rising": false,
-            "ema_slope_pct_3_sessions": -1.667,
+            "ema_slope_pct_3_sessions": -1.67,
             "latest_low": 1403.3,
-            "latest_close": 1411.7,
+            "latest_close": 1411.1,
             "low_distance_pct": -6.3,
             "low_in_support_zone": false,
             "close_holds_ema": false,
@@ -1183,7 +1187,7 @@
       {
         "symbol": "SANOFI",
         "name": "Sanofi India Limited",
-        "close": 3305.300048828125,
+        "close": 3309.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -1223,13 +1227,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 3256.62,
+            "ema21": 3256.96,
             "ema21_3_sessions_ago": 3246.63,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.308,
+            "ema_slope_pct_3_sessions": 0.318,
             "latest_low": 3261.0,
-            "latest_close": 3305.3,
-            "low_distance_pct": 0.13,
+            "latest_close": 3309.0,
+            "low_distance_pct": 0.12,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -1239,7 +1243,7 @@
       {
         "symbol": "VINCOFE",
         "name": "Vintage Coffee & Beverages Ltd",
-        "close": 157.02999877929688,
+        "close": 157.1999969482422,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -1279,13 +1283,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 153.89,
+            "ema21": 153.9,
             "ema21_3_sessions_ago": 153.08,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.53,
+            "ema_slope_pct_3_sessions": 0.54,
             "latest_low": 154.0,
-            "latest_close": 157.03,
-            "low_distance_pct": 0.07,
+            "latest_close": 157.2,
+            "low_distance_pct": 0.06,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -1297,7 +1301,7 @@
       {
         "symbol": "ACE",
         "name": "Action Construction Equipment Limited",
-        "close": 1329.199951171875,
+        "close": 1328.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -1337,13 +1341,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 1274.7,
+            "ema21": 1274.59,
             "ema21_3_sessions_ago": 1255.4,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.537,
+            "ema_slope_pct_3_sessions": 1.529,
             "latest_low": 1316.4,
-            "latest_close": 1329.2,
-            "low_distance_pct": 3.27,
+            "latest_close": 1328.0,
+            "low_distance_pct": 3.28,
             "low_in_support_zone": false,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -1465,7 +1469,7 @@
       {
         "symbol": "ENTERO",
         "name": "Entero Healthcare Solutions Ltd",
-        "close": 1768.699951171875,
+        "close": 1770.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -1505,13 +1509,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 1804.76,
+            "ema21": 1804.88,
             "ema21_3_sessions_ago": 1820.7,
             "ema_rising": false,
-            "ema_slope_pct_3_sessions": -0.875,
+            "ema_slope_pct_3_sessions": -0.869,
             "latest_low": 1743.6,
-            "latest_close": 1768.7,
-            "low_distance_pct": -3.39,
+            "latest_close": 1770.0,
+            "low_distance_pct": -3.4,
             "low_in_support_zone": false,
             "close_holds_ema": false,
             "candles_evaluated": 1
@@ -1971,7 +1975,7 @@
       {
         "symbol": "CPPLUS",
         "name": "Aditya Infotech Ltd",
-        "close": 4309.2998046875,
+        "close": 4280.0,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -2011,13 +2015,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 4249.02,
+            "ema21": 4246.36,
             "ema21_3_sessions_ago": 4195.1,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.285,
+            "ema_slope_pct_3_sessions": 1.222,
             "latest_low": 4280.0,
-            "latest_close": 4309.3,
-            "low_distance_pct": 0.73,
+            "latest_close": 4280.0,
+            "low_distance_pct": 0.79,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2251,7 +2255,7 @@
       {
         "symbol": "ENGINERSIN",
         "name": "Engineers India Limited",
-        "close": 307.1000061035156,
+        "close": 307.79998779296875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -2291,13 +2295,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 302.29,
+            "ema21": 302.35,
             "ema21_3_sessions_ago": 299.14,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.054,
+            "ema_slope_pct_3_sessions": 1.075,
             "latest_low": 306.05,
-            "latest_close": 307.1,
-            "low_distance_pct": 1.24,
+            "latest_close": 307.8,
+            "low_distance_pct": 1.22,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2531,7 +2535,7 @@
       {
         "symbol": "IGIL",
         "name": "International Gemmological Institute (India) Ltd",
-        "close": 474.6000061035156,
+        "close": 474.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -2571,13 +2575,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 455.81,
+            "ema21": 455.76,
             "ema21_3_sessions_ago": 449.63,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.375,
+            "ema_slope_pct_3_sessions": 1.363,
             "latest_low": 461.6,
-            "latest_close": 474.6,
-            "low_distance_pct": 1.27,
+            "latest_close": 474.0,
+            "low_distance_pct": 1.28,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2643,7 +2647,7 @@
       {
         "symbol": "IOB",
         "name": "Indian Overseas Bank Ltd",
-        "close": 31.1200008392334,
+        "close": 31.200000762939453,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -2683,13 +2687,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 30.8,
+            "ema21": 30.81,
             "ema21_3_sessions_ago": 30.66,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.462,
+            "ema_slope_pct_3_sessions": 0.486,
             "latest_low": 30.86,
-            "latest_close": 31.12,
-            "low_distance_pct": 0.2,
+            "latest_close": 31.2,
+            "low_distance_pct": 0.17,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2699,7 +2703,7 @@
       {
         "symbol": "IZMO",
         "name": "Izmo Limited",
-        "close": 782.25,
+        "close": 783.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -2739,13 +2743,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 779.21,
+            "ema21": 779.27,
             "ema21_3_sessions_ago": 776.68,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.326,
+            "ema_slope_pct_3_sessions": 0.334,
             "latest_low": 775.55,
-            "latest_close": 782.25,
-            "low_distance_pct": -0.47,
+            "latest_close": 783.0,
+            "low_distance_pct": -0.48,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2867,7 +2871,7 @@
       {
         "symbol": "KICL",
         "name": "Kalyani Investment Company Limited",
-        "close": 4572.5,
+        "close": 4604.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -2907,13 +2911,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 4517.39,
+            "ema21": 4520.25,
             "ema21_3_sessions_ago": 4494.46,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.51,
+            "ema_slope_pct_3_sessions": 0.574,
             "latest_low": 4532.4,
-            "latest_close": 4572.5,
-            "low_distance_pct": 0.33,
+            "latest_close": 4604.0,
+            "low_distance_pct": 0.27,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2923,7 +2927,7 @@
       {
         "symbol": "KPRMILL",
         "name": "K.p.r. Mill Limited",
-        "close": 1241.199951171875,
+        "close": 1244.800048828125,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -2963,13 +2967,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 1202.58,
+            "ema21": 1202.91,
             "ema21_3_sessions_ago": 1190.09,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.049,
+            "ema_slope_pct_3_sessions": 1.077,
             "latest_low": 1215.0,
-            "latest_close": 1241.2,
-            "low_distance_pct": 1.03,
+            "latest_close": 1244.8,
+            "low_distance_pct": 1.01,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2979,7 +2983,7 @@
       {
         "symbol": "LALPATHLAB",
         "name": "Dr. Lal Path Labs Ltd.",
-        "close": 1999.5,
+        "close": 2000.0,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -3019,13 +3023,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 1996.96,
+            "ema21": 1997.0,
             "ema21_3_sessions_ago": 1989.96,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.352,
+            "ema_slope_pct_3_sessions": 0.354,
             "latest_low": 1991.3,
-            "latest_close": 1999.5,
-            "low_distance_pct": -0.28,
+            "latest_close": 2000.0,
+            "low_distance_pct": -0.29,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -3875,7 +3879,7 @@
       {
         "symbol": "QPOWER",
         "name": "Quality Power Electrical Equipments Ltd",
-        "close": 1709.0999755859375,
+        "close": 1711.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -3915,13 +3919,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 1615.75,
+            "ema21": 1615.92,
             "ema21_3_sessions_ago": 1587.05,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.809,
+            "ema_slope_pct_3_sessions": 1.819,
             "latest_low": 1642.4,
-            "latest_close": 1709.1,
-            "low_distance_pct": 1.65,
+            "latest_close": 1711.0,
+            "low_distance_pct": 1.64,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -3931,7 +3935,7 @@
       {
         "symbol": "QUADFUTURE",
         "name": "Quadrant Future Tek Ltd",
-        "close": 430.79998779296875,
+        "close": 432.8999938964844,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -3971,13 +3975,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 418.34,
+            "ema21": 418.53,
             "ema21_3_sessions_ago": 409.56,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 2.144,
+            "ema_slope_pct_3_sessions": 2.191,
             "latest_low": 426.1,
-            "latest_close": 430.8,
-            "low_distance_pct": 1.85,
+            "latest_close": 432.9,
+            "low_distance_pct": 1.81,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4043,7 +4047,7 @@
       {
         "symbol": "ROLEXRINGS",
         "name": "Rolex Rings Ltd",
-        "close": 199.38999938964844,
+        "close": 199.8699951171875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -4083,13 +4087,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 193.39,
+            "ema21": 193.43,
             "ema21_3_sessions_ago": 191.48,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.997,
+            "ema_slope_pct_3_sessions": 1.02,
             "latest_low": 195.75,
-            "latest_close": 199.39,
-            "low_distance_pct": 1.22,
+            "latest_close": 199.87,
+            "low_distance_pct": 1.2,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4099,7 +4103,7 @@
       {
         "symbol": "SANOFI",
         "name": "Sanofi India Limited",
-        "close": 3305.300048828125,
+        "close": 3309.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -4139,13 +4143,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 3256.62,
+            "ema21": 3256.96,
             "ema21_3_sessions_ago": 3246.63,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.308,
+            "ema_slope_pct_3_sessions": 0.318,
             "latest_low": 3261.0,
-            "latest_close": 3305.3,
-            "low_distance_pct": 0.13,
+            "latest_close": 3309.0,
+            "low_distance_pct": 0.12,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4155,7 +4159,7 @@
       {
         "symbol": "SENORES",
         "name": "Senores Pharmaceuticals Ltd",
-        "close": 1183.0999755859375,
+        "close": 1177.9000244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -4195,13 +4199,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 1170.74,
+            "ema21": 1170.26,
             "ema21_3_sessions_ago": 1166.54,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.36,
+            "ema_slope_pct_3_sessions": 0.319,
             "latest_low": 1172.5,
-            "latest_close": 1183.1,
-            "low_distance_pct": 0.15,
+            "latest_close": 1177.9,
+            "low_distance_pct": 0.19,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4211,7 +4215,7 @@
       {
         "symbol": "SHYAMMETL",
         "name": "Shyam Metalics & Energy Ltd",
-        "close": 1350.300048828125,
+        "close": 1357.0,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -4251,13 +4255,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 1321.89,
+            "ema21": 1322.5,
             "ema21_3_sessions_ago": 1311.91,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.761,
+            "ema_slope_pct_3_sessions": 0.808,
             "latest_low": 1344.2,
-            "latest_close": 1350.3,
-            "low_distance_pct": 1.69,
+            "latest_close": 1357.0,
+            "low_distance_pct": 1.64,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4323,7 +4327,7 @@
       {
         "symbol": "SPORTKING",
         "name": "Sportking India Ltd",
-        "close": 240.5500030517578,
+        "close": 240.39999389648438,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -4363,13 +4367,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 239.57,
+            "ema21": 239.56,
             "ema21_3_sessions_ago": 238.01,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.658,
+            "ema_slope_pct_3_sessions": 0.652,
             "latest_low": 238.0,
-            "latest_close": 240.55,
-            "low_distance_pct": -0.66,
+            "latest_close": 240.4,
+            "low_distance_pct": -0.65,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4379,7 +4383,7 @@
       {
         "symbol": "SUMMITSEC",
         "name": "Summit Securities Limited",
-        "close": 1411.199951171875,
+        "close": 1430.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -4419,13 +4423,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 1389.73,
+            "ema21": 1391.44,
             "ema21_3_sessions_ago": 1386.55,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.23,
+            "ema_slope_pct_3_sessions": 0.353,
             "latest_low": 1383.6,
-            "latest_close": 1411.2,
-            "low_distance_pct": -0.44,
+            "latest_close": 1430.0,
+            "low_distance_pct": -0.56,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4435,7 +4439,7 @@
       {
         "symbol": "SUNTECK",
         "name": "Sunteck Realty Limited",
-        "close": 330.70001220703125,
+        "close": 330.04998779296875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -4475,13 +4479,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 319.67,
+            "ema21": 319.61,
             "ema21_3_sessions_ago": 318.35,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.413,
+            "ema_slope_pct_3_sessions": 0.394,
             "latest_low": 316.0,
-            "latest_close": 330.7,
-            "low_distance_pct": -1.15,
+            "latest_close": 330.05,
+            "low_distance_pct": -1.13,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4659,7 +4663,7 @@
       {
         "symbol": "TEXRAIL",
         "name": "Texmaco Rail & Engineering Limited",
-        "close": 120.73999786376953,
+        "close": 121.0199966430664,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -4699,13 +4703,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 117.35,
+            "ema21": 117.37,
             "ema21_3_sessions_ago": 116.58,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.655,
+            "ema_slope_pct_3_sessions": 0.676,
             "latest_low": 116.61,
-            "latest_close": 120.74,
-            "low_distance_pct": -0.63,
+            "latest_close": 121.02,
+            "low_distance_pct": -0.65,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4771,7 +4775,7 @@
       {
         "symbol": "UNIMECH",
         "name": "Unimech Aerospace and Manufacturing Ltd",
-        "close": 1896.199951171875,
+        "close": 1898.0999755859375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -4811,13 +4815,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 1860.37,
+            "ema21": 1860.54,
             "ema21_3_sessions_ago": 1845.08,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.829,
+            "ema_slope_pct_3_sessions": 0.838,
             "latest_low": 1835.0,
-            "latest_close": 1896.2,
-            "low_distance_pct": -1.36,
+            "latest_close": 1898.1,
+            "low_distance_pct": -1.37,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4883,7 +4887,7 @@
       {
         "symbol": "VIJAYA",
         "name": "Vijaya Diagnostic Centre Ltd",
-        "close": 1611.5999755859375,
+        "close": 1615.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -4923,13 +4927,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 1564.02,
+            "ema21": 1564.32,
             "ema21_3_sessions_ago": 1552.86,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.718,
+            "ema_slope_pct_3_sessions": 0.738,
             "latest_low": 1571.3,
-            "latest_close": 1611.6,
-            "low_distance_pct": 0.47,
+            "latest_close": 1615.0,
+            "low_distance_pct": 0.45,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4939,7 +4943,7 @@
       {
         "symbol": "VINCOFE",
         "name": "Vintage Coffee & Beverages Ltd",
-        "close": 157.02999877929688,
+        "close": 157.1999969482422,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -4979,13 +4983,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 153.89,
+            "ema21": 153.9,
             "ema21_3_sessions_ago": 153.08,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.53,
+            "ema_slope_pct_3_sessions": 0.54,
             "latest_low": 154.0,
-            "latest_close": 157.03,
-            "low_distance_pct": 0.07,
+            "latest_close": 157.2,
+            "low_distance_pct": 0.06,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4995,7 +4999,7 @@
       {
         "symbol": "VIYASH",
         "name": "Viyash Scientific Ltd",
-        "close": 233.64999389648438,
+        "close": 234.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-11",
         "last_candle_repaired": true,
@@ -5035,69 +5039,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-11",
-            "ema21": 231.93,
+            "ema21": 231.96,
             "ema21_3_sessions_ago": 231.51,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.184,
+            "ema_slope_pct_3_sessions": 0.198,
             "latest_low": 227.71,
-            "latest_close": 233.65,
-            "low_distance_pct": -1.82,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1
-          }
-        }
-      },
-      {
-        "symbol": "VTL",
-        "name": "Vardhman Textiles Limited",
-        "close": 526.2000122070312,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-11",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 2.015,
-            "low_variation_pct": 1.125,
-            "total_range_pct": 4.398,
-            "max_high": 546.0,
-            "min_high": 535.0,
-            "max_low": 528.95,
-            "min_low": 523.0,
-            "common_overlap_low": 528.95,
-            "common_overlap_high": 535.0,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 546.0,
-            "previous_two_low": 523.0,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 535.0,
-            "mother_low": 523.0,
-            "inside_1_high": 546.0,
-            "inside_1_low": 528.95,
-            "inside_2_high": 537.4,
-            "inside_2_low": 525.0,
-            "lowest_inside_low": 525.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 1.869,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-11",
-            "ema21": 526.08,
-            "ema21_3_sessions_ago": 524.62,
-            "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.278,
-            "latest_low": 525.0,
-            "latest_close": 526.2,
-            "low_distance_pct": -0.21,
+            "latest_close": 234.0,
+            "low_distance_pct": -1.83,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -5133,7 +5081,5 @@
       "close_at_or_above_ema": true
     }
   },
-  "errors": [
-    "No daily OHLC data returned for ALIVUS"
-  ]
+  "errors": []
 }
