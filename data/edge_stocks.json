@@ -6,9 +6,9 @@
     "Mid Cap": "( {cash} ( 1 quarter ago net profit/reported profit after tax > 5 quarters ago net profit/reported profit after tax * 1.2 and quarterly net profit/reported profit after tax > 1 quarter ago net profit/reported profit after tax and yearly debt equity ratio < 0.5 and 31 days ago close > 20 and daily count(30, 1 where daily high = daily low) = 0 and market cap >= 30000 and market cap < 60000 ) )",
     "Large Cap": "( {cash} ( 1 quarter ago net profit/reported profit after tax > 5 quarters ago net profit/reported profit after tax * 1.2 and quarterly net profit/reported profit after tax > 1 quarter ago net profit/reported profit after tax and yearly debt equity ratio < 0.5 and 31 days ago close > 20 and daily count(30, 1 where daily high = daily low) = 0 and market cap >= 60000 and market cap <= 200000 ) )"
   },
-  "scanned_at": "2026-12-16T20:16:42+05:30",
-  "scan_date": "2026-12-16",
-  "total": 252.0,
+  "scanned_at": "2026-12-17T04:20:26+05:30",
+  "scan_date": "2026-12-17",
+  "total": 251.0,
   "stocks": [
     {
       "symbol": "ATHERENERG",
@@ -20,7 +20,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 11.0,
+        "sr": 10.0,
         "nsecode": "ATHERENERG",
         "name": "Ather Energy Ltd",
         "bsecode": "544397",
@@ -28,7 +28,7 @@
         "per_chg": -0.53,
         "volume": 1692742.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "AUBANK",
@@ -40,7 +40,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 19.0,
+        "sr": 18.0,
         "nsecode": "AUBANK",
         "name": "AU Small Finance Bank Ltd",
         "bsecode": "540611",
@@ -48,7 +48,7 @@
         "per_chg": -0.02,
         "volume": 3956207.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "AUROPHARMA",
@@ -60,7 +60,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 12.0,
+        "sr": 11.0,
         "nsecode": "AUROPHARMA",
         "name": "Aurobindo Pharma Limited",
         "bsecode": "524804",
@@ -68,7 +68,7 @@
         "per_chg": -1.83,
         "volume": 797546.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "BANKINDIA",
@@ -80,7 +80,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 26.0,
+        "sr": 25.0,
         "nsecode": "BANKINDIA",
         "name": "Bank Of India Ltd",
         "bsecode": "532149",
@@ -88,7 +88,7 @@
         "per_chg": -6.36,
         "volume": 17306248.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "BHEL",
@@ -100,7 +100,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 21.0,
+        "sr": 20.0,
         "nsecode": "BHEL",
         "name": "Bharat Heavy Electricals Limited",
         "bsecode": "500103",
@@ -108,7 +108,7 @@
         "per_chg": 3.05,
         "volume": 14067538.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "CANBK",
@@ -120,7 +120,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 28.0,
+        "sr": 27.0,
         "nsecode": "CANBK",
         "name": "Canara Bank Ltd",
         "bsecode": "532483",
@@ -128,7 +128,7 @@
         "per_chg": -2.88,
         "volume": 27943315.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "COFORGE",
@@ -140,7 +140,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 10.0,
+        "sr": 9.0,
         "nsecode": "COFORGE",
         "name": "Coforge (Niit Tech) Ltd",
         "bsecode": "532541",
@@ -148,7 +148,7 @@
         "per_chg": -1.25,
         "volume": 1449744.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ENRIN",
@@ -160,7 +160,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 7.0,
+        "sr": 6.0,
         "nsecode": "ENRIN",
         "name": "Siemens Energy India Ltd",
         "bsecode": null,
@@ -168,7 +168,7 @@
         "per_chg": -0.15,
         "volume": 643544.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "FEDERALBNK",
@@ -180,7 +180,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 22.0,
+        "sr": 21.0,
         "nsecode": "FEDERALBNK",
         "name": "The Federal Bank  Limited",
         "bsecode": "500469",
@@ -188,7 +188,7 @@
         "per_chg": -1.64,
         "volume": 5520450.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "FLUOROCHEM",
@@ -200,7 +200,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 4.0,
+        "sr": 3.0,
         "nsecode": "FLUOROCHEM",
         "name": "Gujarat Fluorochemicals Ltd",
         "bsecode": "542812",
@@ -208,7 +208,7 @@
         "per_chg": -0.82,
         "volume": 73118.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "GAIL",
@@ -220,7 +220,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 24.0,
+        "sr": 23.0,
         "nsecode": "GAIL",
         "name": "Gail (india) Limited",
         "bsecode": "532155",
@@ -228,7 +228,7 @@
         "per_chg": 0.33,
         "volume": 16249562.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "GVT&D",
@@ -240,7 +240,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 5.0,
+        "sr": 4.0,
         "nsecode": "GVT&D",
         "name": "GE Vernova T&D India Ltd",
         "bsecode": "522275",
@@ -248,7 +248,7 @@
         "per_chg": 1.57,
         "volume": 513330.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "INDIANB",
@@ -260,7 +260,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 20.0,
+        "sr": 19.0,
         "nsecode": "INDIANB",
         "name": "Indian Bank Ltd",
         "bsecode": "532814",
@@ -268,7 +268,7 @@
         "per_chg": -2.43,
         "volume": 2140227.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "INDUSINDBK",
@@ -280,7 +280,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 17.0,
+        "sr": 16.0,
         "nsecode": "INDUSINDBK",
         "name": "Indusind Bank Limited",
         "bsecode": "532187",
@@ -288,7 +288,7 @@
         "per_chg": 1.88,
         "volume": 3500396.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "MAHABANK",
@@ -300,7 +300,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 29.0,
+        "sr": 28.0,
         "nsecode": "MAHABANK",
         "name": "Bank Of Maharashtra Ltd",
         "bsecode": "532525",
@@ -308,7 +308,7 @@
         "per_chg": -9.03,
         "volume": 194760121.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "MANKIND",
@@ -320,7 +320,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 8.0,
+        "sr": 7.0,
         "nsecode": "MANKIND",
         "name": "Mankind Pharma Ltd",
         "bsecode": "543904",
@@ -328,7 +328,7 @@
         "per_chg": -0.57,
         "volume": 429016.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "MCX",
@@ -340,7 +340,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 6.0,
+        "sr": 5.0,
         "nsecode": "MCX",
         "name": "Multi Commodity Exchange Of India Limited",
         "bsecode": "534091",
@@ -348,7 +348,7 @@
         "per_chg": -0.2,
         "volume": 1817883.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "MOTHERSON",
@@ -360,7 +360,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 25.0,
+        "sr": 24.0,
         "nsecode": "MOTHERSON",
         "name": "Samvardhana Motherson International Ltd",
         "bsecode": "517334",
@@ -368,7 +368,7 @@
         "per_chg": -0.37,
         "volume": 57627023.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "NAUKRI",
@@ -380,7 +380,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 15.0,
+        "sr": 14.0,
         "nsecode": "NAUKRI",
         "name": "Info Edge (india) Limited",
         "bsecode": "532777",
@@ -388,27 +388,7 @@
         "per_chg": -2.85,
         "volume": 465797.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "NAVINFLUOR",
-      "name": "Navin Fluorine International Limited",
-      "close": 11689.0,
-      "change_pct": -0.74,
-      "volume": 170197.0,
-      "market_cap": null,
-      "market_cap_category": "Large Cap",
-      "market_cap_range_cr": "60,000–2,00,000",
-      "raw": {
-        "sr": 2.0,
-        "nsecode": "NAVINFLUOR",
-        "name": "Navin Fluorine International Limited",
-        "bsecode": "532504",
-        "close": 11689.0,
-        "per_chg": -0.74,
-        "volume": 170197.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "OBEROIRLTY",
@@ -420,7 +400,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 13.0,
+        "sr": 12.0,
         "nsecode": "OBEROIRLTY",
         "name": "Oberoi Realty Limited",
         "bsecode": "533273",
@@ -428,7 +408,7 @@
         "per_chg": -0.52,
         "volume": 192889.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "PAYTM",
@@ -440,7 +420,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 14.0,
+        "sr": 13.0,
         "nsecode": "PAYTM",
         "name": "One 97 Communications Ltd",
         "bsecode": "543396",
@@ -448,7 +428,7 @@
         "per_chg": 0.08,
         "volume": 2400891.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "PHOENIXLTD",
@@ -460,7 +440,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 9.0,
+        "sr": 8.0,
         "nsecode": "PHOENIXLTD",
         "name": "The Phoenix Mills Limited",
         "bsecode": "503100",
@@ -468,7 +448,7 @@
         "per_chg": -0.51,
         "volume": 363471.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "PNB",
@@ -480,7 +460,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 27.0,
+        "sr": 26.0,
         "nsecode": "PNB",
         "name": "Punjab National Bank Ltd",
         "bsecode": "532461",
@@ -488,7 +468,7 @@
         "per_chg": -1.41,
         "volume": 27909985.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "POLYCAB",
@@ -500,7 +480,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 3.0,
+        "sr": 2.0,
         "nsecode": "POLYCAB",
         "name": "Polycab India Ltd",
         "bsecode": "542652",
@@ -508,7 +488,7 @@
         "per_chg": -0.67,
         "volume": 212807.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "POWERINDIA",
@@ -528,7 +508,7 @@
         "per_chg": 1.19,
         "volume": 98609.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "SONACOMS",
@@ -540,7 +520,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 18.0,
+        "sr": 17.0,
         "nsecode": "SONACOMS",
         "name": "Sona BLW Precision Forgings Ltd",
         "bsecode": "543300",
@@ -548,7 +528,7 @@
         "per_chg": -1.8,
         "volume": 1665730.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "TATACONSUM",
@@ -560,7 +540,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 16.0,
+        "sr": 15.0,
         "nsecode": "TATACONSUM",
         "name": "TATA Consumer Products Ltd",
         "bsecode": "500800",
@@ -568,7 +548,7 @@
         "per_chg": 0.74,
         "volume": 638565.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "UNIONBANK",
@@ -580,7 +560,7 @@
       "market_cap_category": "Large Cap",
       "market_cap_range_cr": "60,000–2,00,000",
       "raw": {
-        "sr": 23.0,
+        "sr": 22.0,
         "nsecode": "UNIONBANK",
         "name": "Union Bank Of India Ltd",
         "bsecode": "532477",
@@ -588,7 +568,7 @@
         "per_chg": -4.84,
         "volume": 24506508.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ACUTAAS",
@@ -600,7 +580,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 6.0,
+        "sr": 7.0,
         "nsecode": "ACUTAAS",
         "name": "Acutaas Chemicals Ltd",
         "bsecode": "543349",
@@ -608,7 +588,7 @@
         "per_chg": 0.37,
         "volume": 232803.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "AJANTPHARM",
@@ -620,7 +600,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 7.0,
+        "sr": 8.0,
         "nsecode": "AJANTPHARM",
         "name": "Ajanta Pharma Limited",
         "bsecode": "532331",
@@ -628,7 +608,7 @@
         "per_chg": -1.72,
         "volume": 122378.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ASTRAL",
@@ -640,7 +620,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 15.0,
+        "sr": 16.0,
         "nsecode": "ASTRAL",
         "name": "Astral Ltd",
         "bsecode": "532830",
@@ -648,7 +628,7 @@
         "per_chg": -0.36,
         "volume": 278560.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "BDL",
@@ -660,7 +640,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 16.0,
+        "sr": 17.0,
         "nsecode": "BDL",
         "name": "Bharat Dynamics Ltd",
         "bsecode": "541143",
@@ -668,7 +648,7 @@
         "per_chg": -0.6,
         "volume": 579792.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "CPPLUS",
@@ -680,7 +660,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 5.0,
+        "sr": 6.0,
         "nsecode": "CPPLUS",
         "name": "Aditya Infotech Ltd",
         "bsecode": "544466",
@@ -688,7 +668,7 @@
         "per_chg": -1.73,
         "volume": 101990.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "CUPID",
@@ -700,7 +680,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 17.0,
+        "sr": 18.0,
         "nsecode": "CUPID",
         "name": "Cupid Limited",
         "bsecode": "530843",
@@ -708,7 +688,7 @@
         "per_chg": 0.83,
         "volume": 11487626.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "EMCURE",
@@ -720,7 +700,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 8.0,
+        "sr": 9.0,
         "nsecode": "EMCURE",
         "name": "Emcure Pharmaceuticals Ltd",
         "bsecode": "544210",
@@ -728,7 +708,7 @@
         "per_chg": -1.98,
         "volume": 125314.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "FORCEMOT",
@@ -748,7 +728,7 @@
         "per_chg": -0.41,
         "volume": 157775.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "HINDCOPPER",
@@ -760,7 +740,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 18.0,
+        "sr": 19.0,
         "nsecode": "HINDCOPPER",
         "name": "Hindustan Copper Limited",
         "bsecode": "513599",
@@ -768,7 +748,7 @@
         "per_chg": -1.56,
         "volume": 4699594.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "IOB",
@@ -780,7 +760,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 23.0,
+        "sr": 24.0,
         "nsecode": "IOB",
         "name": "Indian Overseas Bank Ltd",
         "bsecode": "532388",
@@ -788,7 +768,7 @@
         "per_chg": -1.75,
         "volume": 4356387.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ITCHOTELS",
@@ -800,7 +780,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 22.0,
+        "sr": 23.0,
         "nsecode": "ITCHOTELS",
         "name": "ITC Hotels Ltd",
         "bsecode": "544325",
@@ -808,7 +788,7 @@
         "per_chg": 0.18,
         "volume": 2590422.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KARURVYSYA",
@@ -820,7 +800,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 21.0,
+        "sr": 22.0,
         "nsecode": "KARURVYSYA",
         "name": "Karur Vysya Bank Limited",
         "bsecode": "590003",
@@ -828,7 +808,7 @@
         "per_chg": 0.36,
         "volume": 4351304.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KPRMILL",
@@ -840,7 +820,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 13.0,
+        "sr": 14.0,
         "nsecode": "KPRMILL",
         "name": "K.p.r. Mill Limited",
         "bsecode": "532889",
@@ -848,7 +828,7 @@
         "per_chg": 0.32,
         "volume": 328104.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "LALPATHLAB",
@@ -860,7 +840,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 10.0,
+        "sr": 11.0,
         "nsecode": "LALPATHLAB",
         "name": "Dr. Lal Path Labs Ltd.",
         "bsecode": "539524",
@@ -868,7 +848,27 @@
         "per_chg": -1.11,
         "volume": 263272.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "name": "Navin Fluorine International Limited",
+      "close": 11689.0,
+      "change_pct": -0.74,
+      "volume": 170197.0,
+      "market_cap": null,
+      "market_cap_category": "Mid Cap",
+      "market_cap_range_cr": "30,000–60,000",
+      "raw": {
+        "sr": 3.0,
+        "nsecode": "NAVINFLUOR",
+        "name": "Navin Fluorine International Limited",
+        "bsecode": "532504",
+        "close": 11689.0,
+        "per_chg": -0.74,
+        "volume": 170197.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "PATANJALI",
@@ -880,7 +880,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 19.0,
+        "sr": 20.0,
         "nsecode": "PATANJALI",
         "name": "Patanjali Foods Ltd",
         "bsecode": "500368",
@@ -888,7 +888,7 @@
         "per_chg": 0.15,
         "volume": 20628852.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "PETRONET",
@@ -900,7 +900,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 20.0,
+        "sr": 21.0,
         "nsecode": "PETRONET",
         "name": "Petronet Lng Limited",
         "bsecode": "532522",
@@ -908,7 +908,7 @@
         "per_chg": -1.39,
         "volume": 2263548.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "POLICYBZR",
@@ -920,7 +920,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 14.0,
+        "sr": 15.0,
         "nsecode": "POLICYBZR",
         "name": "PB Fintech Ltd",
         "bsecode": "543390",
@@ -928,7 +928,7 @@
         "per_chg": 2.16,
         "volume": 3298877.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "PTCIL",
@@ -948,7 +948,7 @@
         "per_chg": 1.57,
         "volume": 41801.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "RADICO",
@@ -960,7 +960,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 4.0,
+        "sr": 5.0,
         "nsecode": "RADICO",
         "name": "Radico Khaitan Limited",
         "bsecode": "532497",
@@ -968,7 +968,7 @@
         "per_chg": -0.11,
         "volume": 961520.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "SAILIFE",
@@ -980,7 +980,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 9.0,
+        "sr": 10.0,
         "nsecode": "SAILIFE",
         "name": "Sai Life Sciences Ltd",
         "bsecode": "544306",
@@ -988,7 +988,7 @@
         "per_chg": -0.36,
         "volume": 755302.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "SANSERA",
@@ -1000,7 +1000,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 3.0,
+        "sr": 4.0,
         "nsecode": "SANSERA",
         "name": "Sansera Engineering Ltd",
         "bsecode": "543358",
@@ -1008,7 +1008,7 @@
         "per_chg": -2.61,
         "volume": 749374.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "SHYAMMETL",
@@ -1020,7 +1020,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 12.0,
+        "sr": 13.0,
         "nsecode": "SHYAMMETL",
         "name": "Shyam Metalics & Energy Ltd",
         "bsecode": "543299",
@@ -1028,7 +1028,7 @@
         "per_chg": 1.44,
         "volume": 168568.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "SYRMA",
@@ -1040,7 +1040,7 @@
       "market_cap_category": "Mid Cap",
       "market_cap_range_cr": "30,000–60,000",
       "raw": {
-        "sr": 11.0,
+        "sr": 12.0,
         "nsecode": "SYRMA",
         "name": "Syrma SGS Technology Ltd",
         "bsecode": "543573",
@@ -1048,7 +1048,7 @@
         "per_chg": -0.86,
         "volume": 920986.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ACE",
@@ -1068,7 +1068,7 @@
         "per_chg": -0.56,
         "volume": 269729.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "AEROFLEX",
@@ -1080,7 +1080,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 104.0,
+        "sr": 103.0,
         "nsecode": "AEROFLEX",
         "name": "Aeroflex Industries Ltd",
         "bsecode": "543972",
@@ -1088,7 +1088,7 @@
         "per_chg": -0.56,
         "volume": 560842.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "AETHER",
@@ -1108,7 +1108,7 @@
         "per_chg": 1.72,
         "volume": 208381.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "AFFLE",
@@ -1128,7 +1128,7 @@
         "per_chg": -3.05,
         "volume": 213807.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "AGIIL",
@@ -1140,7 +1140,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 117.0,
+        "sr": 116.0,
         "nsecode": "AGIIL",
         "name": "AGI Infra Ltd",
         "bsecode": "539042",
@@ -1148,7 +1148,7 @@
         "per_chg": 1.87,
         "volume": 5246607.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "AHCL",
@@ -1160,7 +1160,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 200.0,
+        "sr": 199.0,
         "nsecode": "AHCL",
         "name": "Anlon Healthcare Ltd",
         "bsecode": "544497",
@@ -1168,7 +1168,7 @@
         "per_chg": -4.69,
         "volume": 2474639.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "AKUMS",
@@ -1188,7 +1188,7 @@
         "per_chg": -0.35,
         "volume": 413523.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ALIVUS",
@@ -1208,7 +1208,7 @@
         "per_chg": -0.06,
         "volume": 102200.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ALLDIGI",
@@ -1228,7 +1228,7 @@
         "per_chg": 0.03,
         "volume": 3359.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ANTELOPUS",
@@ -1248,7 +1248,7 @@
         "per_chg": -1.35,
         "volume": 44151.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "APOLLO",
@@ -1260,7 +1260,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 110.0,
+        "sr": 109.0,
         "nsecode": "APOLLO",
         "name": "Apollo Micro Systems Ltd",
         "bsecode": "540879",
@@ -1268,7 +1268,7 @@
         "per_chg": -0.69,
         "volume": 4618577.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ARIS",
@@ -1280,7 +1280,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 157.0,
+        "sr": 156.0,
         "nsecode": "ARIS",
         "name": "Arisinfra Solutions Ltd",
         "bsecode": "544419",
@@ -1288,7 +1288,7 @@
         "per_chg": -2.15,
         "volume": 498131.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ASIANENE",
@@ -1300,7 +1300,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 128.0,
+        "sr": 127.0,
         "nsecode": "ASIANENE",
         "name": "Asian Energy Services Ltd",
         "bsecode": "530355",
@@ -1308,7 +1308,7 @@
         "per_chg": -5.13,
         "volume": 173401.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ASKAUTOLTD",
@@ -1328,7 +1328,7 @@
         "per_chg": -2.31,
         "volume": 153391.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "AUTOAXLES",
@@ -1348,7 +1348,7 @@
         "per_chg": 1.58,
         "volume": 4327.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "AVALON",
@@ -1368,7 +1368,7 @@
         "per_chg": -1.96,
         "volume": 91845.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "AVANTEL",
@@ -1380,7 +1380,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 175.0,
+        "sr": 174.0,
         "nsecode": "AVANTEL",
         "name": "Avantel Ltd",
         "bsecode": "532406",
@@ -1388,7 +1388,7 @@
         "per_chg": 0.74,
         "volume": 524587.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "AYMSYNTEX",
@@ -1400,7 +1400,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 145.0,
+        "sr": 144.0,
         "nsecode": "AYMSYNTEX",
         "name": "Aym Syntex Limited",
         "bsecode": "508933",
@@ -1408,7 +1408,7 @@
         "per_chg": 0.45,
         "volume": 56012.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "BALAJITELE",
@@ -1428,7 +1428,7 @@
         "per_chg": -1.97,
         "volume": 28350.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "BANDHANBNK",
@@ -1440,7 +1440,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 172.0,
+        "sr": 171.0,
         "nsecode": "BANDHANBNK",
         "name": "Bandhan Bank Ltd",
         "bsecode": "541153",
@@ -1448,7 +1448,7 @@
         "per_chg": -2.29,
         "volume": 15267335.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "BECTORFOOD",
@@ -1460,7 +1460,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 152.0,
+        "sr": 151.0,
         "nsecode": "BECTORFOOD",
         "name": "Mrs Bectors Food Specialities Ltd",
         "bsecode": "543253",
@@ -1468,7 +1468,7 @@
         "per_chg": 1.0,
         "volume": 436515.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "BEML",
@@ -1488,7 +1488,7 @@
         "per_chg": -1.03,
         "volume": 466778.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "BHAGERIA",
@@ -1500,7 +1500,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 127.0,
+        "sr": 126.0,
         "nsecode": "BHAGERIA",
         "name": "Bhageria Industries Limited",
         "bsecode": "530803",
@@ -1508,7 +1508,7 @@
         "per_chg": -3.4,
         "volume": 132567.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "BLUSPRING",
@@ -1520,7 +1520,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 174.0,
+        "sr": 173.0,
         "nsecode": "BLUSPRING",
         "name": "Bluspring Enterprises Ltd",
         "bsecode": "544414",
@@ -1528,27 +1528,27 @@
         "per_chg": -2.34,
         "volume": 133248.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
-      "symbol": "BUTTERFLY",
-      "name": "Butterfly Gandhimathi Appliances Limited",
-      "close": 558.7,
-      "change_pct": -1.61,
-      "volume": 4628.0,
+      "symbol": "BOROSCI",
+      "name": "Borosil Scientific Ltd",
+      "close": 113.85,
+      "change_pct": 3.51,
+      "volume": 280864.0,
       "market_cap": null,
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 92.0,
-        "nsecode": "BUTTERFLY",
-        "name": "Butterfly Gandhimathi Appliances Limited",
-        "bsecode": "517421",
-        "close": 558.7,
-        "per_chg": -1.61,
-        "volume": 4628.0
+        "sr": 180.0,
+        "nsecode": "BOROSCI",
+        "name": "Borosil Scientific Ltd",
+        "bsecode": "544184",
+        "close": 113.85,
+        "per_chg": 3.51,
+        "volume": 280864.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "CAPITALSFB",
@@ -1560,7 +1560,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 139.0,
+        "sr": 138.0,
         "nsecode": "CAPITALSFB",
         "name": "Capital Small Finance Bank Ltd",
         "bsecode": null,
@@ -1568,7 +1568,7 @@
         "per_chg": -1.77,
         "volume": 19332.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "CARERATING",
@@ -1588,7 +1588,7 @@
         "per_chg": -0.58,
         "volume": 47052.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "CARTRADE",
@@ -1608,7 +1608,7 @@
         "per_chg": 2.93,
         "volume": 548025.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "CHENNPETRO",
@@ -1628,7 +1628,7 @@
         "per_chg": -1.15,
         "volume": 453589.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "CLSEL",
@@ -1640,7 +1640,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 142.0,
+        "sr": 141.0,
         "nsecode": "CLSEL",
         "name": "Chamanlal Setia Exports Ltd",
         "bsecode": "530307",
@@ -1648,7 +1648,7 @@
         "per_chg": -1.5,
         "volume": 21699.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "CONCORDBIO",
@@ -1668,7 +1668,7 @@
         "per_chg": 0.34,
         "volume": 215807.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "CSBBANK",
@@ -1680,7 +1680,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 138.0,
+        "sr": 137.0,
         "nsecode": "CSBBANK",
         "name": "CSB Bank Ltd",
         "bsecode": "542867",
@@ -1688,7 +1688,7 @@
         "per_chg": -1.49,
         "volume": 229575.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "CUB",
@@ -1700,7 +1700,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 160.0,
+        "sr": 159.0,
         "nsecode": "CUB",
         "name": "City Union Bank Limited",
         "bsecode": "532210",
@@ -1708,7 +1708,7 @@
         "per_chg": -3.43,
         "volume": 6271646.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "CYIENTDLM",
@@ -1728,7 +1728,7 @@
         "per_chg": -1.77,
         "volume": 61487.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "DATAMATICS",
@@ -1748,7 +1748,7 @@
         "per_chg": 0.22,
         "volume": 43195.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "DCBBANK",
@@ -1760,7 +1760,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 156.0,
+        "sr": 155.0,
         "nsecode": "DCBBANK",
         "name": "Dcb Bank Limited",
         "bsecode": "532772",
@@ -1768,7 +1768,7 @@
         "per_chg": -4.65,
         "volume": 2351354.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "DEEPAKNTR",
@@ -1788,7 +1788,7 @@
         "per_chg": 0.82,
         "volume": 186972.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "DHANBANK",
@@ -1808,7 +1808,7 @@
         "per_chg": -2.74,
         "volume": 3412272.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "DIACABS",
@@ -1820,7 +1820,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 111.0,
+        "sr": 110.0,
         "nsecode": "DIACABS",
         "name": "Diamond Power Infrastructure Ltd",
         "bsecode": "522163",
@@ -1828,7 +1828,7 @@
         "per_chg": -0.14,
         "volume": 1686099.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "DIVGIITTS",
@@ -1848,7 +1848,7 @@
         "per_chg": 0.73,
         "volume": 60626.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "DOLLAR",
@@ -1860,7 +1860,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 147.0,
+        "sr": 146.0,
         "nsecode": "DOLLAR",
         "name": "Dollar Industries Ltd",
         "bsecode": null,
@@ -1868,7 +1868,7 @@
         "per_chg": -2.73,
         "volume": 96126.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "E2E",
@@ -1880,7 +1880,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 109.0,
+        "sr": 108.0,
         "nsecode": "E2E",
         "name": "E2E Networks Ltd",
         "bsecode": "535080",
@@ -1888,7 +1888,7 @@
         "per_chg": -3.18,
         "volume": 804674.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "EIHOTEL",
@@ -1900,7 +1900,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 123.0,
+        "sr": 122.0,
         "nsecode": "EIHOTEL",
         "name": "Eih Limited",
         "bsecode": "500840",
@@ -1908,7 +1908,7 @@
         "per_chg": 1.37,
         "volume": 1212727.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ELGIEQUIP",
@@ -1928,7 +1928,7 @@
         "per_chg": -1.11,
         "volume": 129650.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ENGINERSIN",
@@ -1940,7 +1940,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 132.0,
+        "sr": 131.0,
         "nsecode": "ENGINERSIN",
         "name": "Engineers India Limited",
         "bsecode": "532178",
@@ -1948,7 +1948,7 @@
         "per_chg": 0.58,
         "volume": 1847557.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ENTERO",
@@ -1968,7 +1968,7 @@
         "per_chg": -1.67,
         "volume": 69238.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "EQUITASBNK",
@@ -1988,7 +1988,7 @@
         "per_chg": -1.8,
         "volume": 4241934.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ESAFSFB",
@@ -2008,7 +2008,7 @@
         "per_chg": 0.27,
         "volume": 509856.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ETHOSLTD",
@@ -2028,7 +2028,7 @@
         "per_chg": 0.55,
         "volume": 27054.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "EUREKAFORB",
@@ -2040,7 +2040,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 114.0,
+        "sr": 113.0,
         "nsecode": "EUREKAFORB",
         "name": "Eureka Forbes Ltd",
         "bsecode": "543482",
@@ -2048,7 +2048,7 @@
         "per_chg": -0.14,
         "volume": 157701.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "EUROPRATIK",
@@ -2060,7 +2060,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 162.0,
+        "sr": 161.0,
         "nsecode": "EUROPRATIK",
         "name": "Euro Pratik Sales Ltd",
         "bsecode": "544519",
@@ -2068,7 +2068,7 @@
         "per_chg": -2.15,
         "volume": 76379.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "EXPLEOSOL",
@@ -2088,7 +2088,7 @@
         "per_chg": -0.64,
         "volume": 9502.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "FINCABLES",
@@ -2108,7 +2108,7 @@
         "per_chg": -2.57,
         "volume": 593297.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "FIRSTCRY",
@@ -2120,7 +2120,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 170.0,
+        "sr": 169.0,
         "nsecode": "FIRSTCRY",
         "name": "Brainbees Solutions Ltd",
         "bsecode": "544226",
@@ -2128,7 +2128,7 @@
         "per_chg": -0.69,
         "volume": 754569.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "FOSECOIND",
@@ -2148,7 +2148,7 @@
         "per_chg": -0.22,
         "volume": 3035.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "GALAPREC",
@@ -2168,7 +2168,7 @@
         "per_chg": 0.04,
         "volume": 1023654.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "GMBREW",
@@ -2188,7 +2188,7 @@
         "per_chg": -1.8,
         "volume": 11785.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "GNA",
@@ -2200,7 +2200,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 100.0,
+        "sr": 99.0,
         "nsecode": "GNA",
         "name": "Gna Axles Limited",
         "bsecode": "540124",
@@ -2208,7 +2208,7 @@
         "per_chg": -1.82,
         "volume": 111381.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "GOKULAGRO",
@@ -2220,7 +2220,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 163.0,
+        "sr": 162.0,
         "nsecode": "GOKULAGRO",
         "name": "Gokul Agro Resources Limited",
         "bsecode": "539725",
@@ -2228,7 +2228,7 @@
         "per_chg": -3.54,
         "volume": 172330.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "GOPAL",
@@ -2240,7 +2240,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 140.0,
+        "sr": 139.0,
         "nsecode": "GOPAL",
         "name": "Gopal Snacks Ltd",
         "bsecode": "544140",
@@ -2248,7 +2248,7 @@
         "per_chg": 0.06,
         "volume": 32098.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "GPPL",
@@ -2260,7 +2260,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 169.0,
+        "sr": 168.0,
         "nsecode": "GPPL",
         "name": "Gujarat Pipavav Port Limited",
         "bsecode": "533248",
@@ -2268,7 +2268,7 @@
         "per_chg": -0.31,
         "volume": 342324.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "GPTHEALTH",
@@ -2280,7 +2280,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 177.0,
+        "sr": 176.0,
         "nsecode": "GPTHEALTH",
         "name": "GPT Healthcare Ltd",
         "bsecode": "544131",
@@ -2288,7 +2288,7 @@
         "per_chg": 0.28,
         "volume": 37752.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "GRANULES",
@@ -2308,7 +2308,7 @@
         "per_chg": -1.24,
         "volume": 795329.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "GRINDWELL",
@@ -2328,7 +2328,7 @@
         "per_chg": 0.76,
         "volume": 53068.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "GUJALKALI",
@@ -2340,7 +2340,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 93.0,
+        "sr": 92.0,
         "nsecode": "GUJALKALI",
         "name": "Gujarat Alkalies And Chemicals Limited",
         "bsecode": "530001",
@@ -2348,7 +2348,7 @@
         "per_chg": -2.8,
         "volume": 84285.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "HAPPYFORGE",
@@ -2368,7 +2368,7 @@
         "per_chg": -0.76,
         "volume": 162841.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "HEGAM",
@@ -2380,7 +2380,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 125.0,
+        "sr": 124.0,
         "nsecode": "HEGAM",
         "name": "HEG Advanced Materials Ltd",
         "bsecode": "509631",
@@ -2388,7 +2388,7 @@
         "per_chg": -0.58,
         "volume": 2921198.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "HSCL",
@@ -2408,7 +2408,7 @@
         "per_chg": -2.95,
         "volume": 971226.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "IBULLSLTD",
@@ -2420,7 +2420,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 198.0,
+        "sr": 197.0,
         "nsecode": "IBULLSLTD",
         "name": "Indiabulls Limited",
         "bsecode": "533520",
@@ -2428,7 +2428,7 @@
         "per_chg": -0.8,
         "volume": 7087436.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "IDEAFORGE",
@@ -2448,7 +2448,7 @@
         "per_chg": 2.7,
         "volume": 581765.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "IFGLEXPOR",
@@ -2460,7 +2460,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 167.0,
+        "sr": 166.0,
         "nsecode": "IFGLEXPOR",
         "name": "IFGL Refractories Ltd",
         "bsecode": "540774",
@@ -2468,7 +2468,7 @@
         "per_chg": -6.91,
         "volume": 72317.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "IGIL",
@@ -2480,7 +2480,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 106.0,
+        "sr": 105.0,
         "nsecode": "IGIL",
         "name": "International Gemmological Institute (India) Ltd",
         "bsecode": "544311",
@@ -2488,7 +2488,7 @@
         "per_chg": -4.02,
         "volume": 1932100.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "IGPL",
@@ -2500,7 +2500,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 99.0,
+        "sr": 98.0,
         "nsecode": "IGPL",
         "name": "Ig Petrochemicals Limited",
         "bsecode": "500199",
@@ -2508,7 +2508,7 @@
         "per_chg": 0.6,
         "volume": 15334.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "IKIO",
@@ -2520,7 +2520,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 164.0,
+        "sr": 163.0,
         "nsecode": "IKIO",
         "name": "IKIO Lighting Ltd",
         "bsecode": "543923",
@@ -2528,7 +2528,7 @@
         "per_chg": -0.81,
         "volume": 51891.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "IKS",
@@ -2548,7 +2548,7 @@
         "per_chg": -0.5,
         "volume": 67359.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "INDIACEM",
@@ -2560,7 +2560,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 141.0,
+        "sr": 140.0,
         "nsecode": "INDIACEM",
         "name": "The India Cements Limited",
         "bsecode": "530005",
@@ -2568,7 +2568,7 @@
         "per_chg": -3.25,
         "volume": 373420.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "INDOTECH",
@@ -2588,7 +2588,7 @@
         "per_chg": -0.73,
         "volume": 26384.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "INDSWFTLAB",
@@ -2600,7 +2600,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 129.0,
+        "sr": 128.0,
         "nsecode": "INDSWFTLAB",
         "name": "Ind-swift Laboratories Limited",
         "bsecode": "532305",
@@ -2608,7 +2608,7 @@
         "per_chg": -1.1,
         "volume": 411948.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "INOXGREEN",
@@ -2628,7 +2628,7 @@
         "per_chg": -1.62,
         "volume": 551042.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "IOLCP",
@@ -2640,7 +2640,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 166.0,
+        "sr": 165.0,
         "nsecode": "IOLCP",
         "name": "Iol Chemicals And Pharmaceuticals Limited",
         "bsecode": "524164",
@@ -2648,7 +2648,7 @@
         "per_chg": -4.44,
         "volume": 1480233.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "IRISDOREME",
@@ -2668,7 +2668,7 @@
         "per_chg": 2.59,
         "volume": 329366.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "ISGEC",
@@ -2688,7 +2688,7 @@
         "per_chg": -0.81,
         "volume": 15444.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "IVALUE",
@@ -2700,7 +2700,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 136.0,
+        "sr": 135.0,
         "nsecode": "IVALUE",
         "name": "Ivalue Infosolutions Ltd",
         "bsecode": "544523",
@@ -2708,7 +2708,7 @@
         "per_chg": -4.13,
         "volume": 1643040.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "IXIGO",
@@ -2720,7 +2720,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 168.0,
+        "sr": 167.0,
         "nsecode": "IXIGO",
         "name": "Le Travenues Technology Ltd",
         "bsecode": "544192",
@@ -2728,7 +2728,7 @@
         "per_chg": -5.57,
         "volume": 2981726.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "IZMO",
@@ -2748,7 +2748,7 @@
         "per_chg": -2.03,
         "volume": 53289.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "JASH",
@@ -2760,7 +2760,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 94.0,
+        "sr": 93.0,
         "nsecode": "JASH",
         "name": "Jash Engineering Ltd",
         "bsecode": "535019",
@@ -2768,7 +2768,7 @@
         "per_chg": -1.93,
         "volume": 91798.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "JGCHEM",
@@ -2780,7 +2780,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 103.0,
+        "sr": 102.0,
         "nsecode": "JGCHEM",
         "name": "J.G.Chemicals Ltd",
         "bsecode": null,
@@ -2788,7 +2788,7 @@
         "per_chg": 2.43,
         "volume": 3659773.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "JNKINDIA",
@@ -2800,7 +2800,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 126.0,
+        "sr": 125.0,
         "nsecode": "JNKINDIA",
         "name": "JNK India Ltd",
         "bsecode": "544167",
@@ -2808,7 +2808,7 @@
         "per_chg": 0.1,
         "volume": 84430.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "JSFB",
@@ -2820,7 +2820,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 121.0,
+        "sr": 120.0,
         "nsecode": "JSFB",
         "name": "Jana Small Finance Bank Ltd",
         "bsecode": null,
@@ -2828,7 +2828,7 @@
         "per_chg": -1.03,
         "volume": 399283.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "JUBLINGREA",
@@ -2848,7 +2848,7 @@
         "per_chg": -0.34,
         "volume": 183704.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "JUNIPER",
@@ -2860,7 +2860,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 153.0,
+        "sr": 152.0,
         "nsecode": "JUNIPER",
         "name": "Juniper Hotels Ltd",
         "bsecode": "544129",
@@ -2868,7 +2868,7 @@
         "per_chg": 4.82,
         "volume": 3518762.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KABRAEXTRU",
@@ -2888,7 +2888,7 @@
         "per_chg": -2.7,
         "volume": 27435.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KAJARIACER",
@@ -2908,7 +2908,7 @@
         "per_chg": 1.08,
         "volume": 246915.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KDDL",
@@ -2928,7 +2928,7 @@
         "per_chg": -2.07,
         "volume": 20724.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KENNAMET",
@@ -2948,7 +2948,7 @@
         "per_chg": -0.85,
         "volume": 12250.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KICL",
@@ -2968,7 +2968,7 @@
         "per_chg": -1.68,
         "volume": 1031.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KIOCL",
@@ -2980,7 +2980,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 130.0,
+        "sr": 129.0,
         "nsecode": "KIOCL",
         "name": "Kiocl Limited",
         "bsecode": null,
@@ -2988,7 +2988,7 @@
         "per_chg": 0.23,
         "volume": 18981.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KIRLPNU",
@@ -3008,7 +3008,7 @@
         "per_chg": 1.12,
         "volume": 94268.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KKCL",
@@ -3020,7 +3020,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 119.0,
+        "sr": 118.0,
         "nsecode": "KKCL",
         "name": "Kewal Kiran Clothing Limited",
         "bsecode": "532732",
@@ -3028,7 +3028,7 @@
         "per_chg": -3.17,
         "volume": 74415.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KOVAI",
@@ -3048,7 +3048,7 @@
         "per_chg": -1.77,
         "volume": 2814.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KRN",
@@ -3068,7 +3068,7 @@
         "per_chg": 1.03,
         "volume": 310460.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KROSS",
@@ -3080,7 +3080,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 143.0,
+        "sr": 142.0,
         "nsecode": "KROSS",
         "name": "Kross Ltd",
         "bsecode": "544253",
@@ -3088,7 +3088,7 @@
         "per_chg": 0.44,
         "volume": 380452.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "KTKBANK",
@@ -3100,7 +3100,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 133.0,
+        "sr": 132.0,
         "nsecode": "KTKBANK",
         "name": "The Karnataka Bank Limited",
         "bsecode": "532652",
@@ -3108,7 +3108,7 @@
         "per_chg": -4.11,
         "volume": 1177322.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "LMW",
@@ -3128,7 +3128,7 @@
         "per_chg": -2.91,
         "volume": 11377.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "LOTUSDEV",
@@ -3140,7 +3140,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 148.0,
+        "sr": 147.0,
         "nsecode": "LOTUSDEV",
         "name": "Sri Lotus Developers & Realty Ltd",
         "bsecode": "544469",
@@ -3148,7 +3148,7 @@
         "per_chg": 2.23,
         "volume": 4512629.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "MACPOWER",
@@ -3168,7 +3168,7 @@
         "per_chg": -1.91,
         "volume": 20459.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "MAHASTEEL",
@@ -3188,7 +3188,7 @@
         "per_chg": -2.77,
         "volume": 823.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "MANINDS",
@@ -3208,7 +3208,7 @@
         "per_chg": 5.02,
         "volume": 668088.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "MARINE",
@@ -3220,7 +3220,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 108.0,
+        "sr": 107.0,
         "nsecode": "MARINE",
         "name": "Marine Electricals (India) Ltd",
         "bsecode": "535119",
@@ -3228,7 +3228,7 @@
         "per_chg": -5.18,
         "volume": 5860288.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "MASTERTR",
@@ -3248,7 +3248,7 @@
         "per_chg": -0.02,
         "volume": 154384.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "MATRIMONY",
@@ -3260,7 +3260,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 97.0,
+        "sr": 96.0,
         "nsecode": "MATRIMONY",
         "name": "Matrimony.com Ltd",
         "bsecode": "540704",
@@ -3268,7 +3268,7 @@
         "per_chg": -1.48,
         "volume": 3681.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "MAYURUNIQ",
@@ -3288,7 +3288,7 @@
         "per_chg": -0.89,
         "volume": 60669.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "MBEL",
@@ -3300,7 +3300,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 134.0,
+        "sr": 133.0,
         "nsecode": "MBEL",
         "name": "M & B Engineering Ltd",
         "bsecode": "544470",
@@ -3308,7 +3308,7 @@
         "per_chg": 2.7,
         "volume": 147003.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "MENONBE",
@@ -3320,7 +3320,7 @@
       "market_cap_category": "Small Cap",
       "market_cap_range_cr": "1,000–30,000",
       "raw": {
-        "sr": 115.0,
+        "sr": 114.0,
         "nsecode": "MENONBE",
         "name": "Menon Bearings Limited",
         "bsecode": "523828",
@@ -3328,7 +3328,7 @@
         "per_chg": 4.03,
         "volume": 737137.0
       },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
     },
     {
       "symbol": "METROPOLIS",
@@ -3347,6 +3347,1708 @@
         "close": 623.45,
         "per_chg": 0.25,
         "volume": 120795.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "MIDHANI",
+      "name": "Mishra Dhatu Nigam Ltd",
+      "close": 381.4,
+      "change_pct": -0.79,
+      "volume": 320535.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 119.0,
+        "nsecode": "MIDHANI",
+        "name": "Mishra Dhatu Nigam Ltd",
+        "bsecode": "541195",
+        "close": 381.4,
+        "per_chg": -0.79,
+        "volume": 320535.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "MOREPENLAB",
+      "name": "Morepen Laboratories Limited",
+      "close": 79.35,
+      "change_pct": -1.36,
+      "volume": 1513513.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 186.0,
+        "nsecode": "MOREPENLAB",
+        "name": "Morepen Laboratories Limited",
+        "bsecode": "500288",
+        "close": 79.35,
+        "per_chg": -1.36,
+        "volume": 1513513.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "MPSLTD",
+      "name": "Mps Limited",
+      "close": 2053.1,
+      "change_pct": 1.46,
+      "volume": 19873.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 20.0,
+        "nsecode": "MPSLTD",
+        "name": "Mps Limited",
+        "bsecode": "532440",
+        "close": 2053.1,
+        "per_chg": 1.46,
+        "volume": 19873.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "MSPL",
+      "name": "Msp Steel & Power Limited",
+      "close": 29.65,
+      "change_pct": -1.17,
+      "volume": 363477.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 195.0,
+        "nsecode": "MSPL",
+        "name": "Msp Steel & Power Limited",
+        "bsecode": "532650",
+        "close": 29.65,
+        "per_chg": -1.17,
+        "volume": 363477.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "MSTCLTD",
+      "name": "MSTC Ltd",
+      "close": 601.35,
+      "change_pct": -1.67,
+      "volume": 210991.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 85.0,
+        "nsecode": "MSTCLTD",
+        "name": "MSTC Ltd",
+        "bsecode": "542597",
+        "close": 601.35,
+        "per_chg": -1.67,
+        "volume": 210991.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "MTNL",
+      "name": "Mahanagar Telephone Nigam Limited",
+      "close": 25.48,
+      "change_pct": 3.12,
+      "volume": 20763053.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 198.0,
+        "nsecode": "MTNL",
+        "name": "Mahanagar Telephone Nigam Limited",
+        "bsecode": "500108",
+        "close": 25.48,
+        "per_chg": 3.12,
+        "volume": 20763053.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "NDRAUTO",
+      "name": "NDR Auto Components Ltd",
+      "close": 728.35,
+      "change_pct": 1.47,
+      "volume": 15722.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 72.0,
+        "nsecode": "NDRAUTO",
+        "name": "NDR Auto Components Ltd",
+        "bsecode": "543214",
+        "close": 728.35,
+        "per_chg": 1.47,
+        "volume": 15722.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "NETWEB",
+      "name": "Netweb Technologies India Ltd",
+      "close": 4370.7,
+      "change_pct": -0.91,
+      "volume": 255753.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 6.0,
+        "nsecode": "NETWEB",
+        "name": "Netweb Technologies India Ltd",
+        "bsecode": "543945",
+        "close": 4370.7,
+        "per_chg": -0.91,
+        "volume": 255753.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "NEWGEN",
+      "name": "Newgen Software Technologies Ltd",
+      "close": 401.9,
+      "change_pct": -1.42,
+      "volume": 295154.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 112.0,
+        "nsecode": "NEWGEN",
+        "name": "Newgen Software Technologies Ltd",
+        "bsecode": "540900",
+        "close": 401.9,
+        "per_chg": -1.42,
+        "volume": 295154.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "NILKAMAL",
+      "name": "Nilkamal Limited",
+      "close": 1807.2,
+      "change_pct": -2.12,
+      "volume": 9068.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 25.0,
+        "nsecode": "NILKAMAL",
+        "name": "Nilkamal Limited",
+        "bsecode": "523385",
+        "close": 1807.2,
+        "per_chg": -2.12,
+        "volume": 9068.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "NINSYS",
+      "name": "NINtec Systems Ltd",
+      "close": 1481.7,
+      "change_pct": 1.05,
+      "volume": 3730.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 39.0,
+        "nsecode": "NINSYS",
+        "name": "NINtec Systems Ltd",
+        "bsecode": "539843",
+        "close": 1481.7,
+        "per_chg": 1.05,
+        "volume": 3730.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "NPST",
+      "name": "Network People Services Technologies Ltd",
+      "close": 1670.2,
+      "change_pct": -0.24,
+      "volume": 7199.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 32.0,
+        "nsecode": "NPST",
+        "name": "Network People Services Technologies Ltd",
+        "bsecode": "535391",
+        "close": 1670.2,
+        "per_chg": -0.24,
+        "volume": 7199.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "NRL",
+      "name": "Nupur Recyclers Ltd",
+      "close": 208.16,
+      "change_pct": 0.73,
+      "volume": 109701.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 153.0,
+        "nsecode": "NRL",
+        "name": "Nupur Recyclers Ltd",
+        "bsecode": "535413",
+        "close": 208.16,
+        "per_chg": 0.73,
+        "volume": 109701.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "NSLNISP",
+      "name": "NMDC Steel Ltd",
+      "close": 35.42,
+      "change_pct": -1.23,
+      "volume": 2939593.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 193.0,
+        "nsecode": "NSLNISP",
+        "name": "NMDC Steel Ltd",
+        "bsecode": "543768",
+        "close": 35.42,
+        "per_chg": -1.23,
+        "volume": 2939593.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "ONEPOINT",
+      "name": "One Point One Solutions Ltd",
+      "close": 93.91,
+      "change_pct": -0.58,
+      "volume": 1396997.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 182.0,
+        "nsecode": "ONEPOINT",
+        "name": "One Point One Solutions Ltd",
+        "bsecode": "535039",
+        "close": 93.91,
+        "per_chg": -0.58,
+        "volume": 1396997.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "ONESOURCE",
+      "name": "OneSource Specialty Pharma Ltd",
+      "close": 1394.5,
+      "change_pct": -0.37,
+      "volume": 340488.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 42.0,
+        "nsecode": "ONESOURCE",
+        "name": "OneSource Specialty Pharma Ltd",
+        "bsecode": "544292",
+        "close": 1394.5,
+        "per_chg": -0.37,
+        "volume": 340488.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "ORCHPHARMA",
+      "name": "Orchid Pharma Ltd",
+      "close": 1055.3,
+      "change_pct": -5.52,
+      "volume": 202054.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 54.0,
+        "nsecode": "ORCHPHARMA",
+        "name": "Orchid Pharma Ltd",
+        "bsecode": "524372",
+        "close": 1055.3,
+        "per_chg": -5.52,
+        "volume": 202054.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "ORISSAMINE",
+      "name": "The Orissa Minerals Development Company Limited",
+      "close": 3065.1,
+      "change_pct": -0.01,
+      "volume": 2052.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 11.0,
+        "nsecode": "ORISSAMINE",
+        "name": "The Orissa Minerals Development Company Limited",
+        "bsecode": "590086",
+        "close": 3065.1,
+        "per_chg": -0.01,
+        "volume": 2052.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "PARAS",
+      "name": "Paras Defence and Space Technologies Ltd",
+      "close": 1516.2,
+      "change_pct": 5.09,
+      "volume": 2596008.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 38.0,
+        "nsecode": "PARAS",
+        "name": "Paras Defence and Space Technologies Ltd",
+        "bsecode": "543367",
+        "close": 1516.2,
+        "per_chg": 5.09,
+        "volume": 2596008.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "PGHL",
+      "name": "Procter & Gamble Health Ltd",
+      "close": 5798.5,
+      "change_pct": -0.4,
+      "volume": 6118.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 4.0,
+        "nsecode": "PGHL",
+        "name": "Procter & Gamble Health Ltd",
+        "bsecode": "500126",
+        "close": 5798.5,
+        "per_chg": -0.4,
+        "volume": 6118.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "POLYPLEX",
+      "name": "Polyplex Corporation Limited",
+      "close": 956.5,
+      "change_pct": -0.86,
+      "volume": 19946.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 60.0,
+        "nsecode": "POLYPLEX",
+        "name": "Polyplex Corporation Limited",
+        "bsecode": "524051",
+        "close": 956.5,
+        "per_chg": -0.86,
+        "volume": 19946.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "PRABHA",
+      "name": "Prabha Energy Ltd",
+      "close": 169.89,
+      "change_pct": -1.85,
+      "volume": 27338.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 164.0,
+        "nsecode": "PRABHA",
+        "name": "Prabha Energy Ltd",
+        "bsecode": "544379",
+        "close": 169.89,
+        "per_chg": -1.85,
+        "volume": 27338.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "PRAJIND",
+      "name": "Praj Industries Limited",
+      "close": 235.29,
+      "change_pct": -2.16,
+      "volume": 482585.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 149.0,
+        "nsecode": "PRAJIND",
+        "name": "Praj Industries Limited",
+        "bsecode": "522205",
+        "close": 235.29,
+        "per_chg": -2.16,
+        "volume": 482585.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "PRICOLLTD",
+      "name": "Pricol Ltd.",
+      "close": 635.6,
+      "change_pct": -0.59,
+      "volume": 109575.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 81.0,
+        "nsecode": "PRICOLLTD",
+        "name": "Pricol Ltd.",
+        "bsecode": "540293",
+        "close": 635.6,
+        "per_chg": -0.59,
+        "volume": 109575.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "PRINCEPIPE",
+      "name": "Prince Pipes & Fittings Ltd",
+      "close": 257.75,
+      "change_pct": -1.38,
+      "volume": 140504.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 143.0,
+        "nsecode": "PRINCEPIPE",
+        "name": "Prince Pipes & Fittings Ltd",
+        "bsecode": "542907",
+        "close": 257.75,
+        "per_chg": -1.38,
+        "volume": 140504.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "PSPPROJECT",
+      "name": "PSP Projects Ltd",
+      "close": 718.75,
+      "change_pct": -0.02,
+      "volume": 27044.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 74.0,
+        "nsecode": "PSPPROJECT",
+        "name": "PSP Projects Ltd",
+        "bsecode": "540544",
+        "close": 718.75,
+        "per_chg": -0.02,
+        "volume": 27044.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "QPOWER",
+      "name": "Quality Power Electrical Equipments Ltd",
+      "close": 1631.8,
+      "change_pct": -0.44,
+      "volume": 171023.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 34.0,
+        "nsecode": "QPOWER",
+        "name": "Quality Power Electrical Equipments Ltd",
+        "bsecode": "544367",
+        "close": 1631.8,
+        "per_chg": -0.44,
+        "volume": 171023.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "QUADFUTURE",
+      "name": "Quadrant Future Tek Ltd",
+      "close": 447.05,
+      "change_pct": -0.74,
+      "volume": 418269.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 106.0,
+        "nsecode": "QUADFUTURE",
+        "name": "Quadrant Future Tek Ltd",
+        "bsecode": "544336",
+        "close": 447.05,
+        "per_chg": -0.74,
+        "volume": 418269.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "name": "Quick Heal Technologies Limited",
+      "close": 302.36,
+      "change_pct": 8.63,
+      "volume": 29780098.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 130.0,
+        "nsecode": "QUICKHEAL",
+        "name": "Quick Heal Technologies Limited",
+        "bsecode": "539678",
+        "close": 302.36,
+        "per_chg": 8.63,
+        "volume": 29780098.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "RAJRATAN",
+      "name": "Rajratan Global Wire Ltd",
+      "close": 391.05,
+      "change_pct": 0.51,
+      "volume": 28544.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 117.0,
+        "nsecode": "RAJRATAN",
+        "name": "Rajratan Global Wire Ltd",
+        "bsecode": "517522",
+        "close": 391.05,
+        "per_chg": 0.51,
+        "volume": 28544.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "RAYMONDLSL",
+      "name": "Raymond Lifestyle Ltd",
+      "close": 578.45,
+      "change_pct": -2.78,
+      "volume": 723192.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 88.0,
+        "nsecode": "RAYMONDLSL",
+        "name": "Raymond Lifestyle Ltd",
+        "bsecode": "544240",
+        "close": 578.45,
+        "per_chg": -2.78,
+        "volume": 723192.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "RGL",
+      "name": "Renaissance Global Ltd",
+      "close": 144.61,
+      "change_pct": 1.57,
+      "volume": 1055124.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 175.0,
+        "nsecode": "RGL",
+        "name": "Renaissance Global Ltd",
+        "bsecode": "532923",
+        "close": 144.61,
+        "per_chg": 1.57,
+        "volume": 1055124.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "ROLEXRINGS",
+      "name": "Rolex Rings Ltd",
+      "close": 205.16,
+      "change_pct": 0.27,
+      "volume": 1910401.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 154.0,
+        "nsecode": "ROLEXRINGS",
+        "name": "Rolex Rings Ltd",
+        "bsecode": "543325",
+        "close": 205.16,
+        "per_chg": 0.27,
+        "volume": 1910401.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "ROTO",
+      "name": "Roto Pumps Ltd",
+      "close": 80.68,
+      "change_pct": 0.6,
+      "volume": 4536680.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 185.0,
+        "nsecode": "ROTO",
+        "name": "Roto Pumps Ltd",
+        "bsecode": "517500",
+        "close": 80.68,
+        "per_chg": 0.6,
+        "volume": 4536680.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "RPEL",
+      "name": "Raghav Productivity Enhancers Ltd",
+      "close": 1983.0,
+      "change_pct": -5.42,
+      "volume": 162605.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 21.0,
+        "nsecode": "RPEL",
+        "name": "Raghav Productivity Enhancers Ltd",
+        "bsecode": "539837",
+        "close": 1983.0,
+        "per_chg": -5.42,
+        "volume": 162605.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "RUSTOMJEE",
+      "name": "Keystone Realtors Ltd",
+      "close": 378.15,
+      "change_pct": 1.93,
+      "volume": 14404.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 121.0,
+        "nsecode": "RUSTOMJEE",
+        "name": "Keystone Realtors Ltd",
+        "bsecode": "543669",
+        "close": 378.15,
+        "per_chg": 1.93,
+        "volume": 14404.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SAGILITY",
+      "name": "Sagility India Ltd",
+      "close": 43.88,
+      "change_pct": -1.22,
+      "volume": 20448895.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 190.0,
+        "nsecode": "SAGILITY",
+        "name": "Sagility India Ltd",
+        "bsecode": "544282",
+        "close": 43.88,
+        "per_chg": -1.22,
+        "volume": 20448895.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SAKAR",
+      "name": "Sakar Healthcare Ltd",
+      "close": 973.35,
+      "change_pct": -3.55,
+      "volume": 80107.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 59.0,
+        "nsecode": "SAKAR",
+        "name": "Sakar Healthcare Ltd",
+        "bsecode": "538377",
+        "close": 973.35,
+        "per_chg": -3.55,
+        "volume": 80107.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SANDUMA",
+      "name": "Sandur Manganese & Iron Ores Ltd",
+      "close": 156.35,
+      "change_pct": -0.33,
+      "volume": 328571.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 170.0,
+        "nsecode": "SANDUMA",
+        "name": "Sandur Manganese & Iron Ores Ltd",
+        "bsecode": "504918",
+        "close": 156.35,
+        "per_chg": -0.33,
+        "volume": 328571.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SANOFI",
+      "name": "Sanofi India Limited",
+      "close": 3371.2,
+      "change_pct": -0.8,
+      "volume": 20778.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 9.0,
+        "nsecode": "SANOFI",
+        "name": "Sanofi India Limited",
+        "bsecode": "500674",
+        "close": 3371.2,
+        "per_chg": -0.8,
+        "volume": 20778.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SAREGAMA",
+      "name": "Saregama India Limited",
+      "close": 541.95,
+      "change_pct": -3.86,
+      "volume": 547384.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 94.0,
+        "nsecode": "SAREGAMA",
+        "name": "Saregama India Limited",
+        "bsecode": "532163",
+        "close": 541.95,
+        "per_chg": -3.86,
+        "volume": 547384.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SASKEN",
+      "name": "Sasken Communication Technologies Limited",
+      "close": 2145.9,
+      "change_pct": 1.65,
+      "volume": 19982.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 18.0,
+        "nsecode": "SASKEN",
+        "name": "Sasken Communication Technologies Limited",
+        "bsecode": "532663",
+        "close": 2145.9,
+        "per_chg": 1.65,
+        "volume": 19982.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SBCL",
+      "name": "Shivalik Bimetal Controls Ltd",
+      "close": 1171.3,
+      "change_pct": 0.06,
+      "volume": 87434.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 48.0,
+        "nsecode": "SBCL",
+        "name": "Shivalik Bimetal Controls Ltd",
+        "bsecode": "513097",
+        "close": 1171.3,
+        "per_chg": 0.06,
+        "volume": 87434.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SENORES",
+      "name": "Senores Pharmaceuticals Ltd",
+      "close": 1141.4,
+      "change_pct": -2.27,
+      "volume": 154819.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 49.0,
+        "nsecode": "SENORES",
+        "name": "Senores Pharmaceuticals Ltd",
+        "bsecode": "544319",
+        "close": 1141.4,
+        "per_chg": -2.27,
+        "volume": 154819.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SESHAPAPER",
+      "name": "Seshasayee Paper And Boards Limited",
+      "close": 201.74,
+      "change_pct": -0.71,
+      "volume": 24683.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 157.0,
+        "nsecode": "SESHAPAPER",
+        "name": "Seshasayee Paper And Boards Limited",
+        "bsecode": "502450",
+        "close": 201.74,
+        "per_chg": -0.71,
+        "volume": 24683.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SETL",
+      "name": "Standard Enginnering Technology Ltd",
+      "close": 456.2,
+      "change_pct": -2.06,
+      "volume": 665813.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 104.0,
+        "nsecode": "SETL",
+        "name": "Standard Enginnering Technology Ltd",
+        "bsecode": "544333",
+        "close": 456.2,
+        "per_chg": -2.06,
+        "volume": 665813.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SGMART",
+      "name": "SG Mart Ltd",
+      "close": 800.5,
+      "change_pct": -0.52,
+      "volume": 174113.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 67.0,
+        "nsecode": "SGMART",
+        "name": "SG Mart Ltd",
+        "bsecode": "512329",
+        "close": 800.5,
+        "per_chg": -0.52,
+        "volume": 174113.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SIGACHI",
+      "name": "Sigachi Industries Ltd",
+      "close": 27.97,
+      "change_pct": -1.1,
+      "volume": 941974.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 196.0,
+        "nsecode": "SIGACHI",
+        "name": "Sigachi Industries Ltd",
+        "bsecode": "543389",
+        "close": 27.97,
+        "per_chg": -1.1,
+        "volume": 941974.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SILVERTUC",
+      "name": "Silver Touch Technologies Ltd",
+      "close": 131.69,
+      "change_pct": 3.84,
+      "volume": 248335.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 178.0,
+        "nsecode": "SILVERTUC",
+        "name": "Silver Touch Technologies Ltd",
+        "bsecode": "535031",
+        "close": 131.69,
+        "per_chg": 3.84,
+        "volume": 248335.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SIYSIL",
+      "name": "Siyaram Silk Mills Limited",
+      "close": 531.8,
+      "change_pct": 0.08,
+      "volume": 34107.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 95.0,
+        "nsecode": "SIYSIL",
+        "name": "Siyaram Silk Mills Limited",
+        "bsecode": "503811",
+        "close": 531.8,
+        "per_chg": 0.08,
+        "volume": 34107.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SOMANYCERA",
+      "name": "Somany Ceramics Limited",
+      "close": 500.1,
+      "change_pct": 1.21,
+      "volume": 36516.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 100.0,
+        "nsecode": "SOMANYCERA",
+        "name": "Somany Ceramics Limited",
+        "bsecode": "531548",
+        "close": 500.1,
+        "per_chg": 1.21,
+        "volume": 36516.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SPORTKING",
+      "name": "Sportking India Ltd",
+      "close": 237.35,
+      "change_pct": -3.38,
+      "volume": 333016.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 148.0,
+        "nsecode": "SPORTKING",
+        "name": "Sportking India Ltd",
+        "bsecode": "539221",
+        "close": 237.35,
+        "per_chg": -3.38,
+        "volume": 333016.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "STYL",
+      "name": "Seshaasai Technologies Ltd",
+      "close": 252.75,
+      "change_pct": -3.97,
+      "volume": 97489.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 145.0,
+        "nsecode": "STYL",
+        "name": "Seshaasai Technologies Ltd",
+        "bsecode": "544533",
+        "close": 252.75,
+        "per_chg": -3.97,
+        "volume": 97489.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SUMMITSEC",
+      "name": "Summit Securities Limited",
+      "close": 1329.4,
+      "change_pct": -1.73,
+      "volume": 4328.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 45.0,
+        "nsecode": "SUMMITSEC",
+        "name": "Summit Securities Limited",
+        "bsecode": "533306",
+        "close": 1329.4,
+        "per_chg": -1.73,
+        "volume": 4328.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SUNTECK",
+      "name": "Sunteck Realty Limited",
+      "close": 348.9,
+      "change_pct": 0.77,
+      "volume": 580053.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 123.0,
+        "nsecode": "SUNTECK",
+        "name": "Sunteck Realty Limited",
+        "bsecode": "512179",
+        "close": 348.9,
+        "per_chg": 0.77,
+        "volume": 580053.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SURAKSHA",
+      "name": "Suraksha Diagnostic Ltd",
+      "close": 291.15,
+      "change_pct": 1.89,
+      "volume": 266199.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 134.0,
+        "nsecode": "SURAKSHA",
+        "name": "Suraksha Diagnostic Ltd",
+        "bsecode": "544293",
+        "close": 291.15,
+        "per_chg": 1.89,
+        "volume": 266199.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SURYAROSNI",
+      "name": "Surya Roshni Limited",
+      "close": 192.53,
+      "change_pct": -0.66,
+      "volume": 185781.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 160.0,
+        "nsecode": "SURYAROSNI",
+        "name": "Surya Roshni Limited",
+        "bsecode": "500336",
+        "close": 192.53,
+        "per_chg": -0.66,
+        "volume": 185781.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "SURYODAY",
+      "name": "Suryoday Small Finance Bank Ltd",
+      "close": 133.16,
+      "change_pct": -4.54,
+      "volume": 286058.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 177.0,
+        "nsecode": "SURYODAY",
+        "name": "Suryoday Small Finance Bank Ltd",
+        "bsecode": "543279",
+        "close": 133.16,
+        "per_chg": -4.54,
+        "volume": 286058.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "TALBROAUTO",
+      "name": "Talbros Automotive Components Limited",
+      "close": 399.15,
+      "change_pct": -4.74,
+      "volume": 229573.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 115.0,
+        "nsecode": "TALBROAUTO",
+        "name": "Talbros Automotive Components Limited",
+        "bsecode": "505160",
+        "close": 399.15,
+        "per_chg": -4.74,
+        "volume": 229573.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "TANLA",
+      "name": "Tanla Solutions Limited",
+      "close": 586.95,
+      "change_pct": -0.29,
+      "volume": 547670.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 86.0,
+        "nsecode": "TANLA",
+        "name": "Tanla Solutions Limited",
+        "bsecode": "532790",
+        "close": 586.95,
+        "per_chg": -0.29,
+        "volume": 547670.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "TATVA",
+      "name": "Tatva Chintan Pharma Chem Ltd",
+      "close": 1628.0,
+      "change_pct": 0.96,
+      "volume": 48513.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 35.0,
+        "nsecode": "TATVA",
+        "name": "Tatva Chintan Pharma Chem Ltd",
+        "bsecode": "543321",
+        "close": 1628.0,
+        "per_chg": 0.96,
+        "volume": 48513.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "TDPOWERSYS",
+      "name": "Td Power Systems Limited",
+      "close": 615.45,
+      "change_pct": -0.29,
+      "volume": 1638636.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 84.0,
+        "nsecode": "TDPOWERSYS",
+        "name": "Td Power Systems Limited",
+        "bsecode": "533553",
+        "close": 615.45,
+        "per_chg": -0.29,
+        "volume": 1638636.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "TEXRAIL",
+      "name": "Texmaco Rail & Engineering Limited",
+      "close": 114.59,
+      "change_pct": -2.08,
+      "volume": 873089.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 179.0,
+        "nsecode": "TEXRAIL",
+        "name": "Texmaco Rail & Engineering Limited",
+        "bsecode": "533326",
+        "close": 114.59,
+        "per_chg": -2.08,
+        "volume": 873089.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "THEJO",
+      "name": "Thejo Engineering Ltd",
+      "close": 1933.2,
+      "change_pct": 0.06,
+      "volume": 1082.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 22.0,
+        "nsecode": "THEJO",
+        "name": "Thejo Engineering Ltd",
+        "bsecode": "500492",
+        "close": 1933.2,
+        "per_chg": 0.06,
+        "volume": 1082.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "TIMETECHNO",
+      "name": "Time Technoplast Limited",
+      "close": 198.39,
+      "change_pct": 1.12,
+      "volume": 2521790.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 158.0,
+        "nsecode": "TIMETECHNO",
+        "name": "Time Technoplast Limited",
+        "bsecode": "532856",
+        "close": 198.39,
+        "per_chg": 1.12,
+        "volume": 2521790.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "TITAGARH",
+      "name": "Titagarh Rail Systems Ltd",
+      "close": 709.25,
+      "change_pct": -0.43,
+      "volume": 210664.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 75.0,
+        "nsecode": "TITAGARH",
+        "name": "Titagarh Rail Systems Ltd",
+        "bsecode": "532966",
+        "close": 709.25,
+        "per_chg": -0.43,
+        "volume": 210664.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "TMB",
+      "name": "Tamilnad Mercantile Bank Ltd",
+      "close": 693.35,
+      "change_pct": -1.36,
+      "volume": 155744.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 76.0,
+        "nsecode": "TMB",
+        "name": "Tamilnad Mercantile Bank Ltd",
+        "bsecode": "543596",
+        "close": 693.35,
+        "per_chg": -1.36,
+        "volume": 155744.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "TRAVELFOOD",
+      "name": "Travel Food Services Ltd",
+      "close": 1105.2,
+      "change_pct": -0.85,
+      "volume": 23054.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 52.0,
+        "nsecode": "TRAVELFOOD",
+        "name": "Travel Food Services Ltd",
+        "bsecode": "544443",
+        "close": 1105.2,
+        "per_chg": -0.85,
+        "volume": 23054.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "TTKHLTCARE",
+      "name": "Ttk Healthcare Limited",
+      "close": 1044.3,
+      "change_pct": -1.27,
+      "volume": 8757.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 56.0,
+        "nsecode": "TTKHLTCARE",
+        "name": "Ttk Healthcare Limited",
+        "bsecode": "507747",
+        "close": 1044.3,
+        "per_chg": -1.27,
+        "volume": 8757.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "TTKPRESTIG",
+      "name": "Ttk Prestige Limited",
+      "close": 493.55,
+      "change_pct": -2.66,
+      "volume": 70305.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 101.0,
+        "nsecode": "TTKPRESTIG",
+        "name": "Ttk Prestige Limited",
+        "bsecode": "517506",
+        "close": 493.55,
+        "per_chg": -2.66,
+        "volume": 70305.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "TTML",
+      "name": "Tata Teleservices (maharashtra) Limited",
+      "close": 31.53,
+      "change_pct": -1.31,
+      "volume": 4153681.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 194.0,
+        "nsecode": "TTML",
+        "name": "Tata Teleservices (maharashtra) Limited",
+        "bsecode": "532371",
+        "close": 31.53,
+        "per_chg": -1.31,
+        "volume": 4153681.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "UJJIVANSFB",
+      "name": "Ujjivan Small Finance Bank Ltd",
+      "close": 51.16,
+      "change_pct": -2.09,
+      "volume": 54682146.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 188.0,
+        "nsecode": "UJJIVANSFB",
+        "name": "Ujjivan Small Finance Bank Ltd",
+        "bsecode": "542904",
+        "close": 51.16,
+        "per_chg": -2.09,
+        "volume": 54682146.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "UNIMECH",
+      "name": "Unimech Aerospace and Manufacturing Ltd",
+      "close": 1792.6,
+      "change_pct": -2.17,
+      "volume": 110139.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 27.0,
+        "nsecode": "UNIMECH",
+        "name": "Unimech Aerospace and Manufacturing Ltd",
+        "bsecode": "544322",
+        "close": 1792.6,
+        "per_chg": -2.17,
+        "volume": 110139.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "VENUSREM",
+      "name": "Venus Remedies Limited",
+      "close": 1340.0,
+      "change_pct": -4.03,
+      "volume": 36665.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 44.0,
+        "nsecode": "VENUSREM",
+        "name": "Venus Remedies Limited",
+        "bsecode": "526953",
+        "close": 1340.0,
+        "per_chg": -4.03,
+        "volume": 36665.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "VHL",
+      "name": "Vardhman Holdings Limited",
+      "close": 3479.8,
+      "change_pct": -0.72,
+      "volume": 305.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 8.0,
+        "nsecode": "VHL",
+        "name": "Vardhman Holdings Limited",
+        "bsecode": "500439",
+        "close": 3479.8,
+        "per_chg": -0.72,
+        "volume": 305.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "VIDHIING",
+      "name": "Vidhi Specialty Food Ingredients",
+      "close": 280.95,
+      "change_pct": 2.31,
+      "volume": 5811.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 136.0,
+        "nsecode": "VIDHIING",
+        "name": "Vidhi Specialty Food Ingredients",
+        "bsecode": "531717",
+        "close": 280.95,
+        "per_chg": 2.31,
+        "volume": 5811.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "VIJAYA",
+      "name": "Vijaya Diagnostic Centre Ltd",
+      "close": 1560.6,
+      "change_pct": -1.56,
+      "volume": 70241.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 36.0,
+        "nsecode": "VIJAYA",
+        "name": "Vijaya Diagnostic Centre Ltd",
+        "bsecode": "543350",
+        "close": 1560.6,
+        "per_chg": -1.56,
+        "volume": 70241.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "VINCOFE",
+      "name": "Vintage Coffee & Beverages Ltd",
+      "close": 150.16,
+      "change_pct": -0.81,
+      "volume": 619784.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 172.0,
+        "nsecode": "VINCOFE",
+        "name": "Vintage Coffee & Beverages Ltd",
+        "bsecode": "538920",
+        "close": 150.16,
+        "per_chg": -0.81,
+        "volume": 619784.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "VINDHYATEL",
+      "name": "Vindhya Telelinks Limited",
+      "close": 2257.2,
+      "change_pct": 2.13,
+      "volume": 15180.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 16.0,
+        "nsecode": "VINDHYATEL",
+        "name": "Vindhya Telelinks Limited",
+        "bsecode": "517015",
+        "close": 2257.2,
+        "per_chg": 2.13,
+        "volume": 15180.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "VIYASH",
+      "name": "Viyash Scientific Ltd",
+      "close": 229.61,
+      "change_pct": -0.06,
+      "volume": 864304.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 150.0,
+        "nsecode": "VIYASH",
+        "name": "Viyash Scientific Ltd",
+        "bsecode": "512529",
+        "close": 229.61,
+        "per_chg": -0.06,
+        "volume": 864304.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "VSSL",
+      "name": "Vardhman Special Steels Limited",
+      "close": 404.35,
+      "change_pct": 2.48,
+      "volume": 128604.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 111.0,
+        "nsecode": "VSSL",
+        "name": "Vardhman Special Steels Limited",
+        "bsecode": "534392",
+        "close": 404.35,
+        "per_chg": 2.48,
+        "volume": 128604.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "VTL",
+      "name": "Vardhman Textiles Limited",
+      "close": 525.0,
+      "change_pct": -1.34,
+      "volume": 147628.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 97.0,
+        "nsecode": "VTL",
+        "name": "Vardhman Textiles Limited",
+        "bsecode": "502986",
+        "close": 525.0,
+        "per_chg": -1.34,
+        "volume": 147628.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "WABAG",
+      "name": "Va Tech Wabag Limited",
+      "close": 1822.3,
+      "change_pct": -0.49,
+      "volume": 72537.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 24.0,
+        "nsecode": "WABAG",
+        "name": "Va Tech Wabag Limited",
+        "bsecode": "533269",
+        "close": 1822.3,
+        "per_chg": -0.49,
+        "volume": 72537.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    },
+    {
+      "symbol": "YUKEN",
+      "name": "Yuken India Ltd",
+      "close": 996.2,
+      "change_pct": -2.65,
+      "volume": 2637.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 58.0,
+        "nsecode": "YUKEN",
+        "name": "Yuken India Ltd",
+        "bsecode": "522108",
+        "close": 996.2,
+        "per_chg": -2.65,
+        "volume": 2637.0
+      },
+      "last_seen_scan": "2026-12-17T04:20:26+05:30"
+    }
+  ],
+  "removed_from_scan": [
+    {
+      "symbol": "BUTTERFLY",
+      "name": "Butterfly Gandhimathi Appliances Limited",
+      "close": 558.7,
+      "change_pct": -1.61,
+      "volume": 4628.0,
+      "market_cap": null,
+      "market_cap_category": "Small Cap",
+      "market_cap_range_cr": "1,000–30,000",
+      "raw": {
+        "sr": 92.0,
+        "nsecode": "BUTTERFLY",
+        "name": "Butterfly Gandhimathi Appliances Limited",
+        "bsecode": "517421",
+        "close": 558.7,
+        "per_chg": -1.61,
+        "volume": 4628.0
       },
       "last_seen_scan": "2026-12-16T20:16:42+05:30"
     },
@@ -3369,1689 +5071,8 @@
         "volume": 287245.0
       },
       "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "MIDHANI",
-      "name": "Mishra Dhatu Nigam Ltd",
-      "close": 381.4,
-      "change_pct": -0.79,
-      "volume": 320535.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 120.0,
-        "nsecode": "MIDHANI",
-        "name": "Mishra Dhatu Nigam Ltd",
-        "bsecode": "541195",
-        "close": 381.4,
-        "per_chg": -0.79,
-        "volume": 320535.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "MOREPENLAB",
-      "name": "Morepen Laboratories Limited",
-      "close": 79.35,
-      "change_pct": -1.36,
-      "volume": 1513513.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 186.0,
-        "nsecode": "MOREPENLAB",
-        "name": "Morepen Laboratories Limited",
-        "bsecode": "500288",
-        "close": 79.35,
-        "per_chg": -1.36,
-        "volume": 1513513.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "MPSLTD",
-      "name": "Mps Limited",
-      "close": 2053.1,
-      "change_pct": 1.46,
-      "volume": 19873.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 20.0,
-        "nsecode": "MPSLTD",
-        "name": "Mps Limited",
-        "bsecode": "532440",
-        "close": 2053.1,
-        "per_chg": 1.46,
-        "volume": 19873.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "MSPL",
-      "name": "Msp Steel & Power Limited",
-      "close": 29.65,
-      "change_pct": -1.17,
-      "volume": 363477.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 196.0,
-        "nsecode": "MSPL",
-        "name": "Msp Steel & Power Limited",
-        "bsecode": "532650",
-        "close": 29.65,
-        "per_chg": -1.17,
-        "volume": 363477.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "MSTCLTD",
-      "name": "MSTC Ltd",
-      "close": 601.35,
-      "change_pct": -1.67,
-      "volume": 210991.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 85.0,
-        "nsecode": "MSTCLTD",
-        "name": "MSTC Ltd",
-        "bsecode": "542597",
-        "close": 601.35,
-        "per_chg": -1.67,
-        "volume": 210991.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "MTNL",
-      "name": "Mahanagar Telephone Nigam Limited",
-      "close": 25.48,
-      "change_pct": 3.12,
-      "volume": 20763053.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 199.0,
-        "nsecode": "MTNL",
-        "name": "Mahanagar Telephone Nigam Limited",
-        "bsecode": "500108",
-        "close": 25.48,
-        "per_chg": 3.12,
-        "volume": 20763053.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "NDRAUTO",
-      "name": "NDR Auto Components Ltd",
-      "close": 728.35,
-      "change_pct": 1.47,
-      "volume": 15722.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 72.0,
-        "nsecode": "NDRAUTO",
-        "name": "NDR Auto Components Ltd",
-        "bsecode": "543214",
-        "close": 728.35,
-        "per_chg": 1.47,
-        "volume": 15722.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "NETWEB",
-      "name": "Netweb Technologies India Ltd",
-      "close": 4370.7,
-      "change_pct": -0.91,
-      "volume": 255753.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 6.0,
-        "nsecode": "NETWEB",
-        "name": "Netweb Technologies India Ltd",
-        "bsecode": "543945",
-        "close": 4370.7,
-        "per_chg": -0.91,
-        "volume": 255753.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "NEWGEN",
-      "name": "Newgen Software Technologies Ltd",
-      "close": 401.9,
-      "change_pct": -1.42,
-      "volume": 295154.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 113.0,
-        "nsecode": "NEWGEN",
-        "name": "Newgen Software Technologies Ltd",
-        "bsecode": "540900",
-        "close": 401.9,
-        "per_chg": -1.42,
-        "volume": 295154.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "NILKAMAL",
-      "name": "Nilkamal Limited",
-      "close": 1807.2,
-      "change_pct": -2.12,
-      "volume": 9068.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 25.0,
-        "nsecode": "NILKAMAL",
-        "name": "Nilkamal Limited",
-        "bsecode": "523385",
-        "close": 1807.2,
-        "per_chg": -2.12,
-        "volume": 9068.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "NINSYS",
-      "name": "NINtec Systems Ltd",
-      "close": 1481.7,
-      "change_pct": 1.05,
-      "volume": 3730.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 39.0,
-        "nsecode": "NINSYS",
-        "name": "NINtec Systems Ltd",
-        "bsecode": "539843",
-        "close": 1481.7,
-        "per_chg": 1.05,
-        "volume": 3730.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "NPST",
-      "name": "Network People Services Technologies Ltd",
-      "close": 1670.2,
-      "change_pct": -0.24,
-      "volume": 7199.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 32.0,
-        "nsecode": "NPST",
-        "name": "Network People Services Technologies Ltd",
-        "bsecode": "535391",
-        "close": 1670.2,
-        "per_chg": -0.24,
-        "volume": 7199.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "NRL",
-      "name": "Nupur Recyclers Ltd",
-      "close": 208.16,
-      "change_pct": 0.73,
-      "volume": 109701.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 154.0,
-        "nsecode": "NRL",
-        "name": "Nupur Recyclers Ltd",
-        "bsecode": "535413",
-        "close": 208.16,
-        "per_chg": 0.73,
-        "volume": 109701.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "NSLNISP",
-      "name": "NMDC Steel Ltd",
-      "close": 35.42,
-      "change_pct": -1.23,
-      "volume": 2939593.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 193.0,
-        "nsecode": "NSLNISP",
-        "name": "NMDC Steel Ltd",
-        "bsecode": "543768",
-        "close": 35.42,
-        "per_chg": -1.23,
-        "volume": 2939593.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "ONEPOINT",
-      "name": "One Point One Solutions Ltd",
-      "close": 93.91,
-      "change_pct": -0.58,
-      "volume": 1396997.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 182.0,
-        "nsecode": "ONEPOINT",
-        "name": "One Point One Solutions Ltd",
-        "bsecode": "535039",
-        "close": 93.91,
-        "per_chg": -0.58,
-        "volume": 1396997.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "ONESOURCE",
-      "name": "OneSource Specialty Pharma Ltd",
-      "close": 1394.5,
-      "change_pct": -0.37,
-      "volume": 340488.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 42.0,
-        "nsecode": "ONESOURCE",
-        "name": "OneSource Specialty Pharma Ltd",
-        "bsecode": "544292",
-        "close": 1394.5,
-        "per_chg": -0.37,
-        "volume": 340488.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "ORCHPHARMA",
-      "name": "Orchid Pharma Ltd",
-      "close": 1055.3,
-      "change_pct": -5.52,
-      "volume": 202054.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 54.0,
-        "nsecode": "ORCHPHARMA",
-        "name": "Orchid Pharma Ltd",
-        "bsecode": "524372",
-        "close": 1055.3,
-        "per_chg": -5.52,
-        "volume": 202054.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "ORISSAMINE",
-      "name": "The Orissa Minerals Development Company Limited",
-      "close": 3065.1,
-      "change_pct": -0.01,
-      "volume": 2052.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 11.0,
-        "nsecode": "ORISSAMINE",
-        "name": "The Orissa Minerals Development Company Limited",
-        "bsecode": "590086",
-        "close": 3065.1,
-        "per_chg": -0.01,
-        "volume": 2052.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "PARAS",
-      "name": "Paras Defence and Space Technologies Ltd",
-      "close": 1516.2,
-      "change_pct": 5.09,
-      "volume": 2596008.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 38.0,
-        "nsecode": "PARAS",
-        "name": "Paras Defence and Space Technologies Ltd",
-        "bsecode": "543367",
-        "close": 1516.2,
-        "per_chg": 5.09,
-        "volume": 2596008.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "PGHL",
-      "name": "Procter & Gamble Health Ltd",
-      "close": 5798.5,
-      "change_pct": -0.4,
-      "volume": 6118.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 4.0,
-        "nsecode": "PGHL",
-        "name": "Procter & Gamble Health Ltd",
-        "bsecode": "500126",
-        "close": 5798.5,
-        "per_chg": -0.4,
-        "volume": 6118.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "POLYPLEX",
-      "name": "Polyplex Corporation Limited",
-      "close": 956.5,
-      "change_pct": -0.86,
-      "volume": 19946.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 60.0,
-        "nsecode": "POLYPLEX",
-        "name": "Polyplex Corporation Limited",
-        "bsecode": "524051",
-        "close": 956.5,
-        "per_chg": -0.86,
-        "volume": 19946.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "PRABHA",
-      "name": "Prabha Energy Ltd",
-      "close": 169.89,
-      "change_pct": -1.85,
-      "volume": 27338.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 165.0,
-        "nsecode": "PRABHA",
-        "name": "Prabha Energy Ltd",
-        "bsecode": "544379",
-        "close": 169.89,
-        "per_chg": -1.85,
-        "volume": 27338.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "PRAJIND",
-      "name": "Praj Industries Limited",
-      "close": 235.29,
-      "change_pct": -2.16,
-      "volume": 482585.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 150.0,
-        "nsecode": "PRAJIND",
-        "name": "Praj Industries Limited",
-        "bsecode": "522205",
-        "close": 235.29,
-        "per_chg": -2.16,
-        "volume": 482585.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "PRICOLLTD",
-      "name": "Pricol Ltd.",
-      "close": 635.6,
-      "change_pct": -0.59,
-      "volume": 109575.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 81.0,
-        "nsecode": "PRICOLLTD",
-        "name": "Pricol Ltd.",
-        "bsecode": "540293",
-        "close": 635.6,
-        "per_chg": -0.59,
-        "volume": 109575.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "PRINCEPIPE",
-      "name": "Prince Pipes & Fittings Ltd",
-      "close": 257.75,
-      "change_pct": -1.38,
-      "volume": 140504.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 144.0,
-        "nsecode": "PRINCEPIPE",
-        "name": "Prince Pipes & Fittings Ltd",
-        "bsecode": "542907",
-        "close": 257.75,
-        "per_chg": -1.38,
-        "volume": 140504.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "PSPPROJECT",
-      "name": "PSP Projects Ltd",
-      "close": 718.75,
-      "change_pct": -0.02,
-      "volume": 27044.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 74.0,
-        "nsecode": "PSPPROJECT",
-        "name": "PSP Projects Ltd",
-        "bsecode": "540544",
-        "close": 718.75,
-        "per_chg": -0.02,
-        "volume": 27044.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "QPOWER",
-      "name": "Quality Power Electrical Equipments Ltd",
-      "close": 1631.8,
-      "change_pct": -0.44,
-      "volume": 171023.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 34.0,
-        "nsecode": "QPOWER",
-        "name": "Quality Power Electrical Equipments Ltd",
-        "bsecode": "544367",
-        "close": 1631.8,
-        "per_chg": -0.44,
-        "volume": 171023.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "QUADFUTURE",
-      "name": "Quadrant Future Tek Ltd",
-      "close": 447.05,
-      "change_pct": -0.74,
-      "volume": 418269.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 107.0,
-        "nsecode": "QUADFUTURE",
-        "name": "Quadrant Future Tek Ltd",
-        "bsecode": "544336",
-        "close": 447.05,
-        "per_chg": -0.74,
-        "volume": 418269.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "name": "Quick Heal Technologies Limited",
-      "close": 302.36,
-      "change_pct": 8.63,
-      "volume": 29780098.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 131.0,
-        "nsecode": "QUICKHEAL",
-        "name": "Quick Heal Technologies Limited",
-        "bsecode": "539678",
-        "close": 302.36,
-        "per_chg": 8.63,
-        "volume": 29780098.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "RAJRATAN",
-      "name": "Rajratan Global Wire Ltd",
-      "close": 391.05,
-      "change_pct": 0.51,
-      "volume": 28544.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 118.0,
-        "nsecode": "RAJRATAN",
-        "name": "Rajratan Global Wire Ltd",
-        "bsecode": "517522",
-        "close": 391.05,
-        "per_chg": 0.51,
-        "volume": 28544.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "RAYMONDLSL",
-      "name": "Raymond Lifestyle Ltd",
-      "close": 578.45,
-      "change_pct": -2.78,
-      "volume": 723192.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 88.0,
-        "nsecode": "RAYMONDLSL",
-        "name": "Raymond Lifestyle Ltd",
-        "bsecode": "544240",
-        "close": 578.45,
-        "per_chg": -2.78,
-        "volume": 723192.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "RGL",
-      "name": "Renaissance Global Ltd",
-      "close": 144.61,
-      "change_pct": 1.57,
-      "volume": 1055124.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 176.0,
-        "nsecode": "RGL",
-        "name": "Renaissance Global Ltd",
-        "bsecode": "532923",
-        "close": 144.61,
-        "per_chg": 1.57,
-        "volume": 1055124.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "ROLEXRINGS",
-      "name": "Rolex Rings Ltd",
-      "close": 205.16,
-      "change_pct": 0.27,
-      "volume": 1910401.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 155.0,
-        "nsecode": "ROLEXRINGS",
-        "name": "Rolex Rings Ltd",
-        "bsecode": "543325",
-        "close": 205.16,
-        "per_chg": 0.27,
-        "volume": 1910401.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "ROTO",
-      "name": "Roto Pumps Ltd",
-      "close": 80.68,
-      "change_pct": 0.6,
-      "volume": 4536680.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 185.0,
-        "nsecode": "ROTO",
-        "name": "Roto Pumps Ltd",
-        "bsecode": "517500",
-        "close": 80.68,
-        "per_chg": 0.6,
-        "volume": 4536680.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "RPEL",
-      "name": "Raghav Productivity Enhancers Ltd",
-      "close": 1983.0,
-      "change_pct": -5.42,
-      "volume": 162605.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 21.0,
-        "nsecode": "RPEL",
-        "name": "Raghav Productivity Enhancers Ltd",
-        "bsecode": "539837",
-        "close": 1983.0,
-        "per_chg": -5.42,
-        "volume": 162605.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "RUSTOMJEE",
-      "name": "Keystone Realtors Ltd",
-      "close": 378.15,
-      "change_pct": 1.93,
-      "volume": 14404.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 122.0,
-        "nsecode": "RUSTOMJEE",
-        "name": "Keystone Realtors Ltd",
-        "bsecode": "543669",
-        "close": 378.15,
-        "per_chg": 1.93,
-        "volume": 14404.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SAGILITY",
-      "name": "Sagility India Ltd",
-      "close": 43.88,
-      "change_pct": -1.22,
-      "volume": 20448895.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 190.0,
-        "nsecode": "SAGILITY",
-        "name": "Sagility India Ltd",
-        "bsecode": "544282",
-        "close": 43.88,
-        "per_chg": -1.22,
-        "volume": 20448895.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SAKAR",
-      "name": "Sakar Healthcare Ltd",
-      "close": 973.35,
-      "change_pct": -3.55,
-      "volume": 80107.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 59.0,
-        "nsecode": "SAKAR",
-        "name": "Sakar Healthcare Ltd",
-        "bsecode": "538377",
-        "close": 973.35,
-        "per_chg": -3.55,
-        "volume": 80107.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SANDUMA",
-      "name": "Sandur Manganese & Iron Ores Ltd",
-      "close": 156.35,
-      "change_pct": -0.33,
-      "volume": 328571.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 171.0,
-        "nsecode": "SANDUMA",
-        "name": "Sandur Manganese & Iron Ores Ltd",
-        "bsecode": "504918",
-        "close": 156.35,
-        "per_chg": -0.33,
-        "volume": 328571.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SANOFI",
-      "name": "Sanofi India Limited",
-      "close": 3371.2,
-      "change_pct": -0.8,
-      "volume": 20778.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 9.0,
-        "nsecode": "SANOFI",
-        "name": "Sanofi India Limited",
-        "bsecode": "500674",
-        "close": 3371.2,
-        "per_chg": -0.8,
-        "volume": 20778.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SAREGAMA",
-      "name": "Saregama India Limited",
-      "close": 541.95,
-      "change_pct": -3.86,
-      "volume": 547384.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 95.0,
-        "nsecode": "SAREGAMA",
-        "name": "Saregama India Limited",
-        "bsecode": "532163",
-        "close": 541.95,
-        "per_chg": -3.86,
-        "volume": 547384.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SASKEN",
-      "name": "Sasken Communication Technologies Limited",
-      "close": 2145.9,
-      "change_pct": 1.65,
-      "volume": 19982.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 18.0,
-        "nsecode": "SASKEN",
-        "name": "Sasken Communication Technologies Limited",
-        "bsecode": "532663",
-        "close": 2145.9,
-        "per_chg": 1.65,
-        "volume": 19982.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SBCL",
-      "name": "Shivalik Bimetal Controls Ltd",
-      "close": 1171.3,
-      "change_pct": 0.06,
-      "volume": 87434.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 48.0,
-        "nsecode": "SBCL",
-        "name": "Shivalik Bimetal Controls Ltd",
-        "bsecode": "513097",
-        "close": 1171.3,
-        "per_chg": 0.06,
-        "volume": 87434.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SENORES",
-      "name": "Senores Pharmaceuticals Ltd",
-      "close": 1141.4,
-      "change_pct": -2.27,
-      "volume": 154819.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 49.0,
-        "nsecode": "SENORES",
-        "name": "Senores Pharmaceuticals Ltd",
-        "bsecode": "544319",
-        "close": 1141.4,
-        "per_chg": -2.27,
-        "volume": 154819.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SESHAPAPER",
-      "name": "Seshasayee Paper And Boards Limited",
-      "close": 201.74,
-      "change_pct": -0.71,
-      "volume": 24683.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 158.0,
-        "nsecode": "SESHAPAPER",
-        "name": "Seshasayee Paper And Boards Limited",
-        "bsecode": "502450",
-        "close": 201.74,
-        "per_chg": -0.71,
-        "volume": 24683.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SETL",
-      "name": "Standard Enginnering Technology Ltd",
-      "close": 456.2,
-      "change_pct": -2.06,
-      "volume": 665813.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 105.0,
-        "nsecode": "SETL",
-        "name": "Standard Enginnering Technology Ltd",
-        "bsecode": "544333",
-        "close": 456.2,
-        "per_chg": -2.06,
-        "volume": 665813.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SGMART",
-      "name": "SG Mart Ltd",
-      "close": 800.5,
-      "change_pct": -0.52,
-      "volume": 174113.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 67.0,
-        "nsecode": "SGMART",
-        "name": "SG Mart Ltd",
-        "bsecode": "512329",
-        "close": 800.5,
-        "per_chg": -0.52,
-        "volume": 174113.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SIGACHI",
-      "name": "Sigachi Industries Ltd",
-      "close": 27.97,
-      "change_pct": -1.1,
-      "volume": 941974.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 197.0,
-        "nsecode": "SIGACHI",
-        "name": "Sigachi Industries Ltd",
-        "bsecode": "543389",
-        "close": 27.97,
-        "per_chg": -1.1,
-        "volume": 941974.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SILVERTUC",
-      "name": "Silver Touch Technologies Ltd",
-      "close": 131.69,
-      "change_pct": 3.84,
-      "volume": 248335.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 179.0,
-        "nsecode": "SILVERTUC",
-        "name": "Silver Touch Technologies Ltd",
-        "bsecode": "535031",
-        "close": 131.69,
-        "per_chg": 3.84,
-        "volume": 248335.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SIYSIL",
-      "name": "Siyaram Silk Mills Limited",
-      "close": 531.8,
-      "change_pct": 0.08,
-      "volume": 34107.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 96.0,
-        "nsecode": "SIYSIL",
-        "name": "Siyaram Silk Mills Limited",
-        "bsecode": "503811",
-        "close": 531.8,
-        "per_chg": 0.08,
-        "volume": 34107.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SOMANYCERA",
-      "name": "Somany Ceramics Limited",
-      "close": 500.1,
-      "change_pct": 1.21,
-      "volume": 36516.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 101.0,
-        "nsecode": "SOMANYCERA",
-        "name": "Somany Ceramics Limited",
-        "bsecode": "531548",
-        "close": 500.1,
-        "per_chg": 1.21,
-        "volume": 36516.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SPORTKING",
-      "name": "Sportking India Ltd",
-      "close": 237.35,
-      "change_pct": -3.38,
-      "volume": 333016.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 149.0,
-        "nsecode": "SPORTKING",
-        "name": "Sportking India Ltd",
-        "bsecode": "539221",
-        "close": 237.35,
-        "per_chg": -3.38,
-        "volume": 333016.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "STYL",
-      "name": "Seshaasai Technologies Ltd",
-      "close": 252.75,
-      "change_pct": -3.97,
-      "volume": 97489.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 146.0,
-        "nsecode": "STYL",
-        "name": "Seshaasai Technologies Ltd",
-        "bsecode": "544533",
-        "close": 252.75,
-        "per_chg": -3.97,
-        "volume": 97489.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SUMMITSEC",
-      "name": "Summit Securities Limited",
-      "close": 1329.4,
-      "change_pct": -1.73,
-      "volume": 4328.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 45.0,
-        "nsecode": "SUMMITSEC",
-        "name": "Summit Securities Limited",
-        "bsecode": "533306",
-        "close": 1329.4,
-        "per_chg": -1.73,
-        "volume": 4328.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SUNTECK",
-      "name": "Sunteck Realty Limited",
-      "close": 348.9,
-      "change_pct": 0.77,
-      "volume": 580053.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 124.0,
-        "nsecode": "SUNTECK",
-        "name": "Sunteck Realty Limited",
-        "bsecode": "512179",
-        "close": 348.9,
-        "per_chg": 0.77,
-        "volume": 580053.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SURAKSHA",
-      "name": "Suraksha Diagnostic Ltd",
-      "close": 291.15,
-      "change_pct": 1.89,
-      "volume": 266199.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 135.0,
-        "nsecode": "SURAKSHA",
-        "name": "Suraksha Diagnostic Ltd",
-        "bsecode": "544293",
-        "close": 291.15,
-        "per_chg": 1.89,
-        "volume": 266199.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SURYAROSNI",
-      "name": "Surya Roshni Limited",
-      "close": 192.53,
-      "change_pct": -0.66,
-      "volume": 185781.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 161.0,
-        "nsecode": "SURYAROSNI",
-        "name": "Surya Roshni Limited",
-        "bsecode": "500336",
-        "close": 192.53,
-        "per_chg": -0.66,
-        "volume": 185781.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "SURYODAY",
-      "name": "Suryoday Small Finance Bank Ltd",
-      "close": 133.16,
-      "change_pct": -4.54,
-      "volume": 286058.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 178.0,
-        "nsecode": "SURYODAY",
-        "name": "Suryoday Small Finance Bank Ltd",
-        "bsecode": "543279",
-        "close": 133.16,
-        "per_chg": -4.54,
-        "volume": 286058.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "TALBROAUTO",
-      "name": "Talbros Automotive Components Limited",
-      "close": 399.15,
-      "change_pct": -4.74,
-      "volume": 229573.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 116.0,
-        "nsecode": "TALBROAUTO",
-        "name": "Talbros Automotive Components Limited",
-        "bsecode": "505160",
-        "close": 399.15,
-        "per_chg": -4.74,
-        "volume": 229573.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "TANLA",
-      "name": "Tanla Solutions Limited",
-      "close": 586.95,
-      "change_pct": -0.29,
-      "volume": 547670.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 86.0,
-        "nsecode": "TANLA",
-        "name": "Tanla Solutions Limited",
-        "bsecode": "532790",
-        "close": 586.95,
-        "per_chg": -0.29,
-        "volume": 547670.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "TATVA",
-      "name": "Tatva Chintan Pharma Chem Ltd",
-      "close": 1628.0,
-      "change_pct": 0.96,
-      "volume": 48513.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 35.0,
-        "nsecode": "TATVA",
-        "name": "Tatva Chintan Pharma Chem Ltd",
-        "bsecode": "543321",
-        "close": 1628.0,
-        "per_chg": 0.96,
-        "volume": 48513.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "TDPOWERSYS",
-      "name": "Td Power Systems Limited",
-      "close": 615.45,
-      "change_pct": -0.29,
-      "volume": 1638636.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 84.0,
-        "nsecode": "TDPOWERSYS",
-        "name": "Td Power Systems Limited",
-        "bsecode": "533553",
-        "close": 615.45,
-        "per_chg": -0.29,
-        "volume": 1638636.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "TEXRAIL",
-      "name": "Texmaco Rail & Engineering Limited",
-      "close": 114.59,
-      "change_pct": -2.08,
-      "volume": 873089.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 180.0,
-        "nsecode": "TEXRAIL",
-        "name": "Texmaco Rail & Engineering Limited",
-        "bsecode": "533326",
-        "close": 114.59,
-        "per_chg": -2.08,
-        "volume": 873089.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "THEJO",
-      "name": "Thejo Engineering Ltd",
-      "close": 1933.2,
-      "change_pct": 0.06,
-      "volume": 1082.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 22.0,
-        "nsecode": "THEJO",
-        "name": "Thejo Engineering Ltd",
-        "bsecode": "500492",
-        "close": 1933.2,
-        "per_chg": 0.06,
-        "volume": 1082.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "TIMETECHNO",
-      "name": "Time Technoplast Limited",
-      "close": 198.39,
-      "change_pct": 1.12,
-      "volume": 2521790.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 159.0,
-        "nsecode": "TIMETECHNO",
-        "name": "Time Technoplast Limited",
-        "bsecode": "532856",
-        "close": 198.39,
-        "per_chg": 1.12,
-        "volume": 2521790.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "TITAGARH",
-      "name": "Titagarh Rail Systems Ltd",
-      "close": 709.25,
-      "change_pct": -0.43,
-      "volume": 210664.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 75.0,
-        "nsecode": "TITAGARH",
-        "name": "Titagarh Rail Systems Ltd",
-        "bsecode": "532966",
-        "close": 709.25,
-        "per_chg": -0.43,
-        "volume": 210664.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "TMB",
-      "name": "Tamilnad Mercantile Bank Ltd",
-      "close": 693.35,
-      "change_pct": -1.36,
-      "volume": 155744.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 76.0,
-        "nsecode": "TMB",
-        "name": "Tamilnad Mercantile Bank Ltd",
-        "bsecode": "543596",
-        "close": 693.35,
-        "per_chg": -1.36,
-        "volume": 155744.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "TRAVELFOOD",
-      "name": "Travel Food Services Ltd",
-      "close": 1105.2,
-      "change_pct": -0.85,
-      "volume": 23054.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 52.0,
-        "nsecode": "TRAVELFOOD",
-        "name": "Travel Food Services Ltd",
-        "bsecode": "544443",
-        "close": 1105.2,
-        "per_chg": -0.85,
-        "volume": 23054.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "TTKHLTCARE",
-      "name": "Ttk Healthcare Limited",
-      "close": 1044.3,
-      "change_pct": -1.27,
-      "volume": 8757.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 56.0,
-        "nsecode": "TTKHLTCARE",
-        "name": "Ttk Healthcare Limited",
-        "bsecode": "507747",
-        "close": 1044.3,
-        "per_chg": -1.27,
-        "volume": 8757.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "TTKPRESTIG",
-      "name": "Ttk Prestige Limited",
-      "close": 493.55,
-      "change_pct": -2.66,
-      "volume": 70305.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 102.0,
-        "nsecode": "TTKPRESTIG",
-        "name": "Ttk Prestige Limited",
-        "bsecode": "517506",
-        "close": 493.55,
-        "per_chg": -2.66,
-        "volume": 70305.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "TTML",
-      "name": "Tata Teleservices (maharashtra) Limited",
-      "close": 31.53,
-      "change_pct": -1.31,
-      "volume": 4153681.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 195.0,
-        "nsecode": "TTML",
-        "name": "Tata Teleservices (maharashtra) Limited",
-        "bsecode": "532371",
-        "close": 31.53,
-        "per_chg": -1.31,
-        "volume": 4153681.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "UJJIVANSFB",
-      "name": "Ujjivan Small Finance Bank Ltd",
-      "close": 51.16,
-      "change_pct": -2.09,
-      "volume": 54682146.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 188.0,
-        "nsecode": "UJJIVANSFB",
-        "name": "Ujjivan Small Finance Bank Ltd",
-        "bsecode": "542904",
-        "close": 51.16,
-        "per_chg": -2.09,
-        "volume": 54682146.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "UNIMECH",
-      "name": "Unimech Aerospace and Manufacturing Ltd",
-      "close": 1792.6,
-      "change_pct": -2.17,
-      "volume": 110139.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 27.0,
-        "nsecode": "UNIMECH",
-        "name": "Unimech Aerospace and Manufacturing Ltd",
-        "bsecode": "544322",
-        "close": 1792.6,
-        "per_chg": -2.17,
-        "volume": 110139.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "VENUSREM",
-      "name": "Venus Remedies Limited",
-      "close": 1340.0,
-      "change_pct": -4.03,
-      "volume": 36665.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 44.0,
-        "nsecode": "VENUSREM",
-        "name": "Venus Remedies Limited",
-        "bsecode": "526953",
-        "close": 1340.0,
-        "per_chg": -4.03,
-        "volume": 36665.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "VHL",
-      "name": "Vardhman Holdings Limited",
-      "close": 3479.8,
-      "change_pct": -0.72,
-      "volume": 305.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 8.0,
-        "nsecode": "VHL",
-        "name": "Vardhman Holdings Limited",
-        "bsecode": "500439",
-        "close": 3479.8,
-        "per_chg": -0.72,
-        "volume": 305.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "VIDHIING",
-      "name": "Vidhi Specialty Food Ingredients",
-      "close": 280.95,
-      "change_pct": 2.31,
-      "volume": 5811.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 137.0,
-        "nsecode": "VIDHIING",
-        "name": "Vidhi Specialty Food Ingredients",
-        "bsecode": "531717",
-        "close": 280.95,
-        "per_chg": 2.31,
-        "volume": 5811.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "VIJAYA",
-      "name": "Vijaya Diagnostic Centre Ltd",
-      "close": 1560.6,
-      "change_pct": -1.56,
-      "volume": 70241.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 36.0,
-        "nsecode": "VIJAYA",
-        "name": "Vijaya Diagnostic Centre Ltd",
-        "bsecode": "543350",
-        "close": 1560.6,
-        "per_chg": -1.56,
-        "volume": 70241.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "VINCOFE",
-      "name": "Vintage Coffee & Beverages Ltd",
-      "close": 150.16,
-      "change_pct": -0.81,
-      "volume": 619784.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 173.0,
-        "nsecode": "VINCOFE",
-        "name": "Vintage Coffee & Beverages Ltd",
-        "bsecode": "538920",
-        "close": 150.16,
-        "per_chg": -0.81,
-        "volume": 619784.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "VINDHYATEL",
-      "name": "Vindhya Telelinks Limited",
-      "close": 2257.2,
-      "change_pct": 2.13,
-      "volume": 15180.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 16.0,
-        "nsecode": "VINDHYATEL",
-        "name": "Vindhya Telelinks Limited",
-        "bsecode": "517015",
-        "close": 2257.2,
-        "per_chg": 2.13,
-        "volume": 15180.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "VIYASH",
-      "name": "Viyash Scientific Ltd",
-      "close": 229.61,
-      "change_pct": -0.06,
-      "volume": 864304.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 151.0,
-        "nsecode": "VIYASH",
-        "name": "Viyash Scientific Ltd",
-        "bsecode": "512529",
-        "close": 229.61,
-        "per_chg": -0.06,
-        "volume": 864304.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "VSSL",
-      "name": "Vardhman Special Steels Limited",
-      "close": 404.35,
-      "change_pct": 2.48,
-      "volume": 128604.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 112.0,
-        "nsecode": "VSSL",
-        "name": "Vardhman Special Steels Limited",
-        "bsecode": "534392",
-        "close": 404.35,
-        "per_chg": 2.48,
-        "volume": 128604.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "VTL",
-      "name": "Vardhman Textiles Limited",
-      "close": 525.0,
-      "change_pct": -1.34,
-      "volume": 147628.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 98.0,
-        "nsecode": "VTL",
-        "name": "Vardhman Textiles Limited",
-        "bsecode": "502986",
-        "close": 525.0,
-        "per_chg": -1.34,
-        "volume": 147628.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "WABAG",
-      "name": "Va Tech Wabag Limited",
-      "close": 1822.3,
-      "change_pct": -0.49,
-      "volume": 72537.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 24.0,
-        "nsecode": "WABAG",
-        "name": "Va Tech Wabag Limited",
-        "bsecode": "533269",
-        "close": 1822.3,
-        "per_chg": -0.49,
-        "volume": 72537.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
-    },
-    {
-      "symbol": "YUKEN",
-      "name": "Yuken India Ltd",
-      "close": 996.2,
-      "change_pct": -2.65,
-      "volume": 2637.0,
-      "market_cap": null,
-      "market_cap_category": "Small Cap",
-      "market_cap_range_cr": "1,000–30,000",
-      "raw": {
-        "sr": 58.0,
-        "nsecode": "YUKEN",
-        "name": "Yuken India Ltd",
-        "bsecode": "522108",
-        "close": 996.2,
-        "per_chg": -2.65,
-        "volume": 2637.0
-      },
-      "last_seen_scan": "2026-12-16T20:16:42+05:30"
     }
   ],
-  "removed_from_scan": [],
   "history": [
     {
       "scanned_at": "2026-12-01T07:11:21+05:30",
@@ -5180,6 +5201,14 @@
       "mid_cap": 23.0,
       "large_cap": 29.0,
       "removed_from_scan": 0.0
+    },
+    {
+      "scanned_at": "2026-12-17T04:20:26+05:30",
+      "total": 251.0,
+      "small_cap": 199.0,
+      "mid_cap": 24.0,
+      "large_cap": 28.0,
+      "removed_from_scan": 2.0
     }
   ],
   "metadata_notes": [
