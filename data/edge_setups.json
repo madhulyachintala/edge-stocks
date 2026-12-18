@@ -1,618 +1,13 @@
 {
-  "generated_at": "2026-12-18T08:45:50+05:30",
-  "source_scan_at": "2026-12-18T08:45:22+05:30",
-  "universe_count": 252,
+  "generated_at": "2026-12-18T15:28:54+05:30",
+  "source_scan_at": "2026-12-18T15:28:40+05:30",
+  "universe_count": 253,
   "latest_candle_date": "2026-12-17",
   "candle_date_counts": {
-    "2026-12-17": 252
+    "2026-12-17": 253
   },
-  "repaired_candles": [
-    {
-      "symbol": "ACUTAAS",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "AETHER",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "AFFLE",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "AGIIL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "AHCL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "AJANTPHARM",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "ALIVUS",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "ALLDIGI",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "ASKAUTOLTD",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "ASTRAL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "AUBANK",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "AUTOAXLES",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "AYMSYNTEX",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "BALAJITELE",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "BECTORFOOD",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "BEML",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "BHAGERIA",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "BUTTERFLY",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "CAPITALSFB",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "CARERATING",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "CARTRADE",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "CLSEL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "CPPLUS",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "CUB",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "CYIENTDLM",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "DATAMATICS",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "DCBBANK",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "DHANBANK",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "DIVGIITTS",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "E2E",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "EIHOTEL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "ELGIEQUIP",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "EMCURE",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "ENRIN",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "ENTERO",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "ESAFSFB",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "ETHOSLTD",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "EUROPRATIK",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "EXPLEOSOL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "FLUOROCHEM",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "FOSECOIND",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "GALAPREC",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "GMBREW",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "GNA",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "GOKULAGRO",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "GOPAL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "GPTHEALTH",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "GRANULES",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "GRINDWELL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "GUJALKALI",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "HAPPYFORGE",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "HSCL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "IFGLEXPOR",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "IGIL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "IGPL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "IKIO",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "INDOTECH",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "INDSWFTLAB",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "IRISDOREME",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "ISGEC",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "IVALUE",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "IZMO",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "JASH",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "JGCHEM",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "JNKINDIA",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "JUBLINGREA",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "JUNIPER",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "KABRAEXTRU",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "KAJARIACER",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "KDDL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "KENNAMET",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "KICL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "KIRLPNU",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "KKCL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "KOVAI",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "KPRMILL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "KRN",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "KTKBANK",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "LALPATHLAB",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "LMW",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "MACPOWER",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "MAHASTEEL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "MANKIND",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "MASTERTR",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "MATRIMONY",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "MENONBE",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "METROPOLIS",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "MPSLTD",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "MSPL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "MSTCLTD",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "NAUKRI",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "NDRAUTO",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "NETWEB",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "NEWGEN",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "NPST",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "NRL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "NSLNISP",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "OBEROIRLTY",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "ONEPOINT",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "ORCHPHARMA",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "ORISSAMINE",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "PGHL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "PHOENIXLTD",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "POLICYBZR",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "POLYPLEX",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "PRABHA",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "PRAJIND",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "PRICOLLTD",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "PSPPROJECT",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "PTCIL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "QPOWER",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "QUADFUTURE",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "RADICO",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "RAJRATAN",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "RGL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "RUSTOMJEE",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SAKAR",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SANOFI",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SASKEN",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SBCL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SENORES",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SESHAPAPER",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SIGACHI",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SILVERTUC",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SIYSIL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SOMANYCERA",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SPORTKING",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "STYL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SUMMITSEC",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SUNTECK",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SURAKSHA",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "SURYODAY",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "TATACONSUM",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "TATVA",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "TDPOWERSYS",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "THEJO",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "TIMETECHNO",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "TMB",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "TRAVELFOOD",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "TTKHLTCARE",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "UNIMECH",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "VENUSREM",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "VHL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "VIDHIING",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "VIJAYA",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "VINCOFE",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "VIYASH",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "VSSL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "VTL",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "WABAG",
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "YUKEN",
-      "date": "2026-12-17"
-    }
-  ],
-  "repaired_candle_count": 151,
+  "repaired_candles": [],
+  "repaired_candle_count": 0,
   "counts": {
     "same_range": 4,
     "inside_candles": 13,
@@ -626,7 +21,7 @@
         "close": 1233.0,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -663,10 +58,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1249.21,
-            "ema21_3_sessions_ago": 1256.32,
+            "ema21": 1249.3,
+            "ema21_3_sessions_ago": 1256.44,
             "ema_rising": false,
-            "ema_slope_pct_3_sessions": -0.566,
+            "ema_slope_pct_3_sessions": -0.568,
             "latest_low": 1216.9,
             "latest_close": 1233.0,
             "low_distance_pct": -2.59,
@@ -682,7 +77,7 @@
         "close": 5996.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -719,10 +114,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 6026.03,
-            "ema21_3_sessions_ago": 6030.57,
+            "ema21": 6025.77,
+            "ema21_3_sessions_ago": 6030.23,
             "ema_rising": false,
-            "ema_slope_pct_3_sessions": -0.075,
+            "ema_slope_pct_3_sessions": -0.074,
             "latest_low": 5982.0,
             "latest_close": 5996.0,
             "low_distance_pct": -0.73,
@@ -775,13 +170,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 7518.11,
-            "ema21_3_sessions_ago": 7546.71,
+            "ema21": 7518.68,
+            "ema21_3_sessions_ago": 7547.47,
             "ema_rising": false,
-            "ema_slope_pct_3_sessions": -0.379,
+            "ema_slope_pct_3_sessions": -0.381,
             "latest_low": 7420.0,
             "latest_close": 7431.5,
-            "low_distance_pct": -1.3,
+            "low_distance_pct": -1.31,
             "low_in_support_zone": true,
             "close_holds_ema": false,
             "candles_evaluated": 1
@@ -794,7 +189,7 @@
         "close": 172.9600067138672,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -831,13 +226,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 180.38,
-            "ema21_3_sessions_ago": 183.15,
+            "ema21": 180.41,
+            "ema21_3_sessions_ago": 183.2,
             "ema_rising": false,
-            "ema_slope_pct_3_sessions": -1.517,
+            "ema_slope_pct_3_sessions": -1.524,
             "latest_low": 168.0,
             "latest_close": 172.96,
-            "low_distance_pct": -6.86,
+            "low_distance_pct": -6.88,
             "low_in_support_zone": false,
             "close_holds_ema": false,
             "candles_evaluated": 1
@@ -849,10 +244,10 @@
       {
         "symbol": "ALLDIGI",
         "name": "Alldigi Tech Ltd",
-        "close": 827.5999755859375,
+        "close": 829.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -889,13 +284,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 832.37,
-            "ema21_3_sessions_ago": 833.88,
+            "ema21": 832.47,
+            "ema21_3_sessions_ago": 833.84,
             "ema_rising": false,
-            "ema_slope_pct_3_sessions": -0.181,
+            "ema_slope_pct_3_sessions": -0.165,
             "latest_low": 825.0,
-            "latest_close": 827.6,
-            "low_distance_pct": -0.89,
+            "latest_close": 829.0,
+            "low_distance_pct": -0.9,
             "low_in_support_zone": true,
             "close_holds_ema": false,
             "candles_evaluated": 1
@@ -908,7 +303,7 @@
         "close": 1742.9000244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -945,10 +340,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1738.27,
-            "ema21_3_sessions_ago": 1738.02,
+            "ema21": 1738.34,
+            "ema21_3_sessions_ago": 1738.11,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.014,
+            "ema_slope_pct_3_sessions": 0.013,
             "latest_low": 1728.6,
             "latest_close": 1742.9,
             "low_distance_pct": -0.56,
@@ -964,7 +359,7 @@
         "close": 365.1000061035156,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1001,13 +396,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 349.64,
-            "ema21_3_sessions_ago": 342.95,
+            "ema21": 349.69,
+            "ema21_3_sessions_ago": 343.02,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.951,
+            "ema_slope_pct_3_sessions": 1.946,
             "latest_low": 363.45,
             "latest_close": 365.1,
-            "low_distance_pct": 3.95,
+            "low_distance_pct": 3.93,
             "low_in_support_zone": false,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -1020,7 +415,7 @@
         "close": 1381.5999755859375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1057,10 +452,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1219.38,
-            "ema21_3_sessions_ago": 1163.89,
+            "ema21": 1219.41,
+            "ema21_3_sessions_ago": 1163.94,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 4.767,
+            "ema_slope_pct_3_sessions": 4.766,
             "latest_low": 1356.0,
             "latest_close": 1381.6,
             "low_distance_pct": 11.2,
@@ -1076,7 +471,7 @@
         "close": 849.75,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1113,8 +508,8 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 835.71,
-            "ema21_3_sessions_ago": 829.06,
+            "ema21": 835.73,
+            "ema21_3_sessions_ago": 829.08,
             "ema_rising": true,
             "ema_slope_pct_3_sessions": 0.802,
             "latest_low": 842.15,
@@ -1169,13 +564,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 676.13,
-            "ema21_3_sessions_ago": 678.66,
+            "ema21": 676.11,
+            "ema21_3_sessions_ago": 678.64,
             "ema_rising": false,
-            "ema_slope_pct_3_sessions": -0.374,
+            "ema_slope_pct_3_sessions": -0.373,
             "latest_low": 660.0,
             "latest_close": 669.95,
-            "low_distance_pct": -2.39,
+            "low_distance_pct": -2.38,
             "low_in_support_zone": false,
             "close_holds_ema": false,
             "candles_evaluated": 1
@@ -1228,7 +623,7 @@
             "ema21": 86.82,
             "ema21_3_sessions_ago": 89.14,
             "ema_rising": false,
-            "ema_slope_pct_3_sessions": -2.608,
+            "ema_slope_pct_3_sessions": -2.609,
             "latest_low": 77.52,
             "latest_close": 79.66,
             "low_distance_pct": -10.71,
@@ -1281,13 +676,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 7518.11,
-            "ema21_3_sessions_ago": 7546.71,
+            "ema21": 7518.68,
+            "ema21_3_sessions_ago": 7547.47,
             "ema_rising": false,
-            "ema_slope_pct_3_sessions": -0.379,
+            "ema_slope_pct_3_sessions": -0.381,
             "latest_low": 7420.0,
             "latest_close": 7431.5,
-            "low_distance_pct": -1.3,
+            "low_distance_pct": -1.31,
             "low_in_support_zone": true,
             "close_holds_ema": false,
             "candles_evaluated": 1
@@ -1300,7 +695,7 @@
         "close": 391.8999938964844,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1337,13 +732,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 400.0,
-            "ema21_3_sessions_ago": 403.06,
+            "ema21": 400.05,
+            "ema21_3_sessions_ago": 403.12,
             "ema_rising": false,
-            "ema_slope_pct_3_sessions": -0.759,
+            "ema_slope_pct_3_sessions": -0.763,
             "latest_low": 385.05,
             "latest_close": 391.9,
-            "low_distance_pct": -3.74,
+            "low_distance_pct": -3.75,
             "low_in_support_zone": false,
             "close_holds_ema": false,
             "candles_evaluated": 1
@@ -1393,10 +788,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 196.86,
-            "ema21_3_sessions_ago": 193.98,
+            "ema21": 196.87,
+            "ema21_3_sessions_ago": 193.99,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.485,
+            "ema_slope_pct_3_sessions": 1.484,
             "latest_low": 203.4,
             "latest_close": 206.72,
             "low_distance_pct": 3.32,
@@ -1412,7 +807,7 @@
         "close": 3314.60009765625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1450,7 +845,7 @@
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
             "ema21": 3283.96,
-            "ema21_3_sessions_ago": 3259.2,
+            "ema21_3_sessions_ago": 3259.21,
             "ema_rising": true,
             "ema_slope_pct_3_sessions": 0.76,
             "latest_low": 3306.1,
@@ -1505,13 +900,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 2381.81,
-            "ema21_3_sessions_ago": 2433.95,
+            "ema21": 2381.89,
+            "ema21_3_sessions_ago": 2434.06,
             "ema_rising": false,
-            "ema_slope_pct_3_sessions": -2.142,
+            "ema_slope_pct_3_sessions": -2.143,
             "latest_low": 2200.0,
             "latest_close": 2206.0,
-            "low_distance_pct": -7.63,
+            "low_distance_pct": -7.64,
             "low_in_support_zone": false,
             "close_holds_ema": false,
             "candles_evaluated": 1
@@ -1524,7 +919,7 @@
         "close": 229.6699981689453,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1561,10 +956,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 231.46,
-            "ema21_3_sessions_ago": 232.05,
+            "ema21": 231.47,
+            "ema21_3_sessions_ago": 232.07,
             "ema_rising": false,
-            "ema_slope_pct_3_sessions": -0.255,
+            "ema_slope_pct_3_sessions": -0.257,
             "latest_low": 225.54,
             "latest_close": 229.67,
             "low_distance_pct": -2.56,
@@ -1619,10 +1014,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1293.27,
-            "ema21_3_sessions_ago": 1280.57,
+            "ema21": 1293.34,
+            "ema21_3_sessions_ago": 1280.67,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.992,
+            "ema_slope_pct_3_sessions": 0.99,
             "latest_low": 1311.0,
             "latest_close": 1342.6,
             "low_distance_pct": 1.37,
@@ -1638,7 +1033,7 @@
         "close": 4208.0,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1675,10 +1070,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 4133.04,
-            "ema21_3_sessions_ago": 4110.38,
+            "ema21": 4133.41,
+            "ema21_3_sessions_ago": 4110.88,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.551,
+            "ema_slope_pct_3_sessions": 0.548,
             "latest_low": 4170.0,
             "latest_close": 4208.0,
             "low_distance_pct": 0.89,
@@ -1731,10 +1126,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1860.2,
-            "ema21_3_sessions_ago": 1845.34,
+            "ema21": 1860.33,
+            "ema21_3_sessions_ago": 1845.52,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.805,
+            "ema_slope_pct_3_sessions": 0.802,
             "latest_low": 1870.7,
             "latest_close": 1916.1,
             "low_distance_pct": 0.56,
@@ -1750,7 +1145,7 @@
         "close": 1742.9000244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1787,10 +1182,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1738.27,
-            "ema21_3_sessions_ago": 1738.02,
+            "ema21": 1738.34,
+            "ema21_3_sessions_ago": 1738.11,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.014,
+            "ema_slope_pct_3_sessions": 0.013,
             "latest_low": 1728.6,
             "latest_close": 1742.9,
             "low_distance_pct": -0.56,
@@ -1843,13 +1238,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 2052.45,
-            "ema21_3_sessions_ago": 2027.86,
+            "ema21": 2053.37,
+            "ema21_3_sessions_ago": 2029.09,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.212,
+            "ema_slope_pct_3_sessions": 1.197,
             "latest_low": 2075.5,
             "latest_close": 2155.3,
-            "low_distance_pct": 1.12,
+            "low_distance_pct": 1.08,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -1899,13 +1294,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1111.57,
-            "ema21_3_sessions_ago": 1102.85,
+            "ema21": 1111.7,
+            "ema21_3_sessions_ago": 1103.02,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.791,
+            "ema_slope_pct_3_sessions": 0.787,
             "latest_low": 1124.3,
             "latest_close": 1137.0,
-            "low_distance_pct": 1.15,
+            "low_distance_pct": 1.13,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -1918,7 +1313,7 @@
         "close": 2312.699951171875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1955,13 +1350,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 2287.77,
-            "ema21_3_sessions_ago": 2270.0,
+            "ema21": 2288.13,
+            "ema21_3_sessions_ago": 2270.48,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.783,
+            "ema_slope_pct_3_sessions": 0.777,
             "latest_low": 2300.1,
             "latest_close": 2312.7,
-            "low_distance_pct": 0.54,
+            "low_distance_pct": 0.52,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2011,13 +1406,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 581.0,
-            "ema21_3_sessions_ago": 580.02,
+            "ema21": 581.05,
+            "ema21_3_sessions_ago": 580.09,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.169,
+            "ema_slope_pct_3_sessions": 0.166,
             "latest_low": 574.3,
             "latest_close": 585.4,
-            "low_distance_pct": -1.15,
+            "low_distance_pct": -1.16,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2030,7 +1425,7 @@
         "close": 4414.7001953125,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2067,8 +1462,8 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 4295.88,
-            "ema21_3_sessions_ago": 4262.18,
+            "ema21": 4295.81,
+            "ema21_3_sessions_ago": 4262.09,
             "ema_rising": true,
             "ema_slope_pct_3_sessions": 0.791,
             "latest_low": 4312.0,
@@ -2123,13 +1518,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 421.94,
-            "ema21_3_sessions_ago": 416.18,
+            "ema21": 421.9,
+            "ema21_3_sessions_ago": 416.13,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.383,
+            "ema_slope_pct_3_sessions": 1.387,
             "latest_low": 428.0,
             "latest_close": 430.95,
-            "low_distance_pct": 1.44,
+            "low_distance_pct": 1.45,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2179,13 +1574,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1589.99,
-            "ema21_3_sessions_ago": 1578.49,
+            "ema21": 1589.93,
+            "ema21_3_sessions_ago": 1578.41,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.729,
+            "ema_slope_pct_3_sessions": 0.73,
             "latest_low": 1611.0,
             "latest_close": 1620.5,
-            "low_distance_pct": 1.32,
+            "low_distance_pct": 1.33,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2235,10 +1630,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 389.33,
-            "ema21_3_sessions_ago": 386.0,
+            "ema21": 389.31,
+            "ema21_3_sessions_ago": 385.98,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.862,
+            "ema_slope_pct_3_sessions": 0.864,
             "latest_low": 392.2,
             "latest_close": 395.1,
             "low_distance_pct": 0.74,
@@ -2254,7 +1649,7 @@
         "close": 197.99000549316406,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2291,13 +1686,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 192.99,
-            "ema21_3_sessions_ago": 192.07,
+            "ema21": 192.98,
+            "ema21_3_sessions_ago": 192.06,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.478,
+            "ema_slope_pct_3_sessions": 0.48,
             "latest_low": 191.0,
             "latest_close": 197.99,
-            "low_distance_pct": -1.03,
+            "low_distance_pct": -1.02,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2310,7 +1705,7 @@
         "close": 849.75,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2347,8 +1742,8 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 835.71,
-            "ema21_3_sessions_ago": 829.06,
+            "ema21": 835.73,
+            "ema21_3_sessions_ago": 829.08,
             "ema_rising": true,
             "ema_slope_pct_3_sessions": 0.802,
             "latest_low": 842.15,
@@ -2403,13 +1798,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 328.65,
-            "ema21_3_sessions_ago": 324.97,
+            "ema21": 328.68,
+            "ema21_3_sessions_ago": 325.02,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.131,
+            "ema_slope_pct_3_sessions": 1.128,
             "latest_low": 335.0,
             "latest_close": 347.0,
-            "low_distance_pct": 1.93,
+            "low_distance_pct": 1.92,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2459,13 +1854,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 826.47,
-            "ema21_3_sessions_ago": 817.56,
+            "ema21": 826.51,
+            "ema21_3_sessions_ago": 817.61,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.09,
+            "ema_slope_pct_3_sessions": 1.089,
             "latest_low": 841.65,
             "latest_close": 875.35,
-            "low_distance_pct": 1.84,
+            "low_distance_pct": 1.83,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2478,7 +1873,7 @@
         "close": 464.3999938964844,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2515,13 +1910,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 457.36,
-            "ema21_3_sessions_ago": 456.42,
+            "ema21": 457.41,
+            "ema21_3_sessions_ago": 456.48,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.207,
+            "ema_slope_pct_3_sessions": 0.203,
             "latest_low": 449.8,
             "latest_close": 464.4,
-            "low_distance_pct": -1.65,
+            "low_distance_pct": -1.66,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2571,13 +1966,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 953.27,
-            "ema21_3_sessions_ago": 945.16,
+            "ema21": 953.3,
+            "ema21_3_sessions_ago": 945.19,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.858,
+            "ema_slope_pct_3_sessions": 0.857,
             "latest_low": 963.15,
             "latest_close": 985.7,
-            "low_distance_pct": 1.04,
+            "low_distance_pct": 1.03,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2590,7 +1985,7 @@
         "close": 58.540000915527344,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2628,12 +2023,12 @@
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
             "ema21": 57.08,
-            "ema21_3_sessions_ago": 56.73,
+            "ema21_3_sessions_ago": 56.74,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.604,
+            "ema_slope_pct_3_sessions": 0.6,
             "latest_low": 57.57,
             "latest_close": 58.54,
-            "low_distance_pct": 0.86,
+            "low_distance_pct": 0.85,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2646,7 +2041,7 @@
         "close": 1000.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2683,10 +2078,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 991.48,
-            "ema21_3_sessions_ago": 987.16,
+            "ema21": 991.52,
+            "ema21_3_sessions_ago": 987.23,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.437,
+            "ema_slope_pct_3_sessions": 0.435,
             "latest_low": 992.8,
             "latest_close": 1000.0,
             "low_distance_pct": 0.13,
@@ -2702,7 +2097,7 @@
         "close": 1258.199951171875,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2739,13 +2134,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1216.65,
-            "ema21_3_sessions_ago": 1206.74,
+            "ema21": 1216.79,
+            "ema21_3_sessions_ago": 1206.93,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.821,
+            "ema_slope_pct_3_sessions": 0.817,
             "latest_low": 1231.7,
             "latest_close": 1258.2,
-            "low_distance_pct": 1.24,
+            "low_distance_pct": 1.23,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2758,7 +2153,7 @@
         "close": 1079.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2795,13 +2190,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1031.35,
-            "ema21_3_sessions_ago": 1023.08,
+            "ema21": 1031.51,
+            "ema21_3_sessions_ago": 1023.29,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.808,
+            "ema_slope_pct_3_sessions": 0.803,
             "latest_low": 1047.85,
             "latest_close": 1079.0,
-            "low_distance_pct": 1.6,
+            "low_distance_pct": 1.58,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -2814,7 +2209,7 @@
         "close": 2013.9000244140625,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2851,10 +2246,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 2004.03,
-            "ema21_3_sessions_ago": 1997.26,
+            "ema21": 2003.94,
+            "ema21_3_sessions_ago": 1997.15,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.339,
+            "ema_slope_pct_3_sessions": 0.34,
             "latest_low": 2005.8,
             "latest_close": 2013.9,
             "low_distance_pct": 0.09,
@@ -2908,9 +2303,9 @@
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
             "ema21": 231.68,
-            "ema21_3_sessions_ago": 230.45,
+            "ema21_3_sessions_ago": 230.46,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.531,
+            "ema_slope_pct_3_sessions": 0.53,
             "latest_low": 230.5,
             "latest_close": 232.11,
             "low_distance_pct": -0.51,
@@ -2926,7 +2321,7 @@
         "close": 2810.699951171875,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2963,10 +2358,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 2725.68,
+            "ema21": 2725.69,
             "ema21_3_sessions_ago": 2696.92,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.067,
+            "ema_slope_pct_3_sessions": 1.066,
             "latest_low": 2770.5,
             "latest_close": 2810.7,
             "low_distance_pct": 1.64,
@@ -2982,7 +2377,7 @@
         "close": 87.37000274658203,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3020,12 +2415,12 @@
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
             "ema21": 86.85,
-            "ema21_3_sessions_ago": 86.6,
+            "ema21_3_sessions_ago": 86.61,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.287,
+            "ema_slope_pct_3_sessions": 0.284,
             "latest_low": 86.4,
             "latest_close": 87.37,
-            "low_distance_pct": -0.51,
+            "low_distance_pct": -0.52,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -3131,8 +2526,8 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 3927.26,
-            "ema21_3_sessions_ago": 3905.42,
+            "ema21": 3927.25,
+            "ema21_3_sessions_ago": 3905.4,
             "ema_rising": true,
             "ema_slope_pct_3_sessions": 0.559,
             "latest_low": 3955.0,
@@ -3150,7 +2545,7 @@
         "close": 622.0999755859375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3187,13 +2582,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 604.58,
-            "ema21_3_sessions_ago": 598.66,
+            "ema21": 604.62,
+            "ema21_3_sessions_ago": 598.7,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.99,
+            "ema_slope_pct_3_sessions": 0.988,
             "latest_low": 616.05,
             "latest_close": 622.1,
-            "low_distance_pct": 1.9,
+            "low_distance_pct": 1.89,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -3244,7 +2639,7 @@
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
             "ema21": 166.49,
-            "ema21_3_sessions_ago": 165.72,
+            "ema21_3_sessions_ago": 165.73,
             "ema_rising": true,
             "ema_slope_pct_3_sessions": 0.46,
             "latest_low": 167.85,
@@ -3318,7 +2713,7 @@
         "close": 1262.199951171875,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3355,10 +2750,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1238.53,
-            "ema21_3_sessions_ago": 1226.83,
+            "ema21": 1238.49,
+            "ema21_3_sessions_ago": 1226.77,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.954,
+            "ema_slope_pct_3_sessions": 0.955,
             "latest_low": 1248.2,
             "latest_close": 1262.2,
             "low_distance_pct": 0.78,
@@ -3374,7 +2769,7 @@
         "close": 725.7999877929688,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3411,13 +2806,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 724.15,
-            "ema21_3_sessions_ago": 724.12,
+            "ema21": 724.22,
+            "ema21_3_sessions_ago": 724.22,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.004,
+            "ema_slope_pct_3_sessions": 0.0,
             "latest_low": 722.0,
             "latest_close": 725.8,
-            "low_distance_pct": -0.3,
+            "low_distance_pct": -0.31,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -3430,7 +2825,7 @@
         "close": 4395.2001953125,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3467,13 +2862,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 4319.27,
-            "ema21_3_sessions_ago": 4295.29,
+            "ema21": 4319.53,
+            "ema21_3_sessions_ago": 4295.63,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.558,
+            "ema_slope_pct_3_sessions": 0.556,
             "latest_low": 4361.0,
             "latest_close": 4395.2,
-            "low_distance_pct": 0.97,
+            "low_distance_pct": 0.96,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -3486,7 +2881,7 @@
         "close": 1115.949951171875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3523,13 +2918,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1054.59,
-            "ema21_3_sessions_ago": 1040.85,
+            "ema21": 1054.68,
+            "ema21_3_sessions_ago": 1040.98,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.32,
+            "ema_slope_pct_3_sessions": 1.317,
             "latest_low": 1037.85,
             "latest_close": 1115.95,
-            "low_distance_pct": -1.59,
+            "low_distance_pct": -1.6,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -3542,7 +2937,7 @@
         "close": 5836.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3579,10 +2974,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 5729.26,
-            "ema21_3_sessions_ago": 5699.45,
+            "ema21": 5729.46,
+            "ema21_3_sessions_ago": 5699.72,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.523,
+            "ema_slope_pct_3_sessions": 0.522,
             "latest_low": 5777.0,
             "latest_close": 5836.0,
             "low_distance_pct": 0.83,
@@ -3598,7 +2993,7 @@
         "close": 2306.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3635,8 +3030,8 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 2250.97,
-            "ema21_3_sessions_ago": 2234.27,
+            "ema21": 2250.99,
+            "ema21_3_sessions_ago": 2234.3,
             "ema_rising": true,
             "ema_slope_pct_3_sessions": 0.747,
             "latest_low": 2272.6,
@@ -3654,7 +3049,7 @@
         "close": 1206.0,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3691,10 +3086,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1176.86,
-            "ema21_3_sessions_ago": 1164.26,
+            "ema21": 1176.8,
+            "ema21_3_sessions_ago": 1164.17,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 1.082,
+            "ema_slope_pct_3_sessions": 1.084,
             "latest_low": 1199.8,
             "latest_close": 1206.0,
             "low_distance_pct": 1.95,
@@ -3747,13 +3142,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 31042.14,
-            "ema21_3_sessions_ago": 30946.06,
+            "ema21": 31046.53,
+            "ema21_3_sessions_ago": 30951.91,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.31,
+            "ema_slope_pct_3_sessions": 0.306,
             "latest_low": 31535.0,
             "latest_close": 32020.0,
-            "low_distance_pct": 1.59,
+            "low_distance_pct": 1.57,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -3766,7 +3161,7 @@
         "close": 25475.0,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3803,8 +3198,8 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 25109.96,
-            "ema21_3_sessions_ago": 25072.23,
+            "ema21": 25110.36,
+            "ema21_3_sessions_ago": 25072.77,
             "ema_rising": true,
             "ema_slope_pct_3_sessions": 0.15,
             "latest_low": 25270.0,
@@ -3822,7 +3217,7 @@
         "close": 1732.0999755859375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3859,13 +3254,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1631.43,
-            "ema21_3_sessions_ago": 1618.45,
+            "ema21": 1631.57,
+            "ema21_3_sessions_ago": 1618.63,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.802,
+            "ema_slope_pct_3_sessions": 0.799,
             "latest_low": 1620.0,
             "latest_close": 1732.1,
-            "low_distance_pct": -0.7,
+            "low_distance_pct": -0.71,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -3915,10 +3310,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 559.3,
-            "ema21_3_sessions_ago": 542.67,
+            "ema21": 559.28,
+            "ema21_3_sessions_ago": 542.64,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 3.065,
+            "ema_slope_pct_3_sessions": 3.067,
             "latest_low": 565.4,
             "latest_close": 649.85,
             "low_distance_pct": 1.09,
@@ -3934,7 +3329,7 @@
         "close": 400.79998779296875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3971,13 +3366,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 377.29,
-            "ema21_3_sessions_ago": 374.98,
+            "ema21": 377.32,
+            "ema21_3_sessions_ago": 375.03,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.616,
+            "ema_slope_pct_3_sessions": 0.613,
             "latest_low": 371.0,
             "latest_close": 400.8,
-            "low_distance_pct": -1.67,
+            "low_distance_pct": -1.68,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -3990,7 +3385,7 @@
         "close": 3314.60009765625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4028,7 +3423,7 @@
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
             "ema21": 3283.96,
-            "ema21_3_sessions_ago": 3259.2,
+            "ema21_3_sessions_ago": 3259.21,
             "ema_rising": true,
             "ema_slope_pct_3_sessions": 0.76,
             "latest_low": 3306.1,
@@ -4046,7 +3441,7 @@
         "close": 1188.300048828125,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4083,8 +3478,8 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1142.93,
-            "ema21_3_sessions_ago": 1131.55,
+            "ema21": 1142.94,
+            "ema21_3_sessions_ago": 1131.57,
             "ema_rising": true,
             "ema_slope_pct_3_sessions": 1.005,
             "latest_low": 1137.0,
@@ -4102,7 +3497,7 @@
         "close": 530.25,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4139,13 +3534,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 521.86,
-            "ema21_3_sessions_ago": 518.8,
+            "ema21": 521.9,
+            "ema21_3_sessions_ago": 518.85,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.59,
+            "ema_slope_pct_3_sessions": 0.588,
             "latest_low": 526.15,
             "latest_close": 530.25,
-            "low_distance_pct": 0.82,
+            "low_distance_pct": 0.81,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4158,7 +3553,7 @@
         "close": 247.75,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4195,10 +3590,10 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 241.24,
-            "ema21_3_sessions_ago": 240.44,
+            "ema21": 241.25,
+            "ema21_3_sessions_ago": 240.46,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.333,
+            "ema_slope_pct_3_sessions": 0.331,
             "latest_low": 237.1,
             "latest_close": 247.75,
             "low_distance_pct": -1.72,
@@ -4251,13 +3646,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1601.26,
-            "ema21_3_sessions_ago": 1591.66,
+            "ema21": 1601.59,
+            "ema21_3_sessions_ago": 1592.1,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.603,
+            "ema_slope_pct_3_sessions": 0.596,
             "latest_low": 1587.0,
             "latest_close": 1680.0,
-            "low_distance_pct": -0.89,
+            "low_distance_pct": -0.91,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
@@ -4270,7 +3665,7 @@
         "close": 1149.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2026-12-17",
-        "last_candle_repaired": true,
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4307,13 +3702,13 @@
           },
           "ema21_support": {
             "evaluated_candle_date": "2026-12-17",
-            "ema21": 1129.97,
-            "ema21_3_sessions_ago": 1123.71,
+            "ema21": 1129.92,
+            "ema21_3_sessions_ago": 1123.63,
             "ema_rising": true,
-            "ema_slope_pct_3_sessions": 0.558,
+            "ema_slope_pct_3_sessions": 0.559,
             "latest_low": 1139.4,
             "latest_close": 1149.0,
-            "low_distance_pct": 0.83,
+            "low_distance_pct": 0.84,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1
