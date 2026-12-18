@@ -12,7 +12,7 @@ h1{font-size:24px;margin:0;font-weight:600}
 label{display:flex;flex-direction:column;font-size:12px;color:var(--mut);gap:3px}
 input,select,button{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px}
 button{cursor:pointer}button:hover{border-color:var(--acc)}
-button.p{background:var(--acc);border-color:var(--acc);color:#fff}
+button.p,.ctl a.p{background:var(--acc);border:1px solid var(--acc);color:#fff}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .sp{flex:1}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:16px}
@@ -81,3 +81,5 @@ table.m th:nth-child(n+2),table.m td:nth-child(n+2){text-align:right}
 .edge-filters{display:flex;gap:8px;flex-wrap:wrap}
 .edge-filters input,.edge-filters select{min-width:150px}
 @media(max-width:600px){.edge-tabs{display:grid;grid-template-columns:1fr}.edge-tab{width:100%;text-align:left}.edge-filters{width:100%}.edge-filters label{flex:1;min-width:135px}}
+
+.ctl a.p{display:inline-block;font:inherit;text-decoration:none;border-radius:6px;padding:7px 9px;cursor:pointer}.ctl a.p:hover{border-color:var(--acc);filter:brightness(1.06)}

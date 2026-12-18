@@ -89,11 +89,6 @@ async function loadEdge(){
  }
 }
 
-function runEdgeScan(){
- const status=$("edge-status");
- status.textContent="In the VS Code terminal, activate .venv and run: python scripts/fetch_edge_stocks.py && python scripts/fetch_edge_setups.py. Then click Refresh results.";
-}
-$("edge-run").onclick=runEdgeScan;
 $("edge-reload").onclick=loadEdge;
 $("edge-search").oninput=renderEdge;
 $("edge-filter").onchange=renderEdge;
