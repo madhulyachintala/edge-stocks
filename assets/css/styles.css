@@ -12,7 +12,7 @@ h1{font-size:24px;margin:0;font-weight:600}
 label{display:flex;flex-direction:column;font-size:12px;color:var(--mut);gap:3px}
 input,select,button{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px}
 button{cursor:pointer}button:hover{border-color:var(--acc)}
-button.p,.ctl a.p{background:var(--acc);border:1px solid var(--acc);color:#fff}
+button.p{background:var(--acc);border-color:var(--acc);color:#fff}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .sp{flex:1}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:16px}
@@ -82,4 +82,146 @@ table.m th:nth-child(n+2),table.m td:nth-child(n+2){text-align:right}
 .edge-filters input,.edge-filters select{min-width:150px}
 @media(max-width:600px){.edge-tabs{display:grid;grid-template-columns:1fr}.edge-tab{width:100%;text-align:left}.edge-filters{width:100%}.edge-filters label{flex:1;min-width:135px}}
 
-.ctl a.p{display:inline-block;font:inherit;text-decoration:none;border-radius:6px;padding:7px 9px;cursor:pointer}.ctl a.p:hover{border-color:var(--acc);filter:brightness(1.06)}
+/* Nested setup selector tabs for daily and weekly EDGE views. */
+.edge-filter-title{font-size:15px;margin:0 0 10px;font-weight:600}
+.edge-filter-controls{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.edge-subtabs{display:flex;gap:6px;flex-wrap:wrap;margin:0;padding:3px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.edge-subtab{border:1px solid transparent;background:transparent;padding:8px 14px;font-size:13px;font-weight:500}
+.edge-subtab.active{background:var(--hd);border-color:var(--line);color:var(--acc)}
+.edge-subpanel[hidden]{display:none!important}
+@media(max-width:700px){.edge-filter-controls{align-items:stretch}.edge-subtabs{width:100%;display:grid;grid-template-columns:1fr 1fr}.edge-subtab{width:100%;text-align:center}.edge-filters{width:100%}.edge-filters label{flex:1;min-width:135px}}
+
+
+/* EDGE Stocks layout: preserve the four-card summary and keep controls aligned. */
+#v-edge > .ctl {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 10px;
+}
+#v-edge > .ctl #edge-status {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+#v-edge > .ctl .sp { display: none; }
+#v-edge > .ctl button { flex: 0 0 auto; white-space: nowrap; }
+
+#v-edge .cards {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+}
+#v-edge .edge-filter-box { padding: 12px 14px; }
+#v-edge .edge-filter-title { display: none; }
+#v-edge .edge-filter-controls {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+}
+#v-edge .edge-subtabs {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+#v-edge .edge-filters {
+  display: flex;
+  flex: 0 1 auto;
+  flex-wrap: nowrap;
+  align-items: flex-end;
+  gap: 10px;
+  margin-left: auto;
+}
+#v-edge .edge-filters label { min-width: 155px; }
+#v-edge .edge-filters input,
+#v-edge .edge-filters select { width: 100%; min-width: 155px; }
+
+@media (max-width: 900px) {
+  #v-edge .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #v-edge > .ctl { flex-wrap: wrap; }
+  #v-edge > .ctl #edge-status { flex-basis: 100%; }
+  #v-edge .edge-filter-controls { flex-wrap: wrap; }
+  #v-edge .edge-filters { margin-left: 0; }
+}
+@media (max-width: 600px) {
+  #v-edge .cards { grid-template-columns: 1fr 1fr; }
+  #v-edge .edge-subtabs { width: 100%; }
+  #v-edge .edge-filters { width: 100%; flex-wrap: wrap; }
+  #v-edge .edge-filters label { flex: 1 1 140px; }
+}
+
+
+/* Daily and weekly setup controls: one row on desktop */
+#v-edge .edge-filter-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+}
+
+#v-edge .edge-filter-box > .edge-subtabs {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+#v-edge .edge-filter-box > .edge-filters {
+  display: flex;
+  flex: 0 1 auto;
+  min-width: 0;
+  flex-wrap: nowrap;
+  align-items: flex-end;
+  gap: 10px;
+  margin-left: 0;
+}
+
+#v-edge .edge-filter-box > .edge-filters label:first-child {
+  flex: 0 1 240px;
+  min-width: 0;
+}
+
+#v-edge .edge-filter-box > .edge-filters label:last-child {
+  flex: 0 0 170px;
+  min-width: 0;
+}
+
+#v-edge .edge-filter-box > .edge-filters input,
+#v-edge .edge-filter-box > .edge-filters select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  #v-edge .edge-filter-box {
+    flex-wrap: wrap;
+  }
+
+  #v-edge .edge-filter-box > .edge-filters {
+    flex: 1 1 100%;
+    margin-left: 0;
+  }
+}
+/* EDGE setup filters: compact Search + dropdown on the right */
+#v-edge .edge-filter-box > .edge-filters {
+  flex: 0 1 auto !important;
+  margin-left: auto !important;
+}
+#v-edge .edge-filter-box > .edge-filters label:first-child {
+  flex: 0 1 240px !important;
+}
+#v-edge .edge-filter-box > .edge-filters label:last-child {
+  flex: 0 0 170px !important;
+}
+/* Hover chart preview for EDGE stock symbols */
+.stock-hover{position:fixed;z-index:1000;width:540px;height:380px;background:var(--surf);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.25);overflow:hidden;pointer-events:none;display:flex;flex-direction:column}
+.stock-hover[hidden]{display:none}
+.stock-hover-hd{padding:6px 12px;font:400 12px "IBM Plex Mono",monospace;color:var(--mut);background:var(--hd);border-bottom:1px solid var(--line)}
+.stock-hover-hd b{color:var(--ink);font-weight:600}
+.stock-hover-legend{margin-top:2px;font-size:11px;font-weight:500;white-space:nowrap}
+.stock-hover-body{flex:1;min-height:0;background:var(--surf)}
+.stock-hover-msg{padding:28px 20px;color:var(--mut);font-size:13px;line-height:1.6;text-align:center}
+.stock-hover-msg code{font-family:"IBM Plex Mono",monospace;font-size:12px;background:var(--hd);padding:1px 5px;border-radius:4px}
+@media (hover:none){.stock-hover{display:none!important}}

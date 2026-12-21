@@ -36,11 +36,39 @@ jobs:
       - name: Calculate technical setups
         run: python scripts/fetch_edge_setups.py
 
+      - name: Validate latest chart candle
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          setups = json.loads(Path("data/edge_setups.json").read_text())
+          chart = json.loads(Path("data/chart_ohlc.json").read_text())
+
+          expected = setups.get("latest_candle_date")
+
+          dates = [
+              rows[-1][0]
+              for rows in chart.get("daily", {}).values()
+              if rows
+          ]
+
+          actual = max(dates) if dates else None
+
+          print(f"Expected latest candle: {expected}")
+          print(f"Actual latest chart candle: {actual}")
+
+          if not actual or actual < expected:
+              raise SystemExit("ERROR: Chart data is missing the latest completed candle.")
+
+          print("Chart data validation successful.")
+          PY
+
       - name: Commit updated EDGE data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/edge_stocks.json data/edge_setups.json
+          git add data/edge_stocks.json data/edge_setups.json data/chart_ohlc.json data/weekly_ohlc_cache.json
           if ! git diff --cached --quiet; then
             git commit -m "Daily EDGE Stocks update"
             git push

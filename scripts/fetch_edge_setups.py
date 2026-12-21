@@ -18,6 +18,14 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 EDGE_FILE = ROOT / "data" / "edge_stocks.json"
 OUTPUT = ROOT / "data" / "edge_setups.json"
+WEEKLY_CACHE = ROOT / "data" / "weekly_ohlc_cache.json"
+CHART_FILE = ROOT / "data" / "chart_ohlc.json"  # compact OHLC used by the hover chart in the dashboard
+CHART_DAILY_CANDLES = 70
+CHART_WEEKLY_CANDLES = 52
+WEEKLY_INITIAL_PERIOD = "1y"
+WEEKLY_INCREMENTAL_PERIOD = "1mo"
+WEEKLY_CACHE_MAX_CANDLES = 52
+WEEKLY_DOWNLOAD_BATCH_SIZE = 5
 
 # Type 1 — Same Range Candles. These checks use actual High/Low values,
 # so upper and lower wicks are included in every range calculation.
@@ -61,13 +69,29 @@ def completed_candles(frame: pd.DataFrame) -> pd.DataFrame:
     return data
 
 
-def detect_setups(frame: pd.DataFrame) -> dict:
+def completed_weekly_candles(frame: pd.DataFrame) -> pd.DataFrame:
+    """Return completed weekly OHLC bars; never evaluate the in-progress week."""
+    if frame is None or frame.empty:
+        return pd.DataFrame(columns=["Open", "High", "Low", "Close"])
+    data = frame[["Open", "High", "Low", "Close"]].dropna().copy()
+    if isinstance(data.index, pd.DatetimeIndex) and not data.empty:
+        latest = data.index[-1]
+        latest_date = latest.tz_convert("Asia/Kolkata").date() if latest.tz is not None else latest.date()
+        now = datetime.now(ZoneInfo("Asia/Kolkata"))
+        # Weekly bars are considered complete only after Friday's NSE close.
+        current_week = (latest_date.isocalendar().year, latest_date.isocalendar().week) == (now.date().isocalendar().year, now.date().isocalendar().week)
+        if current_week and (now.weekday() < 4 or (now.weekday() == 4 and now.time() < clock_time(15, 30))):
+            data = data.iloc[:-1]
+    return data
+
+
+def detect_setups(frame: pd.DataFrame, *, ema_period: int = 21, ema_key: str = "ema21_support", ema_lookback: int = 3, weekly: bool = False) -> dict:
     """Return setup flags/details for a chronological OHLC frame (oldest first)."""
-    result = {"same_range": False, "inside_candles": False, "ema21_support": False, "details": {}}
+    result = {"same_range": False, "inside_candles": False, ema_key: False, "details": {}}
     if frame is None or frame.empty:
         return result
 
-    data = completed_candles(frame)
+    data = completed_weekly_candles(frame) if weekly else completed_candles(frame)
 
     if data.empty:
         return result
@@ -171,32 +195,32 @@ def detect_setups(frame: pd.DataFrame) -> dict:
 
     # 21 EMA SUPPORT — evaluate only the latest completed candle.
     # The EMA must be rising versus 3 trading sessions earlier.
-    if len(data) >= 21 + EMA_RISING_LOOKBACK:
-        ema_series = data["Close"].ewm(span=21, adjust=False, min_periods=21).mean()
-        ema21 = ema_series.iloc[-1]
-        ema21_lookback = ema_series.iloc[-(EMA_RISING_LOOKBACK + 1)]
+    if len(data) >= ema_period + ema_lookback:
+        ema_series = data["Close"].ewm(span=ema_period, adjust=False, min_periods=ema_period).mean()
+        ema_value = ema_series.iloc[-1]
+        ema_lookback_value = ema_series.iloc[-(ema_lookback + 1)]
         latest = data.iloc[-1]
         if (
-            pd.notna(ema21) and float(ema21) > 0
-            and pd.notna(ema21_lookback) and float(ema21_lookback) > 0
+            pd.notna(ema_value) and float(ema_value) > 0
+            and pd.notna(ema_lookback_value) and float(ema_lookback_value) > 0
         ):
-            low_distance = (float(latest["Low"]) - float(ema21)) / float(ema21)
-            ema_rising = float(ema21) > float(ema21_lookback)
+            low_distance = (float(latest["Low"]) - float(ema_value)) / float(ema_value)
+            ema_rising = float(ema_value) > float(ema_lookback_value)
             low_in_support_zone = -EMA_TOUCH_TOLERANCE <= low_distance <= EMA_TOUCH_TOLERANCE
-            close_holds_ema = float(latest["Close"]) >= float(ema21)
-            result["ema21_support"] = bool(
+            close_holds_ema = float(latest["Close"]) >= float(ema_value)
+            result[ema_key] = bool(
                 ema_rising and low_in_support_zone and close_holds_ema
             )
-            result["details"]["ema21_support"] = {
+            result["details"][ema_key] = {
                 "evaluated_candle_date": (
                     data.index[-1].strftime("%Y-%m-%d")
                     if isinstance(data.index, pd.DatetimeIndex) else None
                 ),
-                "ema21": round(float(ema21), 2),
-                "ema21_3_sessions_ago": round(float(ema21_lookback), 2),
+                f"ema{ema_period}": round(float(ema_value), 2),
+                f"ema{ema_period}_lookback": round(float(ema_lookback_value), 2),
                 "ema_rising": bool(ema_rising),
-                "ema_slope_pct_3_sessions": round(
-                    (float(ema21) / float(ema21_lookback) - 1) * 100, 3
+                f"ema_slope_pct_{ema_lookback}_periods": round(
+                    (float(ema_value) / float(ema_lookback_value) - 1) * 100, 3
                 ),
                 "latest_low": round(float(latest["Low"]), 2),
                 "latest_close": round(float(latest["Close"]), 2),
@@ -204,6 +228,9 @@ def detect_setups(frame: pd.DataFrame) -> dict:
                 "low_in_support_zone": bool(low_in_support_zone),
                 "close_holds_ema": bool(close_holds_ema),
                 "candles_evaluated": 1,
+                "ema_period": ema_period,
+                "ema_lookback_periods": ema_lookback,
+                "timeframe": "weekly" if weekly else "daily",
             }
     return result
 
@@ -238,6 +265,77 @@ def _extract_ticker_frame(downloaded: pd.DataFrame, ticker: str, single: bool) -
     return selected.dropna(subset=required)
 
 
+
+def _chart_rows(frame: pd.DataFrame, limit: int) -> list[list]:
+    """Compact [date, open, high, low, close] rows for the dashboard hover chart."""
+    rows = []
+    for index, row in frame.tail(limit).iterrows():
+        values = [_number(row[c]) for c in ("Open", "High", "Low", "Close")]
+        if any(v is None for v in values):
+            continue
+        rows.append([pd.Timestamp(index).strftime("%Y-%m-%d")] + [round(v, 2) for v in values])
+    return rows
+
+
+def load_weekly_cache() -> dict[str, pd.DataFrame]:
+    """Load previously saved completed weekly candles, if available."""
+    if not WEEKLY_CACHE.exists():
+        return {}
+    try:
+        payload = json.loads(WEEKLY_CACHE.read_text(encoding="utf-8"))
+        cached = {}
+        for symbol, rows in payload.get("symbols", {}).items():
+            if not rows:
+                continue
+            frame = pd.DataFrame(rows)
+            if "date" not in frame.columns:
+                continue
+            frame["date"] = pd.to_datetime(frame["date"])
+            frame = frame.set_index("date").sort_index()
+            required = ["Open", "High", "Low", "Close"]
+            if all(column in frame.columns for column in required):
+                cached[symbol] = frame[required].dropna().tail(WEEKLY_CACHE_MAX_CANDLES)
+        return cached
+    except (OSError, ValueError, TypeError, json.JSONDecodeError):
+        # A damaged cache should not stop the scan; symbols will be refetched.
+        return {}
+
+
+def save_weekly_cache(cache: dict[str, pd.DataFrame]) -> None:
+    """Persist only completed weekly candles; never cache a forming week."""
+    payload = {
+        "updated_at": datetime.now(ZoneInfo("Asia/Kolkata")).isoformat(timespec="seconds"),
+        "history_weeks": WEEKLY_CACHE_MAX_CANDLES,
+        "symbols": {},
+    }
+    for symbol, frame in cache.items():
+        if frame is None or frame.empty:
+            continue
+        rows = []
+        for index, row in frame.tail(WEEKLY_CACHE_MAX_CANDLES).iterrows():
+            rows.append({
+                "date": pd.Timestamp(index).strftime("%Y-%m-%d"),
+                "Open": _number(row["Open"]),
+                "High": _number(row["High"]),
+                "Low": _number(row["Low"]),
+                "Close": _number(row["Close"]),
+            })
+        payload["symbols"][symbol] = rows
+    WEEKLY_CACHE.parent.mkdir(parents=True, exist_ok=True)
+    WEEKLY_CACHE.write_text(json.dumps(payload, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
+
+
+def merge_weekly_history(cached: pd.DataFrame | None, fresh: pd.DataFrame) -> pd.DataFrame:
+    """Merge fresh completed weekly rows into cache, deduplicating by candle date."""
+    fresh_completed = completed_weekly_candles(fresh)
+    frames = [part for part in (cached, fresh_completed) if part is not None and not part.empty]
+    if not frames:
+        return pd.DataFrame(columns=["Open", "High", "Low", "Close"])
+    merged = pd.concat(frames).sort_index()
+    merged = merged[~merged.index.duplicated(keep="last")]
+    return merged[["Open", "High", "Low", "Close"]].dropna().tail(WEEKLY_CACHE_MAX_CANDLES)
+
+
 def main() -> None:
     import yfinance as yf
 
@@ -249,8 +347,11 @@ def main() -> None:
     tickers = [f"{symbol}.NS" for symbol in symbols]
     matches = {"same_range": [], "inside_candles": [], "ema21_support": []}
     errors = []
+    weekly_matches = {"same_range": [], "inside_candles": [], "ema10_support": []}
+    weekly_candle_date_counts: dict[str, int] = {}
     candle_date_counts: dict[str, int] = {}
     repaired_candles = []
+    chart_daily: dict[str, list[list]] = {}
 
     # Download in batches to reduce request overhead and avoid very large Yahoo queries.
     for start in range(0, len(tickers), 40):
@@ -283,6 +384,7 @@ def main() -> None:
             if completed.empty:
                 errors.append(f"No completed daily candles returned for {symbol}")
                 continue
+            chart_daily[symbol] = _chart_rows(completed, CHART_DAILY_CANDLES)
             detected = detect_setups(frame)
             stock = next((s for s in stocks if str(s.get("symbol", "")).upper() == symbol), {})
             last_date = completed.index[-1]
@@ -304,6 +406,78 @@ def main() -> None:
                 if detected[key]:
                     matches[key].append(row)
 
+    # Weekly OHLC scan. First run fetches one year; later runs fetch only the
+    # most recent month and merge completed bars into a local 52-week cache.
+    weekly_cache = load_weekly_cache()
+    cache_misses = [ticker for ticker in tickers if ticker.removesuffix(".NS") not in weekly_cache]
+    cache_hits = [ticker for ticker in tickers if ticker.removesuffix(".NS") in weekly_cache]
+
+    def update_weekly_group(group: list[str], period: str, label: str) -> None:
+        # Keep Yahoo's repair=True behavior, but avoid large threaded weekly
+        # requests. Small sequential batches have been more reliable for the
+        # weekly endpoint and prevent one failed response from affecting many
+        # symbols. Empty/missing ticker frames are retried individually below.
+        for start in range(0, len(group), WEEKLY_DOWNLOAD_BATCH_SIZE):
+            batch = group[start:start + WEEKLY_DOWNLOAD_BATCH_SIZE]
+            try:
+                downloaded = yf.download(
+                    batch, period=period, interval="1wk", auto_adjust=True, actions=True,
+                    group_by="ticker", progress=False, threads=False, repair=True,
+                )
+            except Exception as exc:
+                errors.append(
+                    f"{label} batch {start // WEEKLY_DOWNLOAD_BATCH_SIZE + 1}: {exc}"
+                )
+                downloaded = pd.DataFrame()
+            for ticker in batch:
+                symbol = ticker.removesuffix(".NS")
+                fresh = _extract_ticker_frame(downloaded, ticker, len(batch) == 1)
+                if fresh.empty:
+                    try:
+                        single_download = yf.download(
+                            ticker, period=period, interval="1wk", auto_adjust=True, actions=True,
+                            progress=False, threads=False, repair=True,
+                        )
+                        fresh = _extract_ticker_frame(single_download, ticker, True)
+                    except Exception as exc:
+                        errors.append(f"Weekly single-symbol retry failed for {symbol}: {exc}")
+                if fresh.empty:
+                    errors.append(f"No weekly OHLC data returned for {symbol} after batch and single-symbol retry")
+                    continue
+                previous = weekly_cache.get(symbol)
+                merged = merge_weekly_history(previous, fresh)
+                if not merged.empty:
+                    weekly_cache[symbol] = merged
+
+    if cache_misses:
+        print(f"Weekly history: initial 1-year download for {len(cache_misses)} symbols")
+        update_weekly_group(cache_misses, WEEKLY_INITIAL_PERIOD, "Weekly initial")
+    if cache_hits:
+        print(f"Weekly history: incremental 1-month update for {len(cache_hits)} cached symbols")
+        update_weekly_group(cache_hits, WEEKLY_INCREMENTAL_PERIOD, "Weekly incremental")
+
+    save_weekly_cache(weekly_cache)
+    for ticker in tickers:
+        symbol = ticker.removesuffix(".NS")
+        completed = weekly_cache.get(symbol)
+        if completed is None or completed.empty:
+            errors.append(f"No completed weekly candles available for {symbol}")
+            continue
+        detected = detect_setups(completed, ema_period=10, ema_key="ema10_support", ema_lookback=3, weekly=True)
+        stock = next((s for s in stocks if str(s.get("symbol", "")).upper() == symbol), {})
+        last_date = completed.index[-1]
+        last_date_text = last_date.strftime("%Y-%m-%d")
+        weekly_candle_date_counts[last_date_text] = weekly_candle_date_counts.get(last_date_text, 0) + 1
+        row = {
+            "symbol": symbol, "name": stock.get("name", symbol),
+            "close": _number(completed["Close"].iloc[-1]),
+            "market_cap_category": stock.get("market_cap_category"),
+            "last_candle_date": last_date_text, "details": detected["details"],
+        }
+        for key in weekly_matches:
+            if detected[key]:
+                weekly_matches[key].append(row)
+
     now = datetime.now(ZoneInfo("Asia/Kolkata"))
     output = {
         "generated_at": now.isoformat(timespec="seconds"),
@@ -315,6 +489,21 @@ def main() -> None:
         "repaired_candle_count": len(repaired_candles),
         "counts": {key: len(value) for key, value in matches.items()},
         "setups": matches,
+        "weekly": {
+            "latest_candle_date": max(weekly_candle_date_counts) if weekly_candle_date_counts else None,
+            "latest_week_end_date": (
+                (pd.Timestamp(max(weekly_candle_date_counts)) - pd.Timedelta(days=pd.Timestamp(max(weekly_candle_date_counts)).weekday()) + pd.Timedelta(days=4)).strftime("%Y-%m-%d")
+                if weekly_candle_date_counts else None
+            ),
+            "candle_date_counts": dict(sorted(weekly_candle_date_counts.items())),
+            "symbols_with_data": sum(weekly_candle_date_counts.values()),
+            "symbols_requested": len(tickers),
+            "data_warnings": [message for message in errors if "weekly" in message.lower()],
+            "counts": {key: len(value) for key, value in weekly_matches.items()},
+            "setups": weekly_matches,
+            "history": {"initial_download": WEEKLY_INITIAL_PERIOD, "incremental_download": WEEKLY_INCREMENTAL_PERIOD, "cached_completed_candles_per_symbol": WEEKLY_CACHE_MAX_CANDLES, "download_batch_size": WEEKLY_DOWNLOAD_BATCH_SIZE, "threads": False, "repair": True, "cache_file": str(WEEKLY_CACHE.relative_to(ROOT))},
+            "thresholds": {"same_range": "Same as daily: 3 completed weekly candles; high/low variation ≤0.6%; total range ≤6%", "inside_candles": "Same as daily: mother + 2 strictly inside weekly candles; gap ≤6%", "ema10_support": "Latest completed weekly low within ±2% of rising 10-week EMA; close at/above EMA; EMA higher than 3 completed weeks earlier"},
+        },
         "thresholds": {
             "same_range": {
                 "candles": 3,
@@ -341,7 +530,15 @@ def main() -> None:
         "errors": errors,
     }
     OUTPUT.write_text(json.dumps(output, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
-    print("EDGE setup scan saved:", ", ".join(f"{k}={len(v)}" for k, v in matches.items()))
+    chart_payload = {
+        "updated_at": now.isoformat(timespec="seconds"),
+        "daily": chart_daily,
+        "weekly": {sym: _chart_rows(frame, CHART_WEEKLY_CANDLES) for sym, frame in weekly_cache.items() if frame is not None and not frame.empty},
+    }
+    CHART_FILE.write_text(json.dumps(chart_payload, separators=(",", ":"), allow_nan=False) + "\n", encoding="utf-8")
+    print(f"Chart data saved: {CHART_FILE} ({len(chart_daily)} daily, {len(chart_payload['weekly'])} weekly symbols)")
+    print(f"Weekly cache saved: {WEEKLY_CACHE} ({len(weekly_cache)} symbols)")
+    print("EDGE setup scan saved:", ", ".join(f"daily {k}={len(v)}" for k, v in matches.items()), "; ", ", ".join(f"weekly {k}={len(v)}" for k, v in weekly_matches.items()))
     if errors:
         print(f"Data warnings: {len(errors)}; see data/edge_setups.json")
 
