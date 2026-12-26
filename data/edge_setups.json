@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T02:31:21+05:30",
-  "source_scan_at": "2026-12-26T02:30:42+05:30",
+  "generated_at": "2026-12-26T16:02:14+05:30",
+  "source_scan_at": "2026-12-26T16:01:39+05:30",
   "universe_count": 254,
   "latest_candle_date": "2026-12-24",
   "candle_date_counts": {
-    "2026-12-24": 254
+    "2026-12-24": 253
   },
   "repaired_candles": [
     {
@@ -7045,5 +7045,7 @@
       "close_at_or_above_ema": true
     }
   },
-  "errors": []
+  "errors": [
+    "No daily OHLC data returned for AYMSYNTEX"
+  ]
 }
