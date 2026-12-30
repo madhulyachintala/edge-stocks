@@ -1,836 +1,12 @@
 {
-  "generated_at": "2026-12-30T03:30:24+05:30",
-  "source_scan_at": "2026-12-30T03:28:30+05:30",
+  "generated_at": "2026-12-30T16:41:05+05:30",
+  "source_scan_at": "2026-12-30T16:40:22+05:30",
   "universe_count": 253,
-  "latest_candle_date": "2026-12-29",
+  "latest_candle_date": "2026-12-30",
   "candle_date_counts": {
-    "2026-12-29": 253
+    "2026-12-30": 253
   },
   "repaired_candles": [
-    {
-      "symbol": "ACE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ACUTAAS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "AEROFLEX",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "AETHER",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "AFFLE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "AHCL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "AJANTPHARM",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "AKUMS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ALIVUS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ALLDIGI",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ANTELOPUS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "APOLLO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ARIS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ASIANENE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ASKAUTOLTD",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ASTRAL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ATHERENERG",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "AUBANK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "AUROPHARMA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "AUTOAXLES",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "AVALON",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "AVANTEL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "AYMSYNTEX",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "BALAJITELE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "BANDHANBNK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "BANKINDIA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "BDL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "BECTORFOOD",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "BEML",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "BHAGERIA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "BHEL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "BLUSPRING",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "BOROSCI",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "CANBK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "CAPITALSFB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "CARERATING",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "CARTRADE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "CHENNPETRO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "CLSEL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "COFORGE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "CONCORDBIO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "CPPLUS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "CSBBANK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "CUB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "CUPID",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "CYIENTDLM",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "DATAMATICS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "DCBBANK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "DEEPAKNTR",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "DHANBANK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "DIACABS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "DIVGIITTS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "DOLLAR",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "E2E",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "EIHOTEL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ELGIEQUIP",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "EMCURE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ENGINERSIN",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ENRIN",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ENTERO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "EQUITASBNK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ESAFSFB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ETHOSLTD",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "EUREKAFORB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "EUROPRATIK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "EXPLEOSOL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "FEDERALBNK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "FINCABLES",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "FIRSTCRY",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "FLUOROCHEM",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "FORCEMOT",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "FOSECOIND",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GAIL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GALAPREC",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GMBREW",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GNA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GOKULAGRO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GOPAL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GPPL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GPTHEALTH",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GRANULES",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GRINDWELL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GUJALKALI",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GVT&D",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "HAPPYFORGE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "HEGAM",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "HFCL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "HINDCOPPER",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "HSCL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IBULLSLTD",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IDEAFORGE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IFGLEXPOR",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IGIL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IGPL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IKIO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IKS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "INDIACEM",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "INDIANB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "INDOTECH",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "INDSWFTLAB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "INDUSINDBK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "INOXGREEN",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IOB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IOLCP",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IRISDOREME",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ISGEC",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ITCHOTELS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IVALUE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IXIGO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IZMO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "JASH",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "JGCHEM",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "JNKINDIA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "JSFB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "JUBLINGREA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "JUNIPER",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KABRAEXTRU",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KAJARIACER",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KARURVYSYA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KDDL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KENNAMET",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KICL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KIOCL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KIRLPNU",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KKCL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KOVAI",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KPRMILL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KRN",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KROSS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "KTKBANK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "LALPATHLAB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "LMW",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "LOTUSDEV",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MACPOWER",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MAHABANK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MAHASTEEL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MANINDS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MANKIND",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MARINE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MASTERTR",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MATRIMONY",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MAYURUNIQ",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MBEL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MCX",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MENONBE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "METROPOLIS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MIDHANI",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MOREPENLAB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MOTHERSON",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MPSLTD",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MSPL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MSTCLTD",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MTARTECH",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "MTNL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "NAUKRI",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "NAVINFLUOR",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "NDRAUTO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "NETWEB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "NEWGEN",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "NILKAMAL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "NINSYS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "NPST",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "NRL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "NSLNISP",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "OBEROIRLTY",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ONEPOINT",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ONESOURCE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ORCHPHARMA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ORISSAMINE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PARAS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PATANJALI",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PAYTM",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PETRONET",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PGHL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PHOENIXLTD",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PNB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "POLICYBZR",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "POLYCAB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "POLYPLEX",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "POWERINDIA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PRABHA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PRAJIND",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PRICOLLTD",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PRINCEPIPE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PSB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PSPPROJECT",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PTCIL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "QPOWER",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "QUADFUTURE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "RADICO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "RAJRATAN",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "RAYMONDLSL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "RGL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ROLEXRINGS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ROTO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "RPEL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "RUSTOMJEE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SAGILITY",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SAILIFE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SAKAR",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SANDUMA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SANOFI",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SANSERA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SAREGAMA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SASKEN",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SBCL",
-      "date": "2026-09-29"
-    },
     {
       "symbol": "SBCL",
       "date": "2026-09-30"
@@ -1030,260 +206,68 @@
     {
       "symbol": "SBCL",
       "date": "2026-12-14"
-    },
-    {
-      "symbol": "SBCL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SENORES",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SESHAPAPER",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SETL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SGMART",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SHYAMMETL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SIGACHI",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SILVERTUC",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SIYSIL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SOMANYCERA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SONACOMS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SPORTKING",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "STYL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SUMMITSEC",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SUNTECK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SURAKSHA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SURYAROSNI",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SURYODAY",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SYNCOMF",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "SYRMA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TALBROAUTO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TANLA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TATACONSUM",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TATVA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TDPOWERSYS",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TEXRAIL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "THEJO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TIMETECHNO",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TITAGARH",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TMB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TRAVELFOOD",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TTKHLTCARE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TTKPRESTIG",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TTML",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "UJJIVANSFB",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "UNIMECH",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "UNIONBANK",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "VENUSREM",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "VHL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "VIDHIING",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "VIJAYA",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "VINCOFE",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "VINDHYATEL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "VIYASH",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "VSSL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "VTL",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "WABAG",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "YUKEN",
-      "date": "2026-12-29"
     }
   ],
-  "repaired_candle_count": 304,
+  "repaired_candle_count": 50,
   "counts": {
     "same_range": 2,
-    "inside_candles": 9,
-    "ema21_support": 42
+    "inside_candles": 5,
+    "ema21_support": 26
   },
   "setups": {
     "same_range": [
       {
-        "symbol": "IOB",
-        "name": "Indian Overseas Bank Ltd",
-        "close": 27.549999237060547,
-        "market_cap_category": "Mid Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "symbol": "PGHL",
+        "name": "Procter & Gamble Health Ltd",
+        "close": 5747.0,
+        "market_cap_category": "Small Cap",
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 0.57,
-            "low_variation_pct": 0.364,
-            "total_range_pct": 2.445,
-            "max_high": 28.07,
-            "min_high": 27.91,
-            "max_low": 27.5,
-            "min_low": 27.4,
-            "common_overlap_low": 27.5,
-            "common_overlap_high": 27.91,
+            "high_variation_pct": 0.526,
+            "low_variation_pct": 0.264,
+            "total_range_pct": 2.376,
+            "max_high": 5795.0,
+            "min_high": 5764.5,
+            "max_low": 5675.5,
+            "min_low": 5660.5,
+            "common_overlap_low": 5675.5,
+            "common_overlap_high": 5764.5,
             "has_common_overlap": true,
             "latest_close_breakout": false,
-            "previous_two_high": 28.07,
-            "previous_two_low": 27.4,
+            "previous_two_high": 5795.0,
+            "previous_two_low": 5660.5,
             "high_variation_pass": true,
             "low_variation_pass": true,
             "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 27.91,
-            "mother_low": 27.46,
-            "inside_1_high": 28.07,
-            "inside_1_low": 27.4,
-            "inside_2_high": 27.96,
-            "inside_2_low": 27.5,
-            "lowest_inside_low": 27.4,
-            "mother_high_to_lowest_inside_low_gap_pct": 1.827,
-            "both_inside_mother_range": false,
+            "mother_high": 5795.0,
+            "mother_low": 5660.5,
+            "inside_1_high": 5764.5,
+            "inside_1_low": 5675.5,
+            "inside_2_high": 5776.5,
+            "inside_2_low": 5671.5,
+            "lowest_inside_low": 5671.5,
+            "mother_high_to_lowest_inside_low_gap_pct": 2.131,
+            "both_inside_mother_range": true,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 29.26,
-            "ema21_lookback": 29.77,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 5737.85,
+            "ema21_lookback": 5743.49,
             "ema_rising": false,
-            "ema_slope_pct_3_periods": -1.696,
-            "latest_low": 27.5,
-            "latest_close": 27.55,
-            "low_distance_pct": -6.02,
-            "low_in_support_zone": false,
-            "close_holds_ema": false,
+            "ema_slope_pct_3_periods": -0.098,
+            "latest_low": 5671.5,
+            "latest_close": 5747.0,
+            "low_distance_pct": -1.16,
+            "low_in_support_zone": true,
+            "close_holds_ema": true,
             "candles_evaluated": 1,
             "ema_period": 21,
             "ema_lookback_periods": 3,
@@ -1292,57 +276,57 @@
         }
       },
       {
-        "symbol": "MANKIND",
-        "name": "Mankind Pharma Ltd",
-        "close": 2828.0,
-        "market_cap_category": "Large Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "symbol": "WABAG",
+        "name": "Va Tech Wabag Limited",
+        "close": 1801.0999755859375,
+        "market_cap_category": "Small Cap",
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 0.283,
-            "low_variation_pct": 0.423,
-            "total_range_pct": 2.244,
-            "max_high": 2860.8999,
-            "min_high": 2852.8,
-            "max_low": 2810.0,
-            "min_low": 2798.1001,
-            "common_overlap_low": 2810.0,
-            "common_overlap_high": 2852.8,
+            "high_variation_pct": 0.255,
+            "low_variation_pct": 0.511,
+            "total_range_pct": 2.952,
+            "max_high": 1844.7,
+            "min_high": 1840.0,
+            "max_low": 1801.0,
+            "min_low": 1791.8,
+            "common_overlap_low": 1801.0,
+            "common_overlap_high": 1840.0,
             "has_common_overlap": true,
             "latest_close_breakout": false,
-            "previous_two_high": 2860.8999,
-            "previous_two_low": 2798.1001,
+            "previous_two_high": 1844.7,
+            "previous_two_low": 1796.9,
             "high_variation_pass": true,
             "low_variation_pass": true,
             "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 2860.8999,
-            "mother_low": 2810.0,
-            "inside_1_high": 2854.3999,
-            "inside_1_low": 2798.1001,
-            "inside_2_high": 2852.8,
-            "inside_2_low": 2810.0,
-            "lowest_inside_low": 2798.1001,
-            "mother_high_to_lowest_inside_low_gap_pct": 2.195,
+            "mother_high": 1844.7,
+            "mother_low": 1796.9,
+            "inside_1_high": 1840.0,
+            "inside_1_low": 1801.0,
+            "inside_2_high": 1844.1,
+            "inside_2_low": 1791.8,
+            "lowest_inside_low": 1791.8,
+            "mother_high_to_lowest_inside_low_gap_pct": 2.868,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 2772.75,
-            "ema21_lookback": 2754.85,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.65,
-            "latest_low": 2810.0,
-            "latest_close": 2828.0,
-            "low_distance_pct": 1.34,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 1844.9,
+            "ema21_lookback": 1855.03,
+            "ema_rising": false,
+            "ema_slope_pct_3_periods": -0.546,
+            "latest_low": 1791.8,
+            "latest_close": 1801.1,
+            "low_distance_pct": -2.88,
+            "low_in_support_zone": false,
+            "close_holds_ema": false,
             "candles_evaluated": 1,
             "ema_period": 21,
             "ema_lookback_periods": 3,
@@ -1353,56 +337,56 @@
     ],
     "inside_candles": [
       {
-        "symbol": "AETHER",
-        "name": "Aether Industries Ltd",
-        "close": 2097.0,
+        "symbol": "ESAFSFB",
+        "name": "ESAF Small Finance Bank Ltd",
+        "close": 41.16999816894531,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 0.918,
-            "low_variation_pct": 2.603,
-            "total_range_pct": 6.108,
-            "max_high": 2112.3,
-            "min_high": 2092.8999,
-            "max_low": 2043.9,
-            "min_low": 1990.7,
-            "common_overlap_low": 2043.9,
-            "common_overlap_high": 2092.8999,
+            "high_variation_pct": 0.265,
+            "low_variation_pct": 5.582,
+            "total_range_pct": 8.073,
+            "max_high": 41.5,
+            "min_high": 41.39,
+            "max_low": 40.67,
+            "min_low": 38.4,
+            "common_overlap_low": 40.67,
+            "common_overlap_high": 41.39,
             "has_common_overlap": true,
             "latest_close_breakout": false,
-            "previous_two_high": 2112.3,
-            "previous_two_low": 1990.7,
-            "high_variation_pass": false,
+            "previous_two_high": 41.5,
+            "previous_two_low": 38.4,
+            "high_variation_pass": true,
             "low_variation_pass": false,
             "total_range_pass": false
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 2112.3,
-            "mother_low": 1990.7,
-            "inside_1_high": 2092.8999,
-            "inside_1_low": 2022.9,
-            "inside_2_high": 2107.1001,
-            "inside_2_low": 2043.9,
-            "lowest_inside_low": 2022.9,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.232,
+            "mother_high": 41.5,
+            "mother_low": 38.4,
+            "inside_1_high": 41.39,
+            "inside_1_low": 40.0,
+            "inside_2_high": 41.46,
+            "inside_2_low": 40.67,
+            "lowest_inside_low": 40.0,
+            "mother_high_to_lowest_inside_low_gap_pct": 3.614,
             "both_inside_mother_range": true,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 1942.81,
-            "ema21_lookback": 1899.24,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 40.86,
+            "ema21_lookback": 40.78,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 2.295,
-            "latest_low": 2043.9,
-            "latest_close": 2097.0,
-            "low_distance_pct": 5.2,
-            "low_in_support_zone": false,
+            "ema_slope_pct_3_periods": 0.195,
+            "latest_low": 40.67,
+            "latest_close": 41.17,
+            "low_distance_pct": -0.46,
+            "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
             "ema_period": 21,
@@ -1412,114 +396,55 @@
         }
       },
       {
-        "symbol": "AYMSYNTEX",
-        "name": "Aym Syntex Limited",
-        "close": 236.1999969482422,
+        "symbol": "JNKINDIA",
+        "name": "JNK India Ltd",
+        "close": 323.1499938964844,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 0.828,
-            "low_variation_pct": 2.63,
-            "total_range_pct": 6.062,
-            "max_high": 241.45,
-            "min_high": 239.45,
-            "max_low": 233.8,
-            "min_low": 227.65,
-            "common_overlap_low": 233.8,
-            "common_overlap_high": 239.45,
+            "high_variation_pct": 2.855,
+            "low_variation_pct": 0.575,
+            "total_range_pct": 5.254,
+            "max_high": 327.55,
+            "min_high": 318.2,
+            "max_low": 313.0,
+            "min_low": 311.2,
+            "common_overlap_low": 313.0,
+            "common_overlap_high": 318.2,
             "has_common_overlap": true,
             "latest_close_breakout": false,
-            "previous_two_high": 241.45,
-            "previous_two_low": 227.65,
+            "previous_two_high": 327.55,
+            "previous_two_low": 311.2,
             "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": false
+            "low_variation_pass": true,
+            "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 241.45,
-            "mother_low": 227.65,
-            "inside_1_high": 239.8,
-            "inside_1_low": 230.0,
-            "inside_2_high": 239.45,
-            "inside_2_low": 233.8,
-            "lowest_inside_low": 230.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.742,
+            "mother_high": 327.55,
+            "mother_low": 311.2,
+            "inside_1_high": 318.2,
+            "inside_1_low": 312.2,
+            "inside_2_high": 325.05,
+            "inside_2_low": 313.0,
+            "lowest_inside_low": 312.2,
+            "mother_high_to_lowest_inside_low_gap_pct": 4.686,
             "both_inside_mother_range": true,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 247.86,
-            "ema21_lookback": 251.71,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 327.34,
+            "ema21_lookback": 330.02,
             "ema_rising": false,
-            "ema_slope_pct_3_periods": -1.531,
-            "latest_low": 233.8,
-            "latest_close": 236.2,
-            "low_distance_pct": -5.67,
-            "low_in_support_zone": false,
-            "close_holds_ema": false,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "MASTERTR",
-        "name": "Master Trust Ltd",
-        "close": 82.56999969482422,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 3.006,
-            "low_variation_pct": 1.7,
-            "total_range_pct": 6.015,
-            "max_high": 85.83,
-            "min_high": 83.25,
-            "max_low": 82.36,
-            "min_low": 80.96,
-            "common_overlap_low": 82.36,
-            "common_overlap_high": 83.25,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 85.83,
-            "previous_two_low": 80.96,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": false
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 85.83,
-            "mother_low": 80.96,
-            "inside_1_high": 83.25,
-            "inside_1_low": 81.85,
-            "inside_2_high": 83.5,
-            "inside_2_low": 82.36,
-            "lowest_inside_low": 81.85,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.637,
-            "both_inside_mother_range": true,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 85.16,
-            "ema21_lookback": 85.95,
-            "ema_rising": false,
-            "ema_slope_pct_3_periods": -0.928,
-            "latest_low": 82.36,
-            "latest_close": 82.57,
-            "low_distance_pct": -3.28,
+            "ema_slope_pct_3_periods": -0.81,
+            "latest_low": 313.0,
+            "latest_close": 323.15,
+            "low_distance_pct": -4.38,
             "low_in_support_zone": false,
             "close_holds_ema": false,
             "candles_evaluated": 1,
@@ -1532,171 +457,53 @@
       {
         "symbol": "PGHL",
         "name": "Procter & Gamble Health Ltd",
-        "close": 5725.5,
+        "close": 5747.0,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 0.74,
-            "low_variation_pct": 0.335,
-            "total_range_pct": 2.669,
-            "max_high": 5807.5,
+            "high_variation_pct": 0.526,
+            "low_variation_pct": 0.264,
+            "total_range_pct": 2.376,
+            "max_high": 5795.0,
             "min_high": 5764.5,
             "max_low": 5675.5,
-            "min_low": 5656.5,
+            "min_low": 5660.5,
             "common_overlap_low": 5675.5,
             "common_overlap_high": 5764.5,
             "has_common_overlap": true,
             "latest_close_breakout": false,
-            "previous_two_high": 5807.5,
-            "previous_two_low": 5656.5,
-            "high_variation_pass": false,
+            "previous_two_high": 5795.0,
+            "previous_two_low": 5660.5,
+            "high_variation_pass": true,
             "low_variation_pass": true,
             "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 5807.5,
-            "mother_low": 5656.5,
-            "inside_1_high": 5795.0,
-            "inside_1_low": 5660.5,
-            "inside_2_high": 5764.5,
-            "inside_2_low": 5675.5,
-            "lowest_inside_low": 5660.5,
-            "mother_high_to_lowest_inside_low_gap_pct": 2.531,
+            "mother_high": 5795.0,
+            "mother_low": 5660.5,
+            "inside_1_high": 5764.5,
+            "inside_1_low": 5675.5,
+            "inside_2_high": 5776.5,
+            "inside_2_low": 5671.5,
+            "lowest_inside_low": 5671.5,
+            "mother_high_to_lowest_inside_low_gap_pct": 2.131,
             "both_inside_mother_range": true,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 5737.37,
-            "ema21_lookback": 5740.92,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 5737.85,
+            "ema21_lookback": 5743.49,
             "ema_rising": false,
-            "ema_slope_pct_3_periods": -0.062,
-            "latest_low": 5675.5,
-            "latest_close": 5725.5,
-            "low_distance_pct": -1.08,
-            "low_in_support_zone": true,
-            "close_holds_ema": false,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "RGL",
-        "name": "Renaissance Global Ltd",
-        "close": 136.44000244140625,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 1.908,
-            "low_variation_pct": 1.81,
-            "total_range_pct": 5.1,
-            "max_high": 142.0,
-            "min_high": 139.29,
-            "max_low": 137.6,
-            "min_low": 135.11,
-            "common_overlap_low": 137.6,
-            "common_overlap_high": 139.29,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 142.0,
-            "previous_two_low": 135.11,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 142.0,
-            "mother_low": 135.11,
-            "inside_1_high": 140.7,
-            "inside_1_low": 137.6,
-            "inside_2_high": 139.29,
-            "inside_2_low": 136.0,
-            "lowest_inside_low": 136.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.225,
-            "both_inside_mother_range": true,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 141.62,
-            "ema21_lookback": 142.69,
-            "ema_rising": false,
-            "ema_slope_pct_3_periods": -0.753,
-            "latest_low": 136.0,
-            "latest_close": 136.44,
-            "low_distance_pct": -3.97,
-            "low_in_support_zone": false,
-            "close_holds_ema": false,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "RPEL",
-        "name": "Raghav Productivity Enhancers Ltd",
-        "close": 1972.5999755859375,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 0.609,
-            "low_variation_pct": 1.601,
-            "total_range_pct": 4.647,
-            "max_high": 2020.0,
-            "min_high": 2007.7,
-            "max_low": 1961.7,
-            "min_low": 1930.3,
-            "common_overlap_low": 1961.7,
-            "common_overlap_high": 2007.7,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 2020.0,
-            "previous_two_low": 1930.3,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 2020.0,
-            "mother_low": 1930.3,
-            "inside_1_high": 2019.5,
-            "inside_1_low": 1948.9,
-            "inside_2_high": 2007.7,
-            "inside_2_low": 1961.7,
-            "lowest_inside_low": 1948.9,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.52,
-            "both_inside_mother_range": true,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 1969.69,
-            "ema21_lookback": 1964.92,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.243,
-            "latest_low": 1961.7,
-            "latest_close": 1972.6,
-            "low_distance_pct": -0.41,
+            "ema_slope_pct_3_periods": -0.098,
+            "latest_low": 5671.5,
+            "latest_close": 5747.0,
+            "low_distance_pct": -1.16,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -1707,114 +514,55 @@
         }
       },
       {
-        "symbol": "RUSTOMJEE",
-        "name": "Keystone Realtors Ltd",
-        "close": 422.0,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "symbol": "PNB",
+        "name": "Punjab National Bank Ltd",
+        "close": 144.3000030517578,
+        "market_cap_category": "Large Cap",
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 2.659,
-            "low_variation_pct": 1.479,
-            "total_range_pct": 5.565,
-            "max_high": 432.5,
-            "min_high": 421.0,
-            "max_low": 415.85,
-            "min_low": 409.7,
-            "common_overlap_low": 415.85,
-            "common_overlap_high": 421.0,
+            "high_variation_pct": 0.506,
+            "low_variation_pct": 0.929,
+            "total_range_pct": 3.327,
+            "max_high": 144.4,
+            "min_high": 143.67,
+            "max_low": 141.06,
+            "min_low": 139.75,
+            "common_overlap_low": 141.06,
+            "common_overlap_high": 143.67,
             "has_common_overlap": true,
             "latest_close_breakout": false,
-            "previous_two_high": 432.5,
-            "previous_two_low": 409.7,
-            "high_variation_pass": false,
+            "previous_two_high": 144.4,
+            "previous_two_low": 139.75,
+            "high_variation_pass": true,
             "low_variation_pass": false,
             "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 432.5,
-            "mother_low": 409.7,
-            "inside_1_high": 421.0,
-            "inside_1_low": 411.3,
-            "inside_2_high": 428.0,
-            "inside_2_low": 415.85,
-            "lowest_inside_low": 411.3,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.902,
+            "mother_high": 144.4,
+            "mother_low": 139.75,
+            "inside_1_high": 143.67,
+            "inside_1_low": 139.96,
+            "inside_2_high": 144.3,
+            "inside_2_low": 141.06,
+            "lowest_inside_low": 139.96,
+            "mother_high_to_lowest_inside_low_gap_pct": 3.075,
             "both_inside_mother_range": true,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 397.98,
-            "ema21_lookback": 390.86,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 1.822,
-            "latest_low": 415.85,
-            "latest_close": 422.0,
-            "low_distance_pct": 4.49,
-            "low_in_support_zone": false,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "TMB",
-        "name": "Tamilnad Mercantile Bank Ltd",
-        "close": 690.9500122070312,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 0.883,
-            "low_variation_pct": 0.848,
-            "total_range_pct": 3.456,
-            "max_high": 708.05,
-            "min_high": 701.8,
-            "max_low": 690.25,
-            "min_low": 684.4,
-            "common_overlap_low": 690.25,
-            "common_overlap_high": 701.8,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 708.05,
-            "previous_two_low": 684.4,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 708.05,
-            "mother_low": 684.4,
-            "inside_1_high": 704.0,
-            "inside_1_low": 690.25,
-            "inside_2_high": 701.8,
-            "inside_2_low": 685.8,
-            "lowest_inside_low": 685.8,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.142,
-            "both_inside_mother_range": true,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 733.56,
-            "ema21_lookback": 745.79,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 144.44,
+            "ema21_lookback": 144.71,
             "ema_rising": false,
-            "ema_slope_pct_3_periods": -1.64,
-            "latest_low": 685.8,
-            "latest_close": 690.95,
-            "low_distance_pct": -6.51,
+            "ema_slope_pct_3_periods": -0.188,
+            "latest_low": 141.06,
+            "latest_close": 144.3,
+            "low_distance_pct": -2.34,
             "low_in_support_zone": false,
             "close_holds_ema": false,
             "candles_evaluated": 1,
@@ -1825,55 +573,55 @@
         }
       },
       {
-        "symbol": "TRAVELFOOD",
-        "name": "Travel Food Services Ltd",
-        "close": 1085.199951171875,
+        "symbol": "POLYPLEX",
+        "name": "Polyplex Corporation Limited",
+        "close": 884.7999877929688,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 2.856,
-            "low_variation_pct": 2.593,
-            "total_range_pct": 7.242,
-            "max_high": 1124.0,
-            "min_high": 1091.9,
-            "max_low": 1076.0,
-            "min_low": 1048.1,
-            "common_overlap_low": 1076.0,
-            "common_overlap_high": 1091.9,
+            "high_variation_pct": 1.2,
+            "low_variation_pct": 2.055,
+            "total_range_pct": 5.462,
+            "max_high": 924.9,
+            "min_high": 913.8,
+            "max_low": 895.4,
+            "min_low": 877.0,
+            "common_overlap_low": 895.4,
+            "common_overlap_high": 913.8,
             "has_common_overlap": true,
             "latest_close_breakout": false,
-            "previous_two_high": 1124.0,
-            "previous_two_low": 1048.1,
+            "previous_two_high": 924.9,
+            "previous_two_low": 877.0,
             "high_variation_pass": false,
             "low_variation_pass": false,
-            "total_range_pass": false
+            "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 1124.0,
-            "mother_low": 1048.1,
-            "inside_1_high": 1114.2,
-            "inside_1_low": 1074.1,
-            "inside_2_high": 1091.9,
-            "inside_2_low": 1076.0,
-            "lowest_inside_low": 1074.1,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.44,
+            "mother_high": 924.9,
+            "mother_low": 877.0,
+            "inside_1_high": 913.8,
+            "inside_1_low": 895.4,
+            "inside_2_high": 916.4,
+            "inside_2_low": 881.3,
+            "lowest_inside_low": 881.3,
+            "mother_high_to_lowest_inside_low_gap_pct": 4.714,
             "both_inside_mother_range": true,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 1103.51,
-            "ema21_lookback": 1109.36,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 939.92,
+            "ema21_lookback": 953.7,
             "ema_rising": false,
-            "ema_slope_pct_3_periods": -0.528,
-            "latest_low": 1076.0,
-            "latest_close": 1085.2,
-            "low_distance_pct": -2.49,
+            "ema_slope_pct_3_periods": -1.445,
+            "latest_low": 881.3,
+            "latest_close": 884.8,
+            "low_distance_pct": -6.24,
             "low_in_support_zone": false,
             "close_holds_ema": false,
             "candles_evaluated": 1,
@@ -1888,53 +636,53 @@
       {
         "symbol": "ACE",
         "name": "Action Construction Equipment Limited",
-        "close": 1329.0999755859375,
+        "close": 1318.0999755859375,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 0.93,
-            "low_variation_pct": 0.522,
-            "total_range_pct": 2.933,
-            "max_high": 1354.6,
+            "high_variation_pct": 1.526,
+            "low_variation_pct": 1.716,
+            "total_range_pct": 4.815,
+            "max_high": 1362.8,
             "min_high": 1342.0,
             "max_low": 1322.9,
-            "min_low": 1316.0,
+            "min_low": 1300.2,
             "common_overlap_low": 1322.9,
             "common_overlap_high": 1342.0,
             "has_common_overlap": true,
             "latest_close_breakout": false,
-            "previous_two_high": 1344.9,
+            "previous_two_high": 1354.6,
             "previous_two_low": 1316.0,
             "high_variation_pass": false,
-            "low_variation_pass": true,
+            "low_variation_pass": false,
             "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 1344.9,
+            "mother_high": 1342.0,
             "mother_low": 1316.0,
-            "inside_1_high": 1342.0,
-            "inside_1_low": 1316.0,
-            "inside_2_high": 1354.6,
-            "inside_2_low": 1322.9,
-            "lowest_inside_low": 1316.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 2.149,
+            "inside_1_high": 1354.6,
+            "inside_1_low": 1322.9,
+            "inside_2_high": 1362.8,
+            "inside_2_low": 1300.2,
+            "lowest_inside_low": 1300.2,
+            "mother_high_to_lowest_inside_low_gap_pct": 3.115,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 1311.2,
-            "ema21_lookback": 1306.37,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 1311.91,
+            "ema21_lookback": 1308.01,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.37,
-            "latest_low": 1322.9,
-            "latest_close": 1329.1,
-            "low_distance_pct": 0.89,
+            "ema_slope_pct_3_periods": 0.298,
+            "latest_low": 1300.2,
+            "latest_close": 1318.1,
+            "low_distance_pct": -0.89,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -1945,173 +693,55 @@
         }
       },
       {
-        "symbol": "AEROFLEX",
-        "name": "Aeroflex Industries Ltd",
-        "close": 507.6499938964844,
+        "symbol": "AKUMS",
+        "name": "Akums Drugs & Pharmaceuticals Ltd",
+        "close": 894.0,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 5.53,
-            "low_variation_pct": 2.019,
-            "total_range_pct": 9.294,
-            "max_high": 551.5,
-            "min_high": 521.0,
-            "max_low": 515.0,
-            "min_low": 504.6,
-            "common_overlap_low": 515.0,
-            "common_overlap_high": 521.0,
+            "high_variation_pct": 1.71,
+            "low_variation_pct": 5.99,
+            "total_range_pct": 10.045,
+            "max_high": 976.7,
+            "min_high": 960.0,
+            "max_low": 944.1,
+            "min_low": 887.55,
+            "common_overlap_low": 944.1,
+            "common_overlap_high": 960.0,
             "has_common_overlap": true,
             "latest_close_breakout": true,
-            "previous_two_high": 551.5,
-            "previous_two_low": 510.0,
+            "previous_two_high": 976.7,
+            "previous_two_low": 929.45,
             "high_variation_pass": false,
             "low_variation_pass": false,
             "total_range_pass": false
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 551.5,
-            "mother_low": 515.0,
-            "inside_1_high": 534.0,
-            "inside_1_low": 510.0,
-            "inside_2_high": 521.0,
-            "inside_2_low": 504.6,
-            "lowest_inside_low": 504.6,
-            "mother_high_to_lowest_inside_low_gap_pct": 8.504,
+            "mother_high": 969.5,
+            "mother_low": 929.45,
+            "inside_1_high": 976.7,
+            "inside_1_low": 944.1,
+            "inside_2_high": 960.0,
+            "inside_2_low": 887.55,
+            "lowest_inside_low": 887.55,
+            "mother_high_to_lowest_inside_low_gap_pct": 8.453,
             "both_inside_mother_range": false,
             "tightness_pass": false,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 495.58,
-            "ema21_lookback": 488.69,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 892.99,
+            "ema21_lookback": 881.67,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 1.41,
-            "latest_low": 504.6,
-            "latest_close": 507.65,
-            "low_distance_pct": 1.82,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "AFFLE",
-        "name": "Affle India Ltd",
-        "close": 1591.0,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 3.94,
-            "low_variation_pct": 2.281,
-            "total_range_pct": 6.949,
-            "max_high": 1599.0,
-            "min_high": 1536.0,
-            "max_low": 1530.0,
-            "min_low": 1495.1,
-            "common_overlap_low": 1530.0,
-            "common_overlap_high": 1536.0,
-            "has_common_overlap": true,
-            "latest_close_breakout": true,
-            "previous_two_high": 1553.0,
-            "previous_two_low": 1495.1,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": false
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 1536.0,
-            "mother_low": 1504.4,
-            "inside_1_high": 1553.0,
-            "inside_1_low": 1495.1,
-            "inside_2_high": 1599.0,
-            "inside_2_low": 1530.0,
-            "lowest_inside_low": 1495.1,
-            "mother_high_to_lowest_inside_low_gap_pct": 2.663,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 1548.94,
-            "ema21_lookback": 1547.28,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.107,
-            "latest_low": 1530.0,
-            "latest_close": 1591.0,
-            "low_distance_pct": -1.22,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "AHCL",
-        "name": "Anlon Healthcare Ltd",
-        "close": 26.579999923706055,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 0.59,
-            "low_variation_pct": 1.855,
-            "total_range_pct": 4.552,
-            "max_high": 27.1,
-            "min_high": 26.94,
-            "max_low": 26.41,
-            "min_low": 25.92,
-            "common_overlap_low": 26.41,
-            "common_overlap_high": 26.94,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 27.1,
-            "previous_two_low": 25.92,
-            "high_variation_pass": true,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 26.94,
-            "mother_low": 26.13,
-            "inside_1_high": 27.1,
-            "inside_1_low": 25.92,
-            "inside_2_high": 27.1,
-            "inside_2_low": 26.41,
-            "lowest_inside_low": 25.92,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.786,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 26.41,
-            "ema21_lookback": 26.36,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.201,
-            "latest_low": 26.41,
-            "latest_close": 26.58,
-            "low_distance_pct": -0.01,
+            "ema_slope_pct_3_periods": 1.284,
+            "latest_low": 887.55,
+            "latest_close": 894.0,
+            "low_distance_pct": -0.61,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -2124,53 +754,171 @@
       {
         "symbol": "ASKAUTOLTD",
         "name": "ASK Automotive Ltd",
-        "close": 627.0499877929688,
+        "close": 626.4000244140625,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 2.929,
-            "low_variation_pct": 1.09,
-            "total_range_pct": 5.484,
-            "max_high": 636.65,
+            "high_variation_pct": 3.626,
+            "low_variation_pct": 2.653,
+            "total_range_pct": 6.246,
+            "max_high": 641.25,
             "min_high": 618.0,
-            "max_low": 610.2,
+            "max_low": 620.0,
             "min_low": 603.55,
-            "common_overlap_low": 610.2,
+            "common_overlap_low": 620.0,
             "common_overlap_high": 618.0,
+            "has_common_overlap": false,
+            "latest_close_breakout": false,
+            "previous_two_high": 636.65,
+            "previous_two_low": 603.55,
+            "high_variation_pass": false,
+            "low_variation_pass": false,
+            "total_range_pass": false
+          },
+          "inside_candles": {
+            "candles_checked": 3,
+            "mother_high": 618.0,
+            "mother_low": 603.55,
+            "inside_1_high": 636.65,
+            "inside_1_low": 610.2,
+            "inside_2_high": 641.25,
+            "inside_2_low": 620.0,
+            "lowest_inside_low": 610.2,
+            "mother_high_to_lowest_inside_low_gap_pct": 1.262,
+            "both_inside_mother_range": false,
+            "tightness_pass": true,
+            "max_gap_pct": 6.0
+          },
+          "ema21_support": {
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 617.73,
+            "ema21_lookback": 615.83,
+            "ema_rising": true,
+            "ema_slope_pct_3_periods": 0.308,
+            "latest_low": 620.0,
+            "latest_close": 626.4,
+            "low_distance_pct": 0.37,
+            "low_in_support_zone": true,
+            "close_holds_ema": true,
+            "candles_evaluated": 1,
+            "ema_period": 21,
+            "ema_lookback_periods": 3,
+            "timeframe": "daily"
+          }
+        }
+      },
+      {
+        "symbol": "ATHERENERG",
+        "name": "Ather Energy Ltd",
+        "close": 2100.0,
+        "market_cap_category": "Large Cap",
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
+        "details": {
+          "same_range": {
+            "candles_checked": 3,
+            "high_variation_pct": 2.059,
+            "low_variation_pct": 2.552,
+            "total_range_pct": 5.673,
+            "max_high": 2214.8999,
+            "min_high": 2169.3,
+            "max_low": 2150.8999,
+            "min_low": 2096.0,
+            "common_overlap_low": 2150.8999,
+            "common_overlap_high": 2169.3,
             "has_common_overlap": true,
             "latest_close_breakout": true,
-            "previous_two_high": 623.8,
-            "previous_two_low": 603.55,
+            "previous_two_high": 2214.8999,
+            "previous_two_low": 2112.0,
             "high_variation_pass": false,
             "low_variation_pass": false,
             "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 623.8,
-            "mother_low": 607.75,
-            "inside_1_high": 618.0,
-            "inside_1_low": 603.55,
-            "inside_2_high": 636.65,
-            "inside_2_low": 610.2,
-            "lowest_inside_low": 603.55,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.246,
+            "mother_high": 2174.8999,
+            "mother_low": 2112.0,
+            "inside_1_high": 2214.8999,
+            "inside_1_low": 2150.8999,
+            "inside_2_high": 2169.3,
+            "inside_2_low": 2096.0,
+            "lowest_inside_low": 2096.0,
+            "mother_high_to_lowest_inside_low_gap_pct": 3.628,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 616.79,
-            "ema21_lookback": 616.35,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 2074.36,
+            "ema21_lookback": 2053.28,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.072,
-            "latest_low": 610.2,
-            "latest_close": 627.05,
-            "low_distance_pct": -1.07,
+            "ema_slope_pct_3_periods": 1.027,
+            "latest_low": 2096.0,
+            "latest_close": 2100.0,
+            "low_distance_pct": 1.04,
+            "low_in_support_zone": true,
+            "close_holds_ema": true,
+            "candles_evaluated": 1,
+            "ema_period": 21,
+            "ema_lookback_periods": 3,
+            "timeframe": "daily"
+          }
+        }
+      },
+      {
+        "symbol": "AUBANK",
+        "name": "AU Small Finance Bank Ltd",
+        "close": 978.7999877929688,
+        "market_cap_category": "Large Cap",
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
+        "details": {
+          "same_range": {
+            "candles_checked": 3,
+            "high_variation_pct": 1.87,
+            "low_variation_pct": 0.757,
+            "total_range_pct": 3.643,
+            "max_high": 978.8,
+            "min_high": 960.5,
+            "max_low": 951.6,
+            "min_low": 944.4,
+            "common_overlap_low": 951.6,
+            "common_overlap_high": 960.5,
+            "has_common_overlap": true,
+            "latest_close_breakout": true,
+            "previous_two_high": 963.4,
+            "previous_two_low": 945.0,
+            "high_variation_pass": false,
+            "low_variation_pass": false,
+            "total_range_pass": true
+          },
+          "inside_candles": {
+            "candles_checked": 3,
+            "mother_high": 960.5,
+            "mother_low": 945.0,
+            "inside_1_high": 963.4,
+            "inside_1_low": 951.6,
+            "inside_2_high": 978.8,
+            "inside_2_low": 944.4,
+            "lowest_inside_low": 944.4,
+            "mother_high_to_lowest_inside_low_gap_pct": 1.676,
+            "both_inside_mother_range": false,
+            "tightness_pass": true,
+            "max_gap_pct": 6.0
+          },
+          "ema21_support": {
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 961.78,
+            "ema21_lookback": 960.0,
+            "ema_rising": true,
+            "ema_slope_pct_3_periods": 0.185,
+            "latest_low": 944.4,
+            "latest_close": 978.8,
+            "low_distance_pct": -1.81,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -2183,25 +931,25 @@
       {
         "symbol": "AUROPHARMA",
         "name": "Aurobindo Pharma Limited",
-        "close": 1950.0999755859375,
+        "close": 1948.0,
         "market_cap_category": "Large Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 0.782,
+            "high_variation_pct": 0.742,
             "low_variation_pct": 0.987,
             "total_range_pct": 2.538,
             "max_high": 1955.3,
-            "min_high": 1940.0,
+            "min_high": 1940.8,
             "max_low": 1925.9,
             "min_low": 1906.9,
             "common_overlap_low": 1925.9,
-            "common_overlap_high": 1940.0,
+            "common_overlap_high": 1940.8,
             "has_common_overlap": true,
-            "latest_close_breakout": true,
-            "previous_two_high": 1940.8,
+            "latest_close_breakout": false,
+            "previous_two_high": 1955.3,
             "previous_two_low": 1906.9,
             "high_variation_pass": false,
             "low_variation_pass": false,
@@ -2209,86 +957,27 @@
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 1940.0,
-            "mother_low": 1917.0,
-            "inside_1_high": 1940.8,
-            "inside_1_low": 1906.9,
-            "inside_2_high": 1955.3,
-            "inside_2_low": 1925.9,
-            "lowest_inside_low": 1906.9,
-            "mother_high_to_lowest_inside_low_gap_pct": 1.706,
+            "mother_high": 1940.8,
+            "mother_low": 1906.9,
+            "inside_1_high": 1955.3,
+            "inside_1_low": 1925.9,
+            "inside_2_high": 1952.0,
+            "inside_2_low": 1925.0,
+            "lowest_inside_low": 1925.0,
+            "mother_high_to_lowest_inside_low_gap_pct": 0.814,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 1899.0,
-            "ema21_lookback": 1886.34,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 1903.38,
+            "ema21_lookback": 1890.07,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.671,
-            "latest_low": 1925.9,
-            "latest_close": 1950.1,
-            "low_distance_pct": 1.42,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "AUTOAXLES",
-        "name": "Automotive Axles Limited",
-        "close": 1733.199951171875,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 1.201,
-            "low_variation_pct": 1.032,
-            "total_range_pct": 2.894,
-            "max_high": 1756.6,
-            "min_high": 1735.5,
-            "max_low": 1725.0,
-            "min_low": 1707.2,
-            "common_overlap_low": 1725.0,
-            "common_overlap_high": 1735.5,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 1756.6,
-            "previous_two_low": 1707.2,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 1735.5,
-            "mother_low": 1707.2,
-            "inside_1_high": 1756.6,
-            "inside_1_low": 1710.1,
-            "inside_2_high": 1756.5,
-            "inside_2_low": 1725.0,
-            "lowest_inside_low": 1710.1,
-            "mother_high_to_lowest_inside_low_gap_pct": 1.464,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 1731.07,
-            "ema21_lookback": 1729.49,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.091,
-            "latest_low": 1725.0,
-            "latest_close": 1733.2,
-            "low_distance_pct": -0.35,
+            "ema_slope_pct_3_periods": 0.704,
+            "latest_low": 1925.0,
+            "latest_close": 1948.0,
+            "low_distance_pct": 1.14,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -2301,17 +990,17 @@
       {
         "symbol": "BEML",
         "name": "Beml Limited",
-        "close": 2422.199951171875,
+        "close": 2395.60009765625,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 0.131,
+            "high_variation_pct": 0.599,
             "low_variation_pct": 2.103,
-            "total_range_pct": 4.726,
-            "max_high": 2442.2,
+            "total_range_pct": 5.219,
+            "max_high": 2453.7,
             "min_high": 2439.0,
             "max_low": 2382.1001,
             "min_low": 2332.0,
@@ -2319,7 +1008,7 @@
             "common_overlap_high": 2439.0,
             "has_common_overlap": true,
             "latest_close_breakout": false,
-            "previous_two_high": 2442.2,
+            "previous_two_high": 2439.3999,
             "previous_two_low": 2332.0,
             "high_variation_pass": true,
             "low_variation_pass": false,
@@ -2327,27 +1016,27 @@
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 2442.2,
-            "mother_low": 2375.0,
-            "inside_1_high": 2439.3999,
-            "inside_1_low": 2332.0,
-            "inside_2_high": 2439.0,
-            "inside_2_low": 2382.1001,
-            "lowest_inside_low": 2332.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.512,
+            "mother_high": 2439.3999,
+            "mother_low": 2332.0,
+            "inside_1_high": 2439.0,
+            "inside_1_low": 2382.1001,
+            "inside_2_high": 2453.7,
+            "inside_2_low": 2381.1001,
+            "lowest_inside_low": 2381.1001,
+            "mother_high_to_lowest_inside_low_gap_pct": 2.39,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 2349.1,
-            "ema21_lookback": 2329.93,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 2353.41,
+            "ema21_lookback": 2334.9,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.823,
-            "latest_low": 2382.1,
-            "latest_close": 2422.2,
-            "low_distance_pct": 1.4,
+            "ema_slope_pct_3_periods": 0.792,
+            "latest_low": 2381.1,
+            "latest_close": 2395.6,
+            "low_distance_pct": 1.18,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -2358,114 +1047,55 @@
         }
       },
       {
-        "symbol": "BHEL",
-        "name": "Bharat Heavy Electricals Limited",
-        "close": 454.0,
-        "market_cap_category": "Large Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 0.985,
-            "low_variation_pct": 1.039,
-            "total_range_pct": 3.172,
-            "max_high": 457.05,
-            "min_high": 452.55,
-            "max_low": 447.65,
-            "min_low": 443.0,
-            "common_overlap_low": 447.65,
-            "common_overlap_high": 452.55,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 457.0,
-            "previous_two_low": 443.0,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 452.55,
-            "mother_low": 443.0,
-            "inside_1_high": 457.0,
-            "inside_1_low": 445.3,
-            "inside_2_high": 457.05,
-            "inside_2_low": 447.65,
-            "lowest_inside_low": 445.3,
-            "mother_high_to_lowest_inside_low_gap_pct": 1.602,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 443.09,
-            "ema21_lookback": 439.78,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.752,
-            "latest_low": 447.65,
-            "latest_close": 454.0,
-            "low_distance_pct": 1.03,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "CARERATING",
-        "name": "CARE Ratings Ltd",
-        "close": 1659.800048828125,
+        "symbol": "CAPITALSFB",
+        "name": "Capital Small Finance Bank Ltd",
+        "close": 278.95001220703125,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 1.583,
-            "low_variation_pct": 2.774,
-            "total_range_pct": 4.582,
-            "max_high": 1718.8,
-            "min_high": 1691.6,
-            "max_low": 1690.4,
-            "min_low": 1643.5,
-            "common_overlap_low": 1690.4,
-            "common_overlap_high": 1691.6,
+            "high_variation_pct": 0.692,
+            "low_variation_pct": 4.38,
+            "total_range_pct": 8.987,
+            "max_high": 281.95,
+            "min_high": 280.0,
+            "max_low": 270.55,
+            "min_low": 258.7,
+            "common_overlap_low": 270.55,
+            "common_overlap_high": 280.0,
             "has_common_overlap": true,
             "latest_close_breakout": false,
-            "previous_two_high": 1718.8,
-            "previous_two_low": 1649.0,
+            "previous_two_high": 281.95,
+            "previous_two_low": 258.7,
             "high_variation_pass": false,
             "low_variation_pass": false,
-            "total_range_pass": true
+            "total_range_pass": false
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 1718.8,
-            "mother_low": 1690.4,
-            "inside_1_high": 1696.0,
-            "inside_1_low": 1649.0,
-            "inside_2_high": 1691.6,
-            "inside_2_low": 1643.5,
-            "lowest_inside_low": 1643.5,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.381,
+            "mother_high": 280.0,
+            "mother_low": 258.7,
+            "inside_1_high": 281.95,
+            "inside_1_low": 268.2,
+            "inside_2_high": 281.0,
+            "inside_2_low": 270.55,
+            "lowest_inside_low": 268.2,
+            "mother_high_to_lowest_inside_low_gap_pct": 4.214,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 1646.29,
-            "ema21_lookback": 1639.35,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 273.69,
+            "ema21_lookback": 272.33,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.423,
-            "latest_low": 1643.5,
-            "latest_close": 1659.8,
-            "low_distance_pct": -0.17,
+            "ema_slope_pct_3_periods": 0.502,
+            "latest_low": 270.55,
+            "latest_close": 278.95,
+            "low_distance_pct": -1.15,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -2478,53 +1108,53 @@
       {
         "symbol": "COFORGE",
         "name": "Coforge (Niit Tech) Ltd",
-        "close": 2248.0,
+        "close": 2291.0,
         "market_cap_category": "Large Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 2.676,
-            "low_variation_pct": 1.495,
-            "total_range_pct": 5.456,
-            "max_high": 2286.7,
+            "high_variation_pct": 3.658,
+            "low_variation_pct": 2.78,
+            "total_range_pct": 6.53,
+            "max_high": 2310.0,
             "min_high": 2225.5,
-            "max_low": 2201.3,
+            "max_low": 2230.3999,
             "min_low": 2168.3999,
-            "common_overlap_low": 2201.3,
+            "common_overlap_low": 2230.3999,
             "common_overlap_high": 2225.5,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 2286.7,
+            "has_common_overlap": false,
+            "latest_close_breakout": true,
+            "previous_two_high": 2248.0,
             "previous_two_low": 2168.3999,
             "high_variation_pass": false,
             "low_variation_pass": false,
-            "total_range_pass": true
+            "total_range_pass": false
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 2286.7,
-            "mother_low": 2178.5,
-            "inside_1_high": 2225.5,
-            "inside_1_low": 2168.3999,
-            "inside_2_high": 2248.0,
-            "inside_2_low": 2201.3,
-            "lowest_inside_low": 2168.3999,
-            "mother_high_to_lowest_inside_low_gap_pct": 5.173,
+            "mother_high": 2225.5,
+            "mother_low": 2168.3999,
+            "inside_1_high": 2248.0,
+            "inside_1_low": 2201.3,
+            "inside_2_high": 2310.0,
+            "inside_2_low": 2230.3999,
+            "lowest_inside_low": 2201.3,
+            "mother_high_to_lowest_inside_low_gap_pct": 1.087,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 2217.52,
-            "ema21_lookback": 2217.09,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 2224.28,
+            "ema21_lookback": 2213.83,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.019,
-            "latest_low": 2201.3,
-            "latest_close": 2248.0,
-            "low_distance_pct": -0.73,
+            "ema_slope_pct_3_periods": 0.472,
+            "latest_low": 2230.4,
+            "latest_close": 2291.0,
+            "low_distance_pct": 0.28,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -2537,53 +1167,53 @@
       {
         "symbol": "CPPLUS",
         "name": "Aditya Infotech Ltd",
-        "close": 4401.0,
+        "close": 4720.5,
         "market_cap_category": "Mid Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 0.88,
-            "low_variation_pct": 0.703,
-            "total_range_pct": 3.171,
-            "max_high": 4476.8999,
+            "high_variation_pct": 8.477,
+            "low_variation_pct": 0.929,
+            "total_range_pct": 11.735,
+            "max_high": 4848.5,
             "min_high": 4437.5,
-            "max_low": 4370.0,
+            "max_low": 4380.0,
             "min_low": 4339.2998,
-            "common_overlap_low": 4370.0,
+            "common_overlap_low": 4380.0,
             "common_overlap_high": 4437.5,
             "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 4476.8999,
+            "latest_close_breakout": true,
+            "previous_two_high": 4469.8999,
             "previous_two_low": 4339.2998,
             "high_variation_pass": false,
             "low_variation_pass": false,
-            "total_range_pass": true
+            "total_range_pass": false
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 4476.8999,
-            "mother_low": 4364.0,
-            "inside_1_high": 4437.5,
-            "inside_1_low": 4339.2998,
-            "inside_2_high": 4469.8999,
-            "inside_2_low": 4370.0,
-            "lowest_inside_low": 4339.2998,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.074,
+            "mother_high": 4437.5,
+            "mother_low": 4339.2998,
+            "inside_1_high": 4469.8999,
+            "inside_1_low": 4370.0,
+            "inside_2_high": 4848.5,
+            "inside_2_low": 4380.0,
+            "lowest_inside_low": 4370.0,
+            "mother_high_to_lowest_inside_low_gap_pct": 1.521,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 4335.1,
-            "ema21_lookback": 4312.64,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 4370.22,
+            "ema21_lookback": 4320.13,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.521,
-            "latest_low": 4370.0,
-            "latest_close": 4401.0,
-            "low_distance_pct": 0.81,
+            "ema_slope_pct_3_periods": 1.159,
+            "latest_low": 4380.0,
+            "latest_close": 4720.5,
+            "low_distance_pct": 0.22,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -2594,468 +1224,114 @@
         }
       },
       {
-        "symbol": "DIACABS",
-        "name": "Diamond Power Infrastructure Ltd",
-        "close": 398.3500061035156,
+        "symbol": "ESAFSFB",
+        "name": "ESAF Small Finance Bank Ltd",
+        "close": 41.16999816894531,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 1.483,
-            "low_variation_pct": 2.013,
-            "total_range_pct": 5.426,
-            "max_high": 408.0,
-            "min_high": 401.95,
-            "max_low": 394.95,
-            "min_low": 387.0,
-            "common_overlap_low": 394.95,
-            "common_overlap_high": 401.95,
+            "high_variation_pct": 0.265,
+            "low_variation_pct": 5.582,
+            "total_range_pct": 8.073,
+            "max_high": 41.5,
+            "min_high": 41.39,
+            "max_low": 40.67,
+            "min_low": 38.4,
+            "common_overlap_low": 40.67,
+            "common_overlap_high": 41.39,
             "has_common_overlap": true,
             "latest_close_breakout": false,
-            "previous_two_high": 403.0,
-            "previous_two_low": 387.0,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 401.95,
-            "mother_low": 394.95,
-            "inside_1_high": 403.0,
-            "inside_1_low": 387.0,
-            "inside_2_high": 408.0,
-            "inside_2_low": 394.5,
-            "lowest_inside_low": 387.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.719,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 394.94,
-            "ema21_lookback": 393.51,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.362,
-            "latest_low": 394.5,
-            "latest_close": 398.35,
-            "low_distance_pct": -0.11,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "ENRIN",
-        "name": "Siemens Energy India Ltd",
-        "close": 3350.0,
-        "market_cap_category": "Large Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 1.6,
-            "low_variation_pct": 0.67,
-            "total_range_pct": 3.17,
-            "max_high": 3394.7,
-            "min_high": 3340.3999,
-            "max_low": 3312.6001,
-            "min_low": 3290.3999,
-            "common_overlap_low": 3312.6001,
-            "common_overlap_high": 3340.3999,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 3394.7,
-            "previous_two_low": 3290.3999,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 3394.7,
-            "mother_low": 3312.6001,
-            "inside_1_high": 3340.3999,
-            "inside_1_low": 3290.3999,
-            "inside_2_high": 3352.0,
-            "inside_2_low": 3305.3999,
-            "lowest_inside_low": 3290.3999,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.072,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 3324.05,
-            "ema21_lookback": 3319.88,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.126,
-            "latest_low": 3305.4,
-            "latest_close": 3350.0,
-            "low_distance_pct": -0.56,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "EUROPRATIK",
-        "name": "Euro Pratik Sales Ltd",
-        "close": 197.0800018310547,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 3.797,
-            "low_variation_pct": 1.258,
-            "total_range_pct": 7.18,
-            "max_high": 207.8,
-            "min_high": 199.91,
-            "max_low": 196.35,
-            "min_low": 193.88,
-            "common_overlap_low": 196.35,
-            "common_overlap_high": 199.91,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 207.8,
-            "previous_two_low": 193.88,
-            "high_variation_pass": false,
+            "previous_two_high": 41.5,
+            "previous_two_low": 38.4,
+            "high_variation_pass": true,
             "low_variation_pass": false,
             "total_range_pass": false
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 201.01,
-            "mother_low": 196.35,
-            "inside_1_high": 207.8,
-            "inside_1_low": 193.88,
-            "inside_2_high": 199.91,
-            "inside_2_low": 195.26,
-            "lowest_inside_low": 193.88,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.547,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 195.86,
-            "ema21_lookback": 194.96,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.462,
-            "latest_low": 195.26,
-            "latest_close": 197.08,
-            "low_distance_pct": -0.3,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "GMBREW",
-        "name": "Gm Breweries Limited",
-        "close": 874.7000122070312,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 2.215,
-            "low_variation_pct": 2.299,
-            "total_range_pct": 6.235,
-            "max_high": 903.0,
-            "min_high": 883.0,
-            "max_low": 870.0,
-            "min_low": 850.0,
-            "common_overlap_low": 870.0,
-            "common_overlap_high": 883.0,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 901.65,
-            "previous_two_low": 850.0,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": false
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 883.0,
-            "mother_low": 851.05,
-            "inside_1_high": 901.65,
-            "inside_1_low": 850.0,
-            "inside_2_high": 903.0,
-            "inside_2_low": 870.0,
-            "lowest_inside_low": 850.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.737,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 858.82,
-            "ema21_lookback": 854.06,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.558,
-            "latest_low": 870.0,
-            "latest_close": 874.7,
-            "low_distance_pct": 1.3,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "GOPAL",
-        "name": "Gopal Snacks Ltd",
-        "close": 271.6000061035156,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 2.88,
-            "low_variation_pct": 2.448,
-            "total_range_pct": 5.204,
-            "max_high": 283.0,
-            "min_high": 274.85,
-            "max_low": 275.75,
-            "min_low": 269.0,
-            "common_overlap_low": 275.75,
-            "common_overlap_high": 274.85,
-            "has_common_overlap": false,
-            "latest_close_breakout": true,
-            "previous_two_high": 283.0,
-            "previous_two_low": 272.8,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 283.0,
-            "mother_low": 275.75,
-            "inside_1_high": 279.2,
-            "inside_1_low": 272.8,
-            "inside_2_high": 274.85,
-            "inside_2_low": 269.0,
-            "lowest_inside_low": 269.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.947,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 270.64,
-            "ema21_lookback": 269.43,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.449,
-            "latest_low": 269.0,
-            "latest_close": 271.6,
-            "low_distance_pct": -0.6,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "GRANULES",
-        "name": "Granules India Limited",
-        "close": 856.2999877929688,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 1.102,
-            "low_variation_pct": 1.305,
-            "total_range_pct": 3.593,
-            "max_high": 862.0,
-            "min_high": 852.5,
-            "max_low": 843.1,
-            "min_low": 832.1,
-            "common_overlap_low": 843.1,
-            "common_overlap_high": 852.5,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 862.0,
-            "previous_two_low": 832.1,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 862.0,
-            "mother_low": 843.1,
-            "inside_1_high": 852.5,
-            "inside_1_low": 832.1,
-            "inside_2_high": 860.0,
-            "inside_2_low": 840.0,
-            "lowest_inside_low": 832.1,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.469,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 845.34,
-            "ema21_lookback": 844.26,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.128,
-            "latest_low": 840.0,
-            "latest_close": 856.3,
-            "low_distance_pct": -0.63,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "HEGAM",
-        "name": "HEG Advanced Materials Ltd",
-        "close": 338.1000061035156,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 4.322,
-            "low_variation_pct": 4.877,
-            "total_range_pct": 10.66,
-            "max_high": 354.0,
-            "min_high": 338.7,
-            "max_low": 336.3,
-            "min_low": 319.9,
-            "common_overlap_low": 336.3,
-            "common_overlap_high": 338.7,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 343.95,
-            "previous_two_low": 319.9,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": false
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 338.7,
-            "mother_low": 319.9,
-            "inside_1_high": 343.95,
-            "inside_1_low": 325.0,
-            "inside_2_high": 354.0,
-            "inside_2_low": 336.3,
-            "lowest_inside_low": 325.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.045,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 333.28,
-            "ema21_lookback": 332.92,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.109,
-            "latest_low": 336.3,
-            "latest_close": 338.1,
-            "low_distance_pct": 0.91,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "INDOTECH",
-        "name": "Indo Tech Transformers Limited",
-        "close": 2284.5,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 2.5,
-            "low_variation_pct": 2.82,
-            "total_range_pct": 9.339,
-            "max_high": 2400.0,
-            "min_high": 2340.0,
-            "max_low": 2258.7,
-            "min_low": 2195.0,
-            "common_overlap_low": 2258.7,
-            "common_overlap_high": 2340.0,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 2400.0,
-            "previous_two_low": 2195.0,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": false
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 2400.0,
-            "mother_low": 2195.0,
-            "inside_1_high": 2390.0,
-            "inside_1_low": 2258.7,
-            "inside_2_high": 2340.0,
-            "inside_2_low": 2252.1001,
-            "lowest_inside_low": 2252.1001,
-            "mother_high_to_lowest_inside_low_gap_pct": 6.162,
+            "mother_high": 41.5,
+            "mother_low": 38.4,
+            "inside_1_high": 41.39,
+            "inside_1_low": 40.0,
+            "inside_2_high": 41.46,
+            "inside_2_low": 40.67,
+            "lowest_inside_low": 40.0,
+            "mother_high_to_lowest_inside_low_gap_pct": 3.614,
             "both_inside_mother_range": true,
+            "tightness_pass": true,
+            "max_gap_pct": 6.0
+          },
+          "ema21_support": {
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 40.86,
+            "ema21_lookback": 40.78,
+            "ema_rising": true,
+            "ema_slope_pct_3_periods": 0.195,
+            "latest_low": 40.67,
+            "latest_close": 41.17,
+            "low_distance_pct": -0.46,
+            "low_in_support_zone": true,
+            "close_holds_ema": true,
+            "candles_evaluated": 1,
+            "ema_period": 21,
+            "ema_lookback_periods": 3,
+            "timeframe": "daily"
+          }
+        }
+      },
+      {
+        "symbol": "GALAPREC",
+        "name": "Gala Precision Engineering Ltd",
+        "close": 1349.300048828125,
+        "market_cap_category": "Small Cap",
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
+        "details": {
+          "same_range": {
+            "candles_checked": 3,
+            "high_variation_pct": 1.954,
+            "low_variation_pct": 8.162,
+            "total_range_pct": 14.441,
+            "max_high": 1535.0,
+            "min_high": 1505.0,
+            "max_low": 1460.5,
+            "min_low": 1341.3,
+            "common_overlap_low": 1460.5,
+            "common_overlap_high": 1505.0,
+            "has_common_overlap": true,
+            "latest_close_breakout": true,
+            "previous_two_high": 1535.0,
+            "previous_two_low": 1383.0,
+            "high_variation_pass": false,
+            "low_variation_pass": false,
+            "total_range_pass": false
+          },
+          "inside_candles": {
+            "candles_checked": 3,
+            "mother_high": 1535.0,
+            "mother_low": 1383.0,
+            "inside_1_high": 1531.0,
+            "inside_1_low": 1460.5,
+            "inside_2_high": 1505.0,
+            "inside_2_low": 1341.3,
+            "lowest_inside_low": 1341.3,
+            "mother_high_to_lowest_inside_low_gap_pct": 12.619,
+            "both_inside_mother_range": false,
             "tightness_pass": false,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 2261.21,
-            "ema21_lookback": 2245.18,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 1322.98,
+            "ema21_lookback": 1282.91,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.714,
-            "latest_low": 2252.1,
-            "latest_close": 2284.5,
-            "low_distance_pct": -0.4,
+            "ema_slope_pct_3_periods": 3.123,
+            "latest_low": 1341.3,
+            "latest_close": 1349.3,
+            "low_distance_pct": 1.38,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -3068,53 +1344,53 @@
       {
         "symbol": "INDUSINDBK",
         "name": "Indusind Bank Limited",
-        "close": 988.0,
+        "close": 1020.0,
         "market_cap_category": "Large Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 1.695,
-            "low_variation_pct": 0.733,
-            "total_range_pct": 4.216,
-            "max_high": 1029.65,
+            "high_variation_pct": 0.765,
+            "low_variation_pct": 0.95,
+            "total_range_pct": 3.485,
+            "max_high": 1020.0,
             "min_high": 1012.2,
-            "max_low": 995.3,
-            "min_low": 988.0,
-            "common_overlap_low": 995.3,
+            "max_low": 995.1,
+            "min_low": 985.65,
+            "common_overlap_low": 995.1,
             "common_overlap_high": 1012.2,
             "has_common_overlap": true,
             "latest_close_breakout": true,
-            "previous_two_high": 1029.65,
-            "previous_two_low": 995.1,
+            "previous_two_high": 1012.5,
+            "previous_two_low": 988.0,
             "high_variation_pass": false,
             "low_variation_pass": false,
             "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 1029.65,
-            "mother_low": 995.3,
-            "inside_1_high": 1012.5,
-            "inside_1_low": 995.1,
-            "inside_2_high": 1012.2,
-            "inside_2_low": 988.0,
-            "lowest_inside_low": 988.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.045,
+            "mother_high": 1012.5,
+            "mother_low": 995.1,
+            "inside_1_high": 1012.2,
+            "inside_1_low": 988.0,
+            "inside_2_high": 1020.0,
+            "inside_2_low": 985.65,
+            "lowest_inside_low": 985.65,
+            "mother_high_to_lowest_inside_low_gap_pct": 2.652,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 976.22,
-            "ema21_lookback": 967.18,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 980.27,
+            "ema21_lookback": 971.64,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.935,
-            "latest_low": 988.0,
-            "latest_close": 988.0,
-            "low_distance_pct": 1.21,
+            "ema_slope_pct_3_periods": 0.888,
+            "latest_low": 985.65,
+            "latest_close": 1020.0,
+            "low_distance_pct": 0.55,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -3127,53 +1403,53 @@
       {
         "symbol": "ITCHOTELS",
         "name": "ITC Hotels Ltd",
-        "close": 197.47999572753906,
+        "close": 199.8300018310547,
         "market_cap_category": "Mid Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 0.217,
-            "low_variation_pct": 0.712,
-            "total_range_pct": 2.31,
-            "max_high": 198.39,
-            "min_high": 197.96,
-            "max_low": 195.3,
+            "high_variation_pct": 2.761,
+            "low_variation_pct": 1.564,
+            "total_range_pct": 5.152,
+            "max_high": 203.9,
+            "min_high": 198.27,
+            "max_low": 196.99,
             "min_low": 193.91,
-            "common_overlap_low": 195.3,
-            "common_overlap_high": 197.96,
+            "common_overlap_low": 196.99,
+            "common_overlap_high": 198.27,
             "has_common_overlap": true,
-            "latest_close_breakout": false,
+            "latest_close_breakout": true,
             "previous_two_high": 198.39,
             "previous_two_low": 193.91,
-            "high_variation_pass": true,
+            "high_variation_pass": false,
             "low_variation_pass": false,
             "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 197.96,
-            "mother_low": 194.4,
-            "inside_1_high": 198.39,
-            "inside_1_low": 193.91,
-            "inside_2_high": 198.27,
-            "inside_2_low": 195.3,
-            "lowest_inside_low": 193.91,
-            "mother_high_to_lowest_inside_low_gap_pct": 2.046,
+            "mother_high": 198.39,
+            "mother_low": 193.91,
+            "inside_1_high": 198.27,
+            "inside_1_low": 195.3,
+            "inside_2_high": 203.9,
+            "inside_2_low": 196.99,
+            "lowest_inside_low": 195.3,
+            "mother_high_to_lowest_inside_low_gap_pct": 1.558,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 196.07,
-            "ema21_lookback": 195.85,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 196.42,
+            "ema21_lookback": 195.86,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.112,
-            "latest_low": 195.3,
-            "latest_close": 197.48,
-            "low_distance_pct": -0.39,
+            "ema_slope_pct_3_periods": 0.286,
+            "latest_low": 196.99,
+            "latest_close": 199.83,
+            "low_distance_pct": 0.29,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -3184,55 +1460,55 @@
         }
       },
       {
-        "symbol": "IZMO",
-        "name": "Izmo Limited",
-        "close": 774.2999877929688,
+        "symbol": "JUBLINGREA",
+        "name": "Jubilant Ingrevia Ltd",
+        "close": 610.5,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 10.467,
-            "low_variation_pct": 6.197,
-            "total_range_pct": 17.025,
-            "max_high": 837.9,
-            "min_high": 750.2,
-            "max_low": 763.3,
-            "min_low": 716.0,
-            "common_overlap_low": 763.3,
-            "common_overlap_high": 750.2,
-            "has_common_overlap": false,
-            "latest_close_breakout": false,
-            "previous_two_high": 837.9,
-            "previous_two_low": 716.0,
+            "high_variation_pct": 2.632,
+            "low_variation_pct": 5.037,
+            "total_range_pct": 10.955,
+            "max_high": 672.5,
+            "min_high": 654.8,
+            "max_low": 638.25,
+            "min_low": 606.1,
+            "common_overlap_low": 638.25,
+            "common_overlap_high": 654.8,
+            "has_common_overlap": true,
+            "latest_close_breakout": true,
+            "previous_two_high": 672.5,
+            "previous_two_low": 633.0,
             "high_variation_pass": false,
             "low_variation_pass": false,
             "total_range_pass": false
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 750.2,
-            "mother_low": 728.0,
-            "inside_1_high": 837.9,
-            "inside_1_low": 716.0,
-            "inside_2_high": 785.0,
-            "inside_2_low": 763.3,
-            "lowest_inside_low": 716.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.559,
+            "mother_high": 657.85,
+            "mother_low": 638.25,
+            "inside_1_high": 672.5,
+            "inside_1_low": 633.0,
+            "inside_2_high": 654.8,
+            "inside_2_low": 606.1,
+            "lowest_inside_low": 606.1,
+            "mother_high_to_lowest_inside_low_gap_pct": 7.867,
             "both_inside_mother_range": false,
-            "tightness_pass": true,
+            "tightness_pass": false,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 768.98,
-            "ema21_lookback": 768.68,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 598.11,
+            "ema21_lookback": 587.29,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.038,
-            "latest_low": 763.3,
-            "latest_close": 774.3,
-            "low_distance_pct": -0.74,
+            "ema_slope_pct_3_periods": 1.843,
+            "latest_low": 606.1,
+            "latest_close": 610.5,
+            "low_distance_pct": 1.34,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -3243,55 +1519,55 @@
         }
       },
       {
-        "symbol": "JUNIPER",
-        "name": "Juniper Hotels Ltd",
-        "close": 218.97999572753906,
+        "symbol": "KIRLPNU",
+        "name": "Kirloskar Pneumatic Company Ltd",
+        "close": 706.9000244140625,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 2.651,
-            "low_variation_pct": 0.569,
-            "total_range_pct": 4.66,
-            "max_high": 221.45,
-            "min_high": 215.58,
-            "max_low": 212.8,
-            "min_low": 211.59,
-            "common_overlap_low": 212.8,
-            "common_overlap_high": 215.58,
+            "high_variation_pct": 2.331,
+            "low_variation_pct": 4.871,
+            "total_range_pct": 9.38,
+            "max_high": 767.9,
+            "min_high": 750.0,
+            "max_low": 738.0,
+            "min_low": 702.05,
+            "common_overlap_low": 738.0,
+            "common_overlap_high": 750.0,
             "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 219.3,
-            "previous_two_low": 211.59,
+            "latest_close_breakout": true,
+            "previous_two_high": 767.9,
+            "previous_two_low": 726.2,
             "high_variation_pass": false,
-            "low_variation_pass": true,
-            "total_range_pass": true
+            "low_variation_pass": false,
+            "total_range_pass": false
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 219.3,
-            "mother_low": 212.8,
-            "inside_1_high": 215.58,
-            "inside_1_low": 211.59,
-            "inside_2_high": 221.45,
-            "inside_2_low": 212.2,
-            "lowest_inside_low": 211.59,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.516,
+            "mother_high": 764.0,
+            "mother_low": 726.2,
+            "inside_1_high": 767.9,
+            "inside_1_low": 738.0,
+            "inside_2_high": 750.0,
+            "inside_2_low": 702.05,
+            "lowest_inside_low": 702.05,
+            "mother_high_to_lowest_inside_low_gap_pct": 8.109,
             "both_inside_mother_range": false,
-            "tightness_pass": true,
+            "tightness_pass": false,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 209.87,
-            "ema21_lookback": 207.92,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 700.9,
+            "ema21_lookback": 689.31,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.935,
-            "latest_low": 212.2,
-            "latest_close": 218.98,
-            "low_distance_pct": 1.11,
+            "ema_slope_pct_3_periods": 1.682,
+            "latest_low": 702.05,
+            "latest_close": 706.9,
+            "low_distance_pct": 0.16,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -3302,114 +1578,55 @@
         }
       },
       {
-        "symbol": "KABRAEXTRU",
-        "name": "Kabra Extrusion Technik Limited",
-        "close": 776.6500244140625,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "symbol": "KPRMILL",
+        "name": "K.p.r. Mill Limited",
+        "close": 1225.800048828125,
+        "market_cap_category": "Mid Cap",
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 1.571,
-            "low_variation_pct": 0.992,
-            "total_range_pct": 5.01,
-            "max_high": 786.0,
-            "min_high": 773.65,
-            "max_low": 756.0,
-            "min_low": 748.5,
-            "common_overlap_low": 756.0,
-            "common_overlap_high": 773.65,
+            "high_variation_pct": 1.249,
+            "low_variation_pct": 0.657,
+            "total_range_pct": 3.876,
+            "max_high": 1257.0,
+            "min_high": 1241.3,
+            "max_low": 1218.1,
+            "min_low": 1210.1,
+            "common_overlap_low": 1218.1,
+            "common_overlap_high": 1241.3,
             "has_common_overlap": true,
             "latest_close_breakout": false,
-            "previous_two_high": 780.0,
-            "previous_two_low": 748.5,
+            "previous_two_high": 1249.5,
+            "previous_two_low": 1216.4,
             "high_variation_pass": false,
             "low_variation_pass": false,
             "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 773.65,
-            "mother_low": 754.6,
-            "inside_1_high": 780.0,
-            "inside_1_low": 748.5,
-            "inside_2_high": 786.0,
-            "inside_2_low": 756.0,
-            "lowest_inside_low": 748.5,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.251,
+            "mother_high": 1241.3,
+            "mother_low": 1218.1,
+            "inside_1_high": 1249.5,
+            "inside_1_low": 1216.4,
+            "inside_2_high": 1257.0,
+            "inside_2_low": 1210.1,
+            "lowest_inside_low": 1210.1,
+            "mother_high_to_lowest_inside_low_gap_pct": 2.513,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 763.5,
-            "ema21_lookback": 760.03,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 1225.62,
+            "ema21_lookback": 1225.26,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.457,
-            "latest_low": 756.0,
-            "latest_close": 776.65,
-            "low_distance_pct": -0.98,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "KRN",
-        "name": "KRN Heat Exchanger and Refrigeration Ltd",
-        "close": 1064.75,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 1.409,
-            "low_variation_pct": 3.416,
-            "total_range_pct": 5.901,
-            "max_high": 1075.0,
-            "min_high": 1059.85,
-            "max_low": 1051.0,
-            "min_low": 1015.1,
-            "common_overlap_low": 1051.0,
-            "common_overlap_high": 1059.85,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 1065.1,
-            "previous_two_low": 1015.1,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 1059.85,
-            "mother_low": 1015.1,
-            "inside_1_high": 1065.1,
-            "inside_1_low": 1020.0,
-            "inside_2_high": 1075.0,
-            "inside_2_low": 1051.0,
-            "lowest_inside_low": 1020.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.76,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 1049.01,
-            "ema21_lookback": 1048.8,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.02,
-            "latest_low": 1051.0,
-            "latest_close": 1064.75,
-            "low_distance_pct": 0.19,
+            "ema_slope_pct_3_periods": 0.03,
+            "latest_low": 1210.1,
+            "latest_close": 1225.8,
+            "low_distance_pct": -1.27,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -3422,112 +1639,53 @@
       {
         "symbol": "MANKIND",
         "name": "Mankind Pharma Ltd",
-        "close": 2828.0,
+        "close": 2775.0,
         "market_cap_category": "Large Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 0.283,
-            "low_variation_pct": 0.423,
-            "total_range_pct": 2.244,
-            "max_high": 2860.8999,
+            "high_variation_pct": 0.206,
+            "low_variation_pct": 1.246,
+            "total_range_pct": 3.016,
+            "max_high": 2858.7,
             "min_high": 2852.8,
             "max_low": 2810.0,
-            "min_low": 2798.1001,
+            "min_low": 2775.0,
             "common_overlap_low": 2810.0,
             "common_overlap_high": 2852.8,
             "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 2860.8999,
+            "latest_close_breakout": true,
+            "previous_two_high": 2854.3999,
             "previous_two_low": 2798.1001,
             "high_variation_pass": true,
-            "low_variation_pass": true,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 2860.8999,
-            "mother_low": 2810.0,
-            "inside_1_high": 2854.3999,
-            "inside_1_low": 2798.1001,
-            "inside_2_high": 2852.8,
-            "inside_2_low": 2810.0,
-            "lowest_inside_low": 2798.1001,
-            "mother_high_to_lowest_inside_low_gap_pct": 2.195,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 2772.75,
-            "ema21_lookback": 2754.85,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.65,
-            "latest_low": 2810.0,
-            "latest_close": 2828.0,
-            "low_distance_pct": 1.34,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "MBEL",
-        "name": "M & B Engineering Ltd",
-        "close": 291.20001220703125,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 1.224,
-            "low_variation_pct": 1.622,
-            "total_range_pct": 5.376,
-            "max_high": 294.0,
-            "min_high": 290.4,
-            "max_low": 283.6,
-            "min_low": 279.0,
-            "common_overlap_low": 283.6,
-            "common_overlap_high": 290.4,
-            "has_common_overlap": true,
-            "latest_close_breakout": true,
-            "previous_two_high": 290.5,
-            "previous_two_low": 279.0,
-            "high_variation_pass": false,
             "low_variation_pass": false,
             "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 290.4,
-            "mother_low": 280.8,
-            "inside_1_high": 290.5,
-            "inside_1_low": 279.0,
-            "inside_2_high": 294.0,
-            "inside_2_low": 283.6,
-            "lowest_inside_low": 279.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.926,
+            "mother_high": 2854.3999,
+            "mother_low": 2798.1001,
+            "inside_1_high": 2852.8,
+            "inside_1_low": 2810.0,
+            "inside_2_high": 2858.7,
+            "inside_2_low": 2775.0,
+            "lowest_inside_low": 2775.0,
+            "mother_high_to_lowest_inside_low_gap_pct": 2.782,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 286.52,
-            "ema21_lookback": 286.12,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 2772.83,
+            "ema21_lookback": 2759.7,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.14,
-            "latest_low": 283.6,
-            "latest_close": 291.2,
-            "low_distance_pct": -1.02,
+            "ema_slope_pct_3_periods": 0.476,
+            "latest_low": 2775.0,
+            "latest_close": 2775.0,
+            "low_distance_pct": 0.08,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -3538,114 +1696,55 @@
         }
       },
       {
-        "symbol": "MENONBE",
-        "name": "Menon Bearings Limited",
-        "close": 372.79998779296875,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "symbol": "NAVINFLUOR",
+        "name": "Navin Fluorine International Limited",
+        "close": 11665.0,
+        "market_cap_category": "Large Cap",
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 1.848,
-            "low_variation_pct": 1.324,
-            "total_range_pct": 7.04,
-            "max_high": 386.95,
-            "min_high": 379.8,
-            "max_low": 366.35,
-            "min_low": 361.5,
-            "common_overlap_low": 366.35,
-            "common_overlap_high": 379.8,
-            "has_common_overlap": true,
+            "high_variation_pct": 2.887,
+            "low_variation_pct": 2.997,
+            "total_range_pct": 5.508,
+            "max_high": 12088.0,
+            "min_high": 11739.0,
+            "max_low": 11811.0,
+            "min_low": 11457.0,
+            "common_overlap_low": 11811.0,
+            "common_overlap_high": 11739.0,
+            "has_common_overlap": false,
             "latest_close_breakout": false,
-            "previous_two_high": 386.95,
-            "previous_two_low": 365.15,
+            "previous_two_high": 12088.0,
+            "previous_two_low": 11620.0,
             "high_variation_pass": false,
             "low_variation_pass": false,
-            "total_range_pass": false
+            "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 386.95,
-            "mother_low": 365.15,
-            "inside_1_high": 383.15,
-            "inside_1_low": 366.35,
-            "inside_2_high": 379.8,
-            "inside_2_low": 361.5,
-            "lowest_inside_low": 361.5,
-            "mother_high_to_lowest_inside_low_gap_pct": 6.577,
+            "mother_high": 12088.0,
+            "mother_low": 11811.0,
+            "inside_1_high": 11908.0,
+            "inside_1_low": 11620.0,
+            "inside_2_high": 11739.0,
+            "inside_2_low": 11457.0,
+            "lowest_inside_low": 11457.0,
+            "mother_high_to_lowest_inside_low_gap_pct": 5.22,
             "both_inside_mother_range": false,
-            "tightness_pass": false,
+            "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 364.33,
-            "ema21_lookback": 361.74,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 11398.02,
+            "ema21_lookback": 11278.19,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.715,
-            "latest_low": 361.5,
-            "latest_close": 372.8,
-            "low_distance_pct": -0.78,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "MTARTECH",
-        "name": "MTAR Technologies Ltd",
-        "close": 7097.5,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 1.745,
-            "low_variation_pct": 5.206,
-            "total_range_pct": 7.416,
-            "max_high": 7423.0,
-            "min_high": 7293.5,
-            "max_low": 7290.0,
-            "min_low": 6910.5,
-            "common_overlap_low": 7290.0,
-            "common_overlap_high": 7293.5,
-            "has_common_overlap": true,
-            "latest_close_breakout": true,
-            "previous_two_high": 7423.0,
-            "previous_two_low": 7205.0,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": false
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 7423.0,
-            "mother_low": 7290.0,
-            "inside_1_high": 7391.0,
-            "inside_1_low": 7205.0,
-            "inside_2_high": 7293.5,
-            "inside_2_low": 6910.5,
-            "lowest_inside_low": 6910.5,
-            "mother_high_to_lowest_inside_low_gap_pct": 6.904,
-            "both_inside_mother_range": false,
-            "tightness_pass": false,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 7000.36,
-            "ema21_lookback": 6922.99,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 1.118,
-            "latest_low": 6910.5,
-            "latest_close": 7097.5,
-            "low_distance_pct": -1.28,
+            "ema_slope_pct_3_periods": 1.062,
+            "latest_low": 11457.0,
+            "latest_close": 11665.0,
+            "low_distance_pct": 0.52,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -3658,112 +1757,53 @@
       {
         "symbol": "NRL",
         "name": "Nupur Recyclers Ltd",
-        "close": 203.39999389648438,
+        "close": 204.1999969482422,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 1.483,
-            "low_variation_pct": 1.776,
-            "total_range_pct": 6.265,
+            "high_variation_pct": 2.185,
+            "low_variation_pct": 0.816,
+            "total_range_pct": 5.237,
             "max_high": 210.99,
-            "min_high": 207.86,
+            "min_high": 206.38,
             "max_low": 202.14,
-            "min_low": 198.55,
+            "min_low": 200.49,
             "common_overlap_low": 202.14,
-            "common_overlap_high": 207.86,
+            "common_overlap_high": 206.38,
             "has_common_overlap": true,
             "latest_close_breakout": false,
             "previous_two_high": 210.99,
-            "previous_two_low": 198.55,
+            "previous_two_low": 201.0,
             "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": false
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 208.0,
-            "mother_low": 198.55,
-            "inside_1_high": 210.99,
-            "inside_1_low": 201.0,
-            "inside_2_high": 207.86,
-            "inside_2_low": 202.14,
-            "lowest_inside_low": 201.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.365,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 198.99,
-            "ema21_lookback": 196.84,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 1.092,
-            "latest_low": 202.14,
-            "latest_close": 203.4,
-            "low_distance_pct": 1.58,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "ORCHPHARMA",
-        "name": "Orchid Pharma Ltd",
-        "close": 1067.25,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 0.545,
-            "low_variation_pct": 0.852,
-            "total_range_pct": 4.336,
-            "max_high": 1092.4,
-            "min_high": 1086.45,
-            "max_low": 1056.0,
-            "min_low": 1047.0,
-            "common_overlap_low": 1056.0,
-            "common_overlap_high": 1086.45,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 1092.4,
-            "previous_two_low": 1047.0,
-            "high_variation_pass": true,
             "low_variation_pass": false,
             "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 1090.85,
-            "mother_low": 1056.0,
-            "inside_1_high": 1092.4,
-            "inside_1_low": 1047.0,
-            "inside_2_high": 1086.45,
-            "inside_2_low": 1052.25,
-            "lowest_inside_low": 1047.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.02,
+            "mother_high": 210.99,
+            "mother_low": 201.0,
+            "inside_1_high": 207.86,
+            "inside_1_low": 202.14,
+            "inside_2_high": 206.38,
+            "inside_2_low": 200.49,
+            "lowest_inside_low": 200.49,
+            "mother_high_to_lowest_inside_low_gap_pct": 4.977,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 1067.01,
-            "ema21_lookback": 1066.58,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 199.47,
+            "ema21_lookback": 197.69,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.041,
-            "latest_low": 1052.25,
-            "latest_close": 1067.25,
-            "low_distance_pct": -1.38,
+            "ema_slope_pct_3_periods": 0.896,
+            "latest_low": 200.49,
+            "latest_close": 204.2,
+            "low_distance_pct": 0.51,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -3774,291 +1814,55 @@
         }
       },
       {
-        "symbol": "PARAS",
-        "name": "Paras Defence and Space Technologies Ltd",
-        "close": 1515.9000244140625,
+        "symbol": "QUADFUTURE",
+        "name": "Quadrant Future Tek Ltd",
+        "close": 449.3999938964844,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 7.553,
-            "low_variation_pct": 6.051,
-            "total_range_pct": 11.837,
-            "max_high": 1649.6,
-            "min_high": 1525.0,
-            "max_low": 1570.0,
-            "min_low": 1475.0,
-            "common_overlap_low": 1570.0,
-            "common_overlap_high": 1525.0,
-            "has_common_overlap": false,
+            "high_variation_pct": 5.624,
+            "low_variation_pct": 4.499,
+            "total_range_pct": 12.241,
+            "max_high": 497.9,
+            "min_high": 469.9,
+            "max_low": 464.5,
+            "min_low": 443.6,
+            "common_overlap_low": 464.5,
+            "common_overlap_high": 469.9,
+            "has_common_overlap": true,
             "latest_close_breakout": false,
-            "previous_two_high": 1649.6,
-            "previous_two_low": 1510.0,
+            "previous_two_high": 497.9,
+            "previous_two_low": 447.8,
             "high_variation_pass": false,
             "low_variation_pass": false,
             "total_range_pass": false
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 1649.6,
-            "mother_low": 1570.0,
-            "inside_1_high": 1589.8,
-            "inside_1_low": 1510.0,
-            "inside_2_high": 1525.0,
-            "inside_2_low": 1475.0,
-            "lowest_inside_low": 1475.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 10.584,
+            "mother_high": 497.9,
+            "mother_low": 447.8,
+            "inside_1_high": 482.3,
+            "inside_1_low": 464.5,
+            "inside_2_high": 469.9,
+            "inside_2_low": 443.6,
+            "lowest_inside_low": 443.6,
+            "mother_high_to_lowest_inside_low_gap_pct": 10.906,
             "both_inside_mother_range": false,
             "tightness_pass": false,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 1495.64,
-            "ema21_lookback": 1483.11,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 443.97,
+            "ema21_lookback": 437.6,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.845,
-            "latest_low": 1475.0,
-            "latest_close": 1515.9,
-            "low_distance_pct": -1.38,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "PETRONET",
-        "name": "Petronet Lng Limited",
-        "close": 343.1499938964844,
-        "market_cap_category": "Mid Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 1.058,
-            "low_variation_pct": 0.503,
-            "total_range_pct": 2.679,
-            "max_high": 345.0,
-            "min_high": 341.35,
-            "max_low": 337.7,
-            "min_low": 336.0,
-            "common_overlap_low": 337.7,
-            "common_overlap_high": 341.35,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 344.8,
-            "previous_two_low": 336.0,
-            "high_variation_pass": false,
-            "low_variation_pass": true,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 341.35,
-            "mother_low": 337.45,
-            "inside_1_high": 344.8,
-            "inside_1_low": 336.0,
-            "inside_2_high": 345.0,
-            "inside_2_low": 337.7,
-            "lowest_inside_low": 336.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 1.567,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 336.11,
-            "ema21_lookback": 333.93,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.655,
-            "latest_low": 337.7,
-            "latest_close": 343.15,
-            "low_distance_pct": 0.47,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "QPOWER",
-        "name": "Quality Power Electrical Equipments Ltd",
-        "close": 1696.800048828125,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 2.797,
-            "low_variation_pct": 0.509,
-            "total_range_pct": 5.263,
-            "max_high": 1769.9,
-            "min_high": 1720.4,
-            "max_low": 1690.0,
-            "min_low": 1681.4,
-            "common_overlap_low": 1690.0,
-            "common_overlap_high": 1720.4,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 1769.9,
-            "previous_two_low": 1681.4,
-            "high_variation_pass": false,
-            "low_variation_pass": true,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 1720.4,
-            "mother_low": 1690.0,
-            "inside_1_high": 1769.9,
-            "inside_1_low": 1681.4,
-            "inside_2_high": 1748.9,
-            "inside_2_low": 1686.2,
-            "lowest_inside_low": 1681.4,
-            "mother_high_to_lowest_inside_low_gap_pct": 2.267,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 1667.73,
-            "ema21_lookback": 1653.18,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.88,
-            "latest_low": 1686.2,
-            "latest_close": 1696.8,
-            "low_distance_pct": 1.11,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "ROTO",
-        "name": "Roto Pumps Ltd",
-        "close": 77.29000091552734,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 2.858,
-            "low_variation_pct": 2.672,
-            "total_range_pct": 5.755,
-            "max_high": 80.12,
-            "min_high": 77.83,
-            "max_low": 77.84,
-            "min_low": 75.76,
-            "common_overlap_low": 77.84,
-            "common_overlap_high": 77.83,
-            "has_common_overlap": false,
-            "latest_close_breakout": false,
-            "previous_two_high": 80.12,
-            "previous_two_low": 75.76,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 80.12,
-            "mother_low": 77.84,
-            "inside_1_high": 78.5,
-            "inside_1_low": 75.76,
-            "inside_2_high": 77.83,
-            "inside_2_low": 76.14,
-            "lowest_inside_low": 75.76,
-            "mother_high_to_lowest_inside_low_gap_pct": 5.442,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 75.94,
-            "ema21_lookback": 75.43,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.677,
-            "latest_low": 76.14,
-            "latest_close": 77.29,
-            "low_distance_pct": 0.27,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "RPEL",
-        "name": "Raghav Productivity Enhancers Ltd",
-        "close": 1972.5999755859375,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 0.609,
-            "low_variation_pct": 1.601,
-            "total_range_pct": 4.647,
-            "max_high": 2020.0,
-            "min_high": 2007.7,
-            "max_low": 1961.7,
-            "min_low": 1930.3,
-            "common_overlap_low": 1961.7,
-            "common_overlap_high": 2007.7,
-            "has_common_overlap": true,
-            "latest_close_breakout": false,
-            "previous_two_high": 2020.0,
-            "previous_two_low": 1930.3,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": true
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 2020.0,
-            "mother_low": 1930.3,
-            "inside_1_high": 2019.5,
-            "inside_1_low": 1948.9,
-            "inside_2_high": 2007.7,
-            "inside_2_low": 1961.7,
-            "lowest_inside_low": 1948.9,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.52,
-            "both_inside_mother_range": true,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 1969.69,
-            "ema21_lookback": 1964.92,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.243,
-            "latest_low": 1961.7,
-            "latest_close": 1972.6,
-            "low_distance_pct": -0.41,
+            "ema_slope_pct_3_periods": 1.455,
+            "latest_low": 443.6,
+            "latest_close": 449.4,
+            "low_distance_pct": -0.08,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -4071,53 +1875,112 @@
       {
         "symbol": "SANSERA",
         "name": "Sansera Engineering Ltd",
-        "close": 5266.2998046875,
+        "close": 5511.5,
         "market_cap_category": "Mid Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 1.37,
-            "low_variation_pct": 2.059,
-            "total_range_pct": 4.25,
-            "max_high": 5475.0,
+            "high_variation_pct": 3.76,
+            "low_variation_pct": 1.507,
+            "total_range_pct": 7.08,
+            "max_high": 5611.0,
             "min_high": 5400.0,
-            "max_low": 5362.2002,
-            "min_low": 5251.7998,
-            "common_overlap_low": 5362.2002,
+            "max_low": 5320.2002,
+            "min_low": 5240.0,
+            "common_overlap_low": 5320.2002,
             "common_overlap_high": 5400.0,
             "has_common_overlap": true,
             "latest_close_breakout": true,
-            "previous_two_high": 5475.0,
-            "previous_two_low": 5320.2002,
+            "previous_two_high": 5410.0,
+            "previous_two_low": 5251.7998,
+            "high_variation_pass": false,
+            "low_variation_pass": false,
+            "total_range_pass": false
+          },
+          "inside_candles": {
+            "candles_checked": 3,
+            "mother_high": 5400.0,
+            "mother_low": 5320.2002,
+            "inside_1_high": 5410.0,
+            "inside_1_low": 5251.7998,
+            "inside_2_high": 5611.0,
+            "inside_2_low": 5240.0,
+            "lowest_inside_low": 5240.0,
+            "mother_high_to_lowest_inside_low_gap_pct": 2.963,
+            "both_inside_mother_range": false,
+            "tightness_pass": true,
+            "max_gap_pct": 6.0
+          },
+          "ema21_support": {
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 5212.61,
+            "ema21_lookback": 5156.82,
+            "ema_rising": true,
+            "ema_slope_pct_3_periods": 1.082,
+            "latest_low": 5240.0,
+            "latest_close": 5511.5,
+            "low_distance_pct": 0.53,
+            "low_in_support_zone": true,
+            "close_holds_ema": true,
+            "candles_evaluated": 1,
+            "ema_period": 21,
+            "ema_lookback_periods": 3,
+            "timeframe": "daily"
+          }
+        }
+      },
+      {
+        "symbol": "SASKEN",
+        "name": "Sasken Communication Technologies Limited",
+        "close": 2145.10009765625,
+        "market_cap_category": "Small Cap",
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
+        "details": {
+          "same_range": {
+            "candles_checked": 3,
+            "high_variation_pct": 1.694,
+            "low_variation_pct": 1.513,
+            "total_range_pct": 5.11,
+            "max_high": 2237.8999,
+            "min_high": 2200.0,
+            "max_low": 2161.8,
+            "min_low": 2129.1001,
+            "common_overlap_low": 2161.8,
+            "common_overlap_high": 2200.0,
+            "has_common_overlap": true,
+            "latest_close_breakout": true,
+            "previous_two_high": 2237.8999,
+            "previous_two_low": 2150.0,
             "high_variation_pass": false,
             "low_variation_pass": false,
             "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 5475.0,
-            "mother_low": 5362.2002,
-            "inside_1_high": 5400.0,
-            "inside_1_low": 5320.2002,
-            "inside_2_high": 5410.0,
-            "inside_2_low": 5251.7998,
-            "lowest_inside_low": 5251.7998,
-            "mother_high_to_lowest_inside_low_gap_pct": 4.077,
+            "mother_high": 2237.8999,
+            "mother_low": 2150.0,
+            "inside_1_high": 2229.0,
+            "inside_1_low": 2161.8,
+            "inside_2_high": 2200.0,
+            "inside_2_low": 2129.1001,
+            "lowest_inside_low": 2129.1001,
+            "mother_high_to_lowest_inside_low_gap_pct": 4.862,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 5182.14,
-            "ema21_lookback": 5132.41,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 2111.46,
+            "ema21_lookback": 2093.49,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.969,
-            "latest_low": 5251.8,
-            "latest_close": 5266.3,
-            "low_distance_pct": 1.34,
+            "ema_slope_pct_3_periods": 0.859,
+            "latest_low": 2129.1,
+            "latest_close": 2145.1,
+            "low_distance_pct": 0.84,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -4130,53 +1993,53 @@
       {
         "symbol": "SURAKSHA",
         "name": "Suraksha Diagnostic Ltd",
-        "close": 311.79998779296875,
+        "close": 310.04998779296875,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 0.639,
-            "low_variation_pct": 0.387,
-            "total_range_pct": 3.867,
+            "high_variation_pct": 1.496,
+            "low_variation_pct": 1.032,
+            "total_range_pct": 4.544,
             "max_high": 320.95,
-            "min_high": 318.9,
+            "min_high": 316.15,
             "max_low": 310.2,
-            "min_low": 309.0,
+            "min_low": 307.0,
             "common_overlap_low": 310.2,
-            "common_overlap_high": 318.9,
+            "common_overlap_high": 316.15,
             "has_common_overlap": true,
-            "latest_close_breakout": false,
+            "latest_close_breakout": true,
             "previous_two_high": 320.95,
-            "previous_two_low": 309.0,
+            "previous_two_low": 310.1,
             "high_variation_pass": false,
-            "low_variation_pass": true,
+            "low_variation_pass": false,
             "total_range_pass": true
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 320.0,
-            "mother_low": 309.0,
-            "inside_1_high": 320.95,
-            "inside_1_low": 310.1,
-            "inside_2_high": 318.9,
-            "inside_2_low": 310.2,
-            "lowest_inside_low": 310.1,
-            "mother_high_to_lowest_inside_low_gap_pct": 3.094,
+            "mother_high": 320.95,
+            "mother_low": 310.1,
+            "inside_1_high": 318.9,
+            "inside_1_low": 310.2,
+            "inside_2_high": 316.15,
+            "inside_2_low": 307.0,
+            "lowest_inside_low": 307.0,
+            "mother_high_to_lowest_inside_low_gap_pct": 4.346,
             "both_inside_mother_range": false,
             "tightness_pass": true,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 307.98,
-            "ema21_lookback": 306.17,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 308.17,
+            "ema21_lookback": 306.85,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.59,
-            "latest_low": 310.2,
-            "latest_close": 311.8,
-            "low_distance_pct": 0.72,
+            "ema_slope_pct_3_periods": 0.43,
+            "latest_low": 307.0,
+            "latest_close": 310.05,
+            "low_distance_pct": -0.38,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -4187,114 +2050,55 @@
         }
       },
       {
-        "symbol": "SYNCOMF",
-        "name": "Syncom Formulations (India) Ltd",
-        "close": 32.209999084472656,
+        "symbol": "UNIMECH",
+        "name": "Unimech Aerospace and Manufacturing Ltd",
+        "close": 1953.5,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 5.828,
-            "low_variation_pct": 5.316,
-            "total_range_pct": 14.386,
-            "max_high": 32.6,
-            "min_high": 30.7,
-            "max_low": 30.1,
-            "min_low": 28.5,
-            "common_overlap_low": 30.1,
-            "common_overlap_high": 30.7,
+            "high_variation_pct": 2.949,
+            "low_variation_pct": 2.278,
+            "total_range_pct": 7.235,
+            "max_high": 2038.0,
+            "min_high": 1977.9,
+            "max_low": 1944.8,
+            "min_low": 1900.5,
+            "common_overlap_low": 1944.8,
+            "common_overlap_high": 1977.9,
             "has_common_overlap": true,
-            "latest_close_breakout": true,
-            "previous_two_high": 31.38,
-            "previous_two_low": 28.5,
+            "latest_close_breakout": false,
+            "previous_two_high": 2038.0,
+            "previous_two_low": 1900.5,
             "high_variation_pass": false,
             "low_variation_pass": false,
             "total_range_pass": false
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 31.38,
-            "mother_low": 30.1,
-            "inside_1_high": 30.7,
-            "inside_1_low": 28.5,
-            "inside_2_high": 32.6,
-            "inside_2_low": 28.59,
-            "lowest_inside_low": 28.5,
-            "mother_high_to_lowest_inside_low_gap_pct": 9.178,
+            "mother_high": 2038.0,
+            "mother_low": 1944.8,
+            "inside_1_high": 1977.9,
+            "inside_1_low": 1900.5,
+            "inside_2_high": 2007.9,
+            "inside_2_low": 1911.0,
+            "lowest_inside_low": 1900.5,
+            "mother_high_to_lowest_inside_low_gap_pct": 6.747,
             "both_inside_mother_range": false,
             "tightness_pass": false,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 28.68,
-            "ema21_lookback": 28.1,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 1927.24,
+            "ema21_lookback": 1922.58,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 2.077,
-            "latest_low": 28.59,
-            "latest_close": 32.21,
-            "low_distance_pct": -0.32,
-            "low_in_support_zone": true,
-            "close_holds_ema": true,
-            "candles_evaluated": 1,
-            "ema_period": 21,
-            "ema_lookback_periods": 3,
-            "timeframe": "daily"
-          }
-        }
-      },
-      {
-        "symbol": "VHL",
-        "name": "Vardhman Holdings Limited",
-        "close": 3569.5,
-        "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
-        "details": {
-          "same_range": {
-            "candles_checked": 3,
-            "high_variation_pct": 3.197,
-            "low_variation_pct": 1.747,
-            "total_range_pct": 6.414,
-            "max_high": 3650.0,
-            "min_high": 3533.3,
-            "max_low": 3491.0,
-            "min_low": 3430.0,
-            "common_overlap_low": 3491.0,
-            "common_overlap_high": 3533.3,
-            "has_common_overlap": true,
-            "latest_close_breakout": true,
-            "previous_two_high": 3540.0,
-            "previous_two_low": 3430.0,
-            "high_variation_pass": false,
-            "low_variation_pass": false,
-            "total_range_pass": false
-          },
-          "inside_candles": {
-            "candles_checked": 3,
-            "mother_high": 3533.3,
-            "mother_low": 3475.0,
-            "inside_1_high": 3540.0,
-            "inside_1_low": 3430.0,
-            "inside_2_high": 3650.0,
-            "inside_2_low": 3491.0,
-            "lowest_inside_low": 3430.0,
-            "mother_high_to_lowest_inside_low_gap_pct": 2.924,
-            "both_inside_mother_range": false,
-            "tightness_pass": true,
-            "max_gap_pct": 6.0
-          },
-          "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 3509.46,
-            "ema21_lookback": 3503.68,
-            "ema_rising": true,
-            "ema_slope_pct_3_periods": 0.165,
-            "latest_low": 3491.0,
-            "latest_close": 3569.5,
-            "low_distance_pct": -0.53,
+            "ema_slope_pct_3_periods": 0.243,
+            "latest_low": 1911.0,
+            "latest_close": 1953.5,
+            "low_distance_pct": -0.84,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
@@ -4307,53 +2111,53 @@
       {
         "symbol": "VSSL",
         "name": "Vardhman Special Steels Limited",
-        "close": 414.95001220703125,
+        "close": 405.54998779296875,
         "market_cap_category": "Small Cap",
-        "last_candle_date": "2026-12-29",
-        "last_candle_repaired": true,
+        "last_candle_date": "2026-12-30",
+        "last_candle_repaired": false,
         "details": {
           "same_range": {
             "candles_checked": 3,
-            "high_variation_pct": 0.698,
-            "low_variation_pct": 3.647,
-            "total_range_pct": 6.37,
+            "high_variation_pct": 2.453,
+            "low_variation_pct": 3.668,
+            "total_range_pct": 7.005,
             "max_high": 430.0,
-            "min_high": 427.0,
-            "max_low": 419.55,
-            "min_low": 404.25,
-            "common_overlap_low": 419.55,
-            "common_overlap_high": 427.0,
+            "min_high": 419.45,
+            "max_low": 417.15,
+            "min_low": 401.85,
+            "common_overlap_low": 417.15,
+            "common_overlap_high": 419.45,
             "has_common_overlap": true,
-            "latest_close_breakout": true,
+            "latest_close_breakout": false,
             "previous_two_high": 430.0,
-            "previous_two_low": 417.15,
+            "previous_two_low": 404.25,
             "high_variation_pass": false,
             "low_variation_pass": false,
             "total_range_pass": false
           },
           "inside_candles": {
             "candles_checked": 3,
-            "mother_high": 428.2,
-            "mother_low": 419.55,
-            "inside_1_high": 430.0,
-            "inside_1_low": 417.15,
-            "inside_2_high": 427.0,
-            "inside_2_low": 404.25,
-            "lowest_inside_low": 404.25,
-            "mother_high_to_lowest_inside_low_gap_pct": 5.593,
+            "mother_high": 430.0,
+            "mother_low": 417.15,
+            "inside_1_high": 427.0,
+            "inside_1_low": 404.25,
+            "inside_2_high": 419.45,
+            "inside_2_low": 401.85,
+            "lowest_inside_low": 401.85,
+            "mother_high_to_lowest_inside_low_gap_pct": 6.547,
             "both_inside_mother_range": false,
-            "tightness_pass": true,
+            "tightness_pass": false,
             "max_gap_pct": 6.0
           },
           "ema21_support": {
-            "evaluated_candle_date": "2026-12-29",
-            "ema21": 401.76,
-            "ema21_lookback": 395.41,
+            "evaluated_candle_date": "2026-12-30",
+            "ema21": 402.09,
+            "ema21_lookback": 398.06,
             "ema_rising": true,
-            "ema_slope_pct_3_periods": 1.605,
-            "latest_low": 404.25,
-            "latest_close": 414.95,
-            "low_distance_pct": 0.62,
+            "ema_slope_pct_3_periods": 1.012,
+            "latest_low": 401.85,
+            "latest_close": 405.55,
+            "low_distance_pct": -0.06,
             "low_in_support_zone": true,
             "close_holds_ema": true,
             "candles_evaluated": 1,
