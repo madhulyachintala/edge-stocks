@@ -1,12 +1,864 @@
 {
-  "generated_at": "2027-01-01T17:14:47+05:30",
-  "source_scan_at": "2027-01-01T17:14:01+05:30",
-  "universe_count": 252,
+  "generated_at": "2027-01-02T03:26:13+05:30",
+  "source_scan_at": "2027-01-02T03:23:54+05:30",
+  "universe_count": 262,
   "latest_candle_date": "2027-01-01",
   "candle_date_counts": {
-    "2027-01-01": 251
+    "2027-01-01": 262
   },
   "repaired_candles": [
+    {
+      "symbol": "ACE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ACUTAAS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "AEROFLEX",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "AETHER",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "AFFLE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "AHCL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "AJANTPHARM",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "AKUMS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ALIVUS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ALLDIGI",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ANTELOPUS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "APOLLO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ARIS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ASIANENE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ASKAUTOLTD",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ASTRAL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ATHERENERG",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "AUBANK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "AUTOAXLES",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "AVALON",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "AVANTEL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "AYMSYNTEX",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "BALAJITELE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "BANKINDIA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "BDL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "BECTORFOOD",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "BEML",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "BHAGERIA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "BHEL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "BLUSPRING",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CANBK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CANHLIFE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CAPITALSFB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CARERATING",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CARTRADE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CHENNPETRO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CLSEL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "COFORGE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CONCORDBIO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CORONA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CPPLUS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CSBBANK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CUB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CUPID",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "CYIENTDLM",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "DATAMATICS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "DCBBANK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "DEEPAKNTR",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "DHANBANK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "DIACABS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "DIVGIITTS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "DOLLAR",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "E2E",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "EIHOTEL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ELGIEQUIP",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "EMCURE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ENRIN",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ENTERO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "EQUITASBNK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ESAFSFB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ETHOSLTD",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "EUREKAFORB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "EUROPRATIK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "EXPLEOSOL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "FINCABLES",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "FIRSTCRY",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "FLUOROCHEM",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "FORCEMOT",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "FOSECOIND",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "GAIL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "GALAPREC",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "GMBREW",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "GNA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "GOKULAGRO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "GOPAL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "GPPL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "GPTHEALTH",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "GRANULES",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "GRINDWELL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "GUJALKALI",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "GVT&D",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "HAPPYFORGE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "HEGAM",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "HFCL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "HINDCOPPER",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "HSCL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "IBULLSLTD",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "IDEAFORGE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "IFGLEXPOR",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "IGIL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "IGPL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "IKIO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "IKS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "INDIACEM",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "INDIANB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "INDOTECH",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "INDSWFTLAB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "INOXGREEN",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "IOB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "IOLCP",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "IRISDOREME",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ISGEC",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ITCHOTELS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "IVALUE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "IXIGO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "IZMO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "JASH",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "JGCHEM",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "JNKINDIA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "JSFB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "JUBLINGREA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "JUNIPER",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KABRAEXTRU",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KAJARIACER",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KDDL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KENNAMET",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KICL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KIOCL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KIRLPNU",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KKCL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KOVAI",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KPRMILL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KRISHNADEF",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KRN",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KROSS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "KTKBANK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "LALPATHLAB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "LENSKART",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "LMW",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "LOTUSDEV",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MACPOWER",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MAHABANK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MAHASTEEL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MANINDS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MANKIND",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MARINE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MASTERTR",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MATRIMONY",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MAYURUNIQ",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MBEL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MCX",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MEESHO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MENONBE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "METROPOLIS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MIDHANI",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MOREPENLAB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MOTHERSON",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MPSLTD",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MSPL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MSTCLTD",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MTARTECH",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "MTNL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "NAUKRI",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "NDRAUTO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "NEPHROPLUS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "NETWEB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "NEWGEN",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "NILKAMAL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "NINSYS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "NPST",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "NRL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "NSLNISP",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ONEPOINT",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ONESOURCE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ORCHPHARMA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ORISSAMINE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PARAS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PATANJALI",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PAYTM",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PETRONET",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PGHL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PINELABS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PNB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "POLICYBZR",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "POLYCAB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "POLYPLEX",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "POWERINDIA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PRABHA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PRAJIND",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PRICOLLTD",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PRINCEPIPE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PSB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PSPPROJECT",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PTCIL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "PWL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "QPOWER",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "QUADFUTURE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "RADICO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "RAJRATAN",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "RAYMONDLSL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "RGL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ROLEXRINGS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "ROTO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "RPEL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "RUBICON",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "RUSTOMJEE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SAGILITY",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SAILIFE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SAKAR",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SANDUMA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SANOFI",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SANSERA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SAREGAMA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SASKEN",
+      "date": "2027-01-01"
+    },
     {
       "symbol": "SBCL",
       "date": "2026-10-01"
@@ -202,13 +1054,209 @@
     {
       "symbol": "SBCL",
       "date": "2026-12-14"
+    },
+    {
+      "symbol": "SBCL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SENORES",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SESHAPAPER",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SETL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SGMART",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SHYAMMETL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SIGACHI",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SILVERTUC",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SIYSIL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SOMANYCERA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SONACOMS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SPORTKING",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "STYL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SUDEEPPHRM",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SUMMITSEC",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SUNTECK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SURAKSHA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SURYAROSNI",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SURYODAY",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SYNCOMF",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "SYRMA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "TALBROAUTO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "TANLA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "TATACONSUM",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "TATVA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "TDPOWERSYS",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "TEXRAIL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "THEJO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "TIMETECHNO",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "TITAGARH",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "TMB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "TRAVELFOOD",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "TTKHLTCARE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "TTKPRESTIG",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "TTML",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "UJJIVANSFB",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "UNIMECH",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "UNIONBANK",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "VENUSREM",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "VHL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "VIDHIING",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "VIJAYA",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "VINCOFE",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "VINDHYATEL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "VIYASH",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "VSSL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "VTL",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "WABAG",
+      "date": "2027-01-01"
+    },
+    {
+      "symbol": "YUKEN",
+      "date": "2027-01-01"
     }
   ],
-  "repaired_candle_count": 49,
+  "repaired_candle_count": 311,
   "counts": {
     "same_range": 1,
-    "inside_candles": 33,
-    "ema21_support": 46
+    "inside_candles": 34,
+    "ema21_support": 51
   },
   "setups": {
     "same_range": [
@@ -218,7 +1266,7 @@
         "close": 33.779998779296875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -279,7 +1327,7 @@
         "close": 246.8000030517578,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -338,7 +1386,7 @@
         "close": 1067.0,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -397,7 +1445,7 @@
         "close": 430.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -456,7 +1504,7 @@
         "close": 1145.699951171875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -515,7 +1563,7 @@
         "close": 2271.199951171875,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -574,7 +1622,7 @@
         "close": 721.6500244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -633,7 +1681,7 @@
         "close": 530.2999877929688,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -692,7 +1740,7 @@
         "close": 48.099998474121094,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -751,7 +1799,7 @@
         "close": 2637.89990234375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -810,7 +1858,7 @@
         "close": 192.22999572753906,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -869,7 +1917,7 @@
         "close": 341.20001220703125,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -928,7 +1976,7 @@
         "close": 969.0999755859375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -987,7 +2035,7 @@
         "close": 5592.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1046,7 +2094,7 @@
         "close": 6005.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1105,7 +2153,7 @@
         "close": 847.8499755859375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1164,7 +2212,7 @@
         "close": 177.77999877929688,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1223,7 +2271,7 @@
         "close": 160.02999877929688,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1282,7 +2330,7 @@
         "close": 1468.9000244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1341,7 +2389,7 @@
         "close": 1004.5,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1400,7 +2448,7 @@
         "close": 360.1000061035156,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1459,7 +2507,7 @@
         "close": 305.3999938964844,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1518,7 +2566,7 @@
         "close": 612.9000244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1577,7 +2625,7 @@
         "close": 385.29998779296875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1636,7 +2684,7 @@
         "close": 2392.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1690,12 +2738,71 @@
         }
       },
       {
+        "symbol": "PINELABS",
+        "name": "Pine Labs Ltd",
+        "close": 157.0399932861328,
+        "market_cap_category": "Small Cap",
+        "last_candle_date": "2027-01-01",
+        "last_candle_repaired": true,
+        "details": {
+          "same_range": {
+            "candles_checked": 3,
+            "high_variation_pct": 1.165,
+            "low_variation_pct": 1.626,
+            "total_range_pct": 4.077,
+            "max_high": 158.0,
+            "min_high": 156.16,
+            "max_low": 154.32,
+            "min_low": 151.81,
+            "common_overlap_low": 154.32,
+            "common_overlap_high": 156.16,
+            "has_common_overlap": true,
+            "latest_close_breakout": false,
+            "previous_two_high": 158.0,
+            "previous_two_low": 151.81,
+            "high_variation_pass": false,
+            "low_variation_pass": false,
+            "total_range_pass": true
+          },
+          "inside_candles": {
+            "candles_checked": 3,
+            "mother_high": 158.0,
+            "mother_low": 151.81,
+            "inside_1_high": 156.16,
+            "inside_1_low": 152.8,
+            "inside_2_high": 157.49,
+            "inside_2_low": 154.32,
+            "lowest_inside_low": 152.8,
+            "mother_high_to_lowest_inside_low_gap_pct": 3.291,
+            "both_inside_mother_range": true,
+            "tightness_pass": true,
+            "max_gap_pct": 6.0
+          },
+          "ema21_support": {
+            "evaluated_candle_date": "2027-01-01",
+            "ema21": 160.71,
+            "ema21_lookback": 162.19,
+            "ema_rising": false,
+            "ema_slope_pct_3_periods": -0.909,
+            "latest_low": 154.32,
+            "latest_close": 157.04,
+            "low_distance_pct": -3.98,
+            "low_in_support_zone": false,
+            "close_holds_ema": false,
+            "candles_evaluated": 1,
+            "ema_period": 21,
+            "ema_lookback_periods": 3,
+            "timeframe": "daily"
+          }
+        }
+      },
+      {
         "symbol": "POWERINDIA",
         "name": "Hitachi Energy India Ltd",
         "close": 30220.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1754,7 +2861,7 @@
         "close": 25210.0,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1813,7 +2920,7 @@
         "close": 5403.0,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1872,7 +2979,7 @@
         "close": 528.4000244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1931,7 +3038,7 @@
         "close": 793.9000244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -1990,7 +3097,7 @@
         "close": 1615.199951171875,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2049,7 +3156,7 @@
         "close": 1088.0999755859375,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2108,7 +3215,7 @@
         "close": 2025.800048828125,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2167,7 +3274,7 @@
         "close": 52.599998474121094,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2223,12 +3330,71 @@
     ],
     "ema21_support": [
       {
+        "symbol": "ACE",
+        "name": "Action Construction Equipment Limited",
+        "close": 1335.0999755859375,
+        "market_cap_category": "Small Cap",
+        "last_candle_date": "2027-01-01",
+        "last_candle_repaired": true,
+        "details": {
+          "same_range": {
+            "candles_checked": 3,
+            "high_variation_pct": 0.652,
+            "low_variation_pct": 2.558,
+            "total_range_pct": 5.638,
+            "max_high": 1364.0,
+            "min_high": 1355.1,
+            "max_low": 1325.1,
+            "min_low": 1291.2,
+            "common_overlap_low": 1325.1,
+            "common_overlap_high": 1355.1,
+            "has_common_overlap": true,
+            "latest_close_breakout": false,
+            "previous_two_high": 1364.0,
+            "previous_two_low": 1291.2,
+            "high_variation_pass": false,
+            "low_variation_pass": false,
+            "total_range_pass": true
+          },
+          "inside_candles": {
+            "candles_checked": 3,
+            "mother_high": 1362.8,
+            "mother_low": 1300.2,
+            "inside_1_high": 1364.0,
+            "inside_1_low": 1291.2,
+            "inside_2_high": 1355.1,
+            "inside_2_low": 1325.1,
+            "lowest_inside_low": 1291.2,
+            "mother_high_to_lowest_inside_low_gap_pct": 5.254,
+            "both_inside_mother_range": false,
+            "tightness_pass": true,
+            "max_gap_pct": 6.0
+          },
+          "ema21_support": {
+            "evaluated_candle_date": "2027-01-01",
+            "ema21": 1317.85,
+            "ema21_lookback": 1311.22,
+            "ema_rising": true,
+            "ema_slope_pct_3_periods": 0.506,
+            "latest_low": 1325.1,
+            "latest_close": 1335.1,
+            "low_distance_pct": 0.55,
+            "low_in_support_zone": true,
+            "close_holds_ema": true,
+            "candles_evaluated": 1,
+            "ema_period": 21,
+            "ema_lookback_periods": 3,
+            "timeframe": "daily"
+          }
+        }
+      },
+      {
         "symbol": "AEROFLEX",
         "name": "Aeroflex Industries Ltd",
         "close": 508.1499938964844,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2287,7 +3453,7 @@
         "close": 1681.0999755859375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2346,7 +3512,7 @@
         "close": 27.100000381469727,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2405,7 +3571,7 @@
         "close": 654.2999877929688,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2464,7 +3630,7 @@
         "close": 2104.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2523,7 +3689,7 @@
         "close": 968.7999877929688,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2582,7 +3748,7 @@
         "close": 1913.199951171875,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2641,7 +3807,7 @@
         "close": 2528.5,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2700,7 +3866,7 @@
         "close": 333.8500061035156,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2759,7 +3925,7 @@
         "close": 276.3500061035156,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2818,7 +3984,7 @@
         "close": 2271.199951171875,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2872,12 +4038,71 @@
         }
       },
       {
+        "symbol": "CORONA",
+        "name": "Corona Remedies Ltd",
+        "close": 2632.5,
+        "market_cap_category": "Small Cap",
+        "last_candle_date": "2027-01-01",
+        "last_candle_repaired": true,
+        "details": {
+          "same_range": {
+            "candles_checked": 3,
+            "high_variation_pct": 1.161,
+            "low_variation_pct": 0.544,
+            "total_range_pct": 3.488,
+            "max_high": 2670.0,
+            "min_high": 2639.0,
+            "max_low": 2594.1001,
+            "min_low": 2580.0,
+            "common_overlap_low": 2594.1001,
+            "common_overlap_high": 2639.0,
+            "has_common_overlap": true,
+            "latest_close_breakout": false,
+            "previous_two_high": 2654.3999,
+            "previous_two_low": 2593.2,
+            "high_variation_pass": false,
+            "low_variation_pass": true,
+            "total_range_pass": true
+          },
+          "inside_candles": {
+            "candles_checked": 3,
+            "mother_high": 2639.0,
+            "mother_low": 2594.1001,
+            "inside_1_high": 2654.3999,
+            "inside_1_low": 2593.2,
+            "inside_2_high": 2670.0,
+            "inside_2_low": 2580.0,
+            "lowest_inside_low": 2580.0,
+            "mother_high_to_lowest_inside_low_gap_pct": 2.236,
+            "both_inside_mother_range": false,
+            "tightness_pass": true,
+            "max_gap_pct": 6.0
+          },
+          "ema21_support": {
+            "evaluated_candle_date": "2027-01-01",
+            "ema21": 2575.48,
+            "ema21_lookback": 2557.16,
+            "ema_rising": true,
+            "ema_slope_pct_3_periods": 0.717,
+            "latest_low": 2580.0,
+            "latest_close": 2632.5,
+            "low_distance_pct": 0.18,
+            "low_in_support_zone": true,
+            "close_holds_ema": true,
+            "candles_evaluated": 1,
+            "ema_period": 21,
+            "ema_lookback_periods": 3,
+            "timeframe": "daily"
+          }
+        }
+      },
+      {
         "symbol": "CPPLUS",
         "name": "Aditya Infotech Ltd",
         "close": 4495.10009765625,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2936,7 +4161,7 @@
         "close": 1623.4000244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -2995,7 +4220,7 @@
         "close": 5592.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3054,7 +4279,7 @@
         "close": 1004.5,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3113,7 +4338,7 @@
         "close": 116.52999877929688,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3172,7 +4397,7 @@
         "close": 1031.9000244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3231,7 +4456,7 @@
         "close": 203.69000244140625,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3290,7 +4515,7 @@
         "close": 345.1499938964844,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3349,7 +4574,7 @@
         "close": 212.5,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3408,7 +4633,7 @@
         "close": 4578.60009765625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3467,7 +4692,7 @@
         "close": 729.7000122070312,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3526,7 +4751,7 @@
         "close": 7299.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3585,7 +4810,7 @@
         "close": 1245.9000244140625,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3639,12 +4864,71 @@
         }
       },
       {
+        "symbol": "LENSKART",
+        "name": "Lenskart Solutions Ltd",
+        "close": 730.0,
+        "market_cap_category": "Large Cap",
+        "last_candle_date": "2027-01-01",
+        "last_candle_repaired": true,
+        "details": {
+          "same_range": {
+            "candles_checked": 3,
+            "high_variation_pct": 2.013,
+            "low_variation_pct": 0.649,
+            "total_range_pct": 4.62,
+            "max_high": 745.0,
+            "min_high": 730.0,
+            "max_low": 716.75,
+            "min_low": 712.1,
+            "common_overlap_low": 716.75,
+            "common_overlap_high": 730.0,
+            "has_common_overlap": true,
+            "latest_close_breakout": false,
+            "previous_two_high": 745.0,
+            "previous_two_low": 716.25,
+            "high_variation_pass": false,
+            "low_variation_pass": false,
+            "total_range_pass": true
+          },
+          "inside_candles": {
+            "candles_checked": 3,
+            "mother_high": 745.0,
+            "mother_low": 716.75,
+            "inside_1_high": 744.95,
+            "inside_1_low": 716.25,
+            "inside_2_high": 730.0,
+            "inside_2_low": 712.1,
+            "lowest_inside_low": 712.1,
+            "mother_high_to_lowest_inside_low_gap_pct": 4.416,
+            "both_inside_mother_range": false,
+            "tightness_pass": true,
+            "max_gap_pct": 6.0
+          },
+          "ema21_support": {
+            "evaluated_candle_date": "2027-01-01",
+            "ema21": 720.86,
+            "ema21_lookback": 717.33,
+            "ema_rising": true,
+            "ema_slope_pct_3_periods": 0.493,
+            "latest_low": 712.1,
+            "latest_close": 730.0,
+            "low_distance_pct": -1.22,
+            "low_in_support_zone": true,
+            "close_holds_ema": true,
+            "candles_evaluated": 1,
+            "ema_period": 21,
+            "ema_lookback_periods": 3,
+            "timeframe": "daily"
+          }
+        }
+      },
+      {
         "symbol": "MANKIND",
         "name": "Mankind Pharma Ltd",
         "close": 2835.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3703,7 +4987,7 @@
         "close": 7081.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3757,12 +5041,71 @@
         }
       },
       {
+        "symbol": "NEPHROPLUS",
+        "name": "Nephrocare Health Services Ltd",
+        "close": 685.25,
+        "market_cap_category": "Small Cap",
+        "last_candle_date": "2027-01-01",
+        "last_candle_repaired": true,
+        "details": {
+          "same_range": {
+            "candles_checked": 3,
+            "high_variation_pct": 0.812,
+            "low_variation_pct": 2.346,
+            "total_range_pct": 5.715,
+            "max_high": 702.0,
+            "min_high": 696.3,
+            "max_low": 680.0,
+            "min_low": 664.05,
+            "common_overlap_low": 680.0,
+            "common_overlap_high": 696.3,
+            "has_common_overlap": true,
+            "latest_close_breakout": false,
+            "previous_two_high": 697.5,
+            "previous_two_low": 664.05,
+            "high_variation_pass": false,
+            "low_variation_pass": false,
+            "total_range_pass": true
+          },
+          "inside_candles": {
+            "candles_checked": 3,
+            "mother_high": 697.5,
+            "mother_low": 670.15,
+            "inside_1_high": 696.3,
+            "inside_1_low": 664.05,
+            "inside_2_high": 702.0,
+            "inside_2_low": 680.0,
+            "lowest_inside_low": 664.05,
+            "mother_high_to_lowest_inside_low_gap_pct": 4.796,
+            "both_inside_mother_range": false,
+            "tightness_pass": true,
+            "max_gap_pct": 6.0
+          },
+          "ema21_support": {
+            "evaluated_candle_date": "2027-01-01",
+            "ema21": 681.56,
+            "ema21_lookback": 680.03,
+            "ema_rising": true,
+            "ema_slope_pct_3_periods": 0.225,
+            "latest_low": 680.0,
+            "latest_close": 685.25,
+            "low_distance_pct": -0.23,
+            "low_in_support_zone": true,
+            "close_holds_ema": true,
+            "candles_evaluated": 1,
+            "ema_period": 21,
+            "ema_lookback_periods": 3,
+            "timeframe": "daily"
+          }
+        }
+      },
+      {
         "symbol": "NINSYS",
         "name": "NINtec Systems Ltd",
         "close": 1418.0999755859375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3821,7 +5164,7 @@
         "close": 211.6199951171875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3880,7 +5223,7 @@
         "close": 1708.0,
         "market_cap_category": "Large Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3939,7 +5282,7 @@
         "close": 5764.5,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -3998,7 +5341,7 @@
         "close": 1276.0,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4052,12 +5395,71 @@
         }
       },
       {
+        "symbol": "PWL",
+        "name": "Physicswallah Ltd",
+        "close": 143.97000122070312,
+        "market_cap_category": "Mid Cap",
+        "last_candle_date": "2027-01-01",
+        "last_candle_repaired": true,
+        "details": {
+          "same_range": {
+            "candles_checked": 3,
+            "high_variation_pct": 3.836,
+            "low_variation_pct": 0.107,
+            "total_range_pct": 6.5,
+            "max_high": 149.11,
+            "min_high": 143.39,
+            "max_low": 140.16,
+            "min_low": 140.01,
+            "common_overlap_low": 140.16,
+            "common_overlap_high": 143.39,
+            "has_common_overlap": true,
+            "latest_close_breakout": false,
+            "previous_two_high": 149.11,
+            "previous_two_low": 140.03,
+            "high_variation_pass": false,
+            "low_variation_pass": true,
+            "total_range_pass": false
+          },
+          "inside_candles": {
+            "candles_checked": 3,
+            "mother_high": 149.11,
+            "mother_low": 140.03,
+            "inside_1_high": 143.39,
+            "inside_1_low": 140.16,
+            "inside_2_high": 145.85,
+            "inside_2_low": 140.01,
+            "lowest_inside_low": 140.01,
+            "mother_high_to_lowest_inside_low_gap_pct": 6.103,
+            "both_inside_mother_range": false,
+            "tightness_pass": false,
+            "max_gap_pct": 6.0
+          },
+          "ema21_support": {
+            "evaluated_candle_date": "2027-01-01",
+            "ema21": 141.69,
+            "ema21_lookback": 141.34,
+            "ema_rising": true,
+            "ema_slope_pct_3_periods": 0.246,
+            "latest_low": 140.01,
+            "latest_close": 143.97,
+            "low_distance_pct": -1.18,
+            "low_in_support_zone": true,
+            "close_holds_ema": true,
+            "candles_evaluated": 1,
+            "ema_period": 21,
+            "ema_lookback_periods": 3,
+            "timeframe": "daily"
+          }
+        }
+      },
+      {
         "symbol": "QPOWER",
         "name": "Quality Power Electrical Equipments Ltd",
         "close": 1742.9000244140625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4116,7 +5518,7 @@
         "close": 463.79998779296875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4175,7 +5577,7 @@
         "close": 2029.5,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4234,7 +5636,7 @@
         "close": 411.0,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4293,7 +5695,7 @@
         "close": 2116.800048828125,
         "market_cap_category": "Mid Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4352,7 +5754,7 @@
         "close": 2267.10009765625,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4411,7 +5813,7 @@
         "close": 1254.800048828125,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4470,7 +5872,7 @@
         "close": 318.25,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4529,7 +5931,7 @@
         "close": 458.29998779296875,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4588,7 +5990,7 @@
         "close": 114.83000183105469,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4647,7 +6049,7 @@
         "close": 2025.800048828125,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4706,7 +6108,7 @@
         "close": 213.11000061035156,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4765,7 +6167,7 @@
         "close": 1956.5,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4824,7 +6226,7 @@
         "close": 1579.0999755859375,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4883,7 +6285,7 @@
         "close": 410.25,
         "market_cap_category": "Small Cap",
         "last_candle_date": "2027-01-01",
-        "last_candle_repaired": false,
+        "last_candle_repaired": true,
         "details": {
           "same_range": {
             "candles_checked": 3,
@@ -4942,15 +6344,15 @@
     "latest_candle_date": "2026-12-28",
     "latest_week_end_date": "2027-01-01",
     "candle_date_counts": {
-      "2026-12-28": 252
+      "2026-12-28": 262
     },
-    "symbols_with_data": 252,
-    "symbols_requested": 252,
+    "symbols_with_data": 262,
+    "symbols_requested": 262,
     "data_warnings": [],
     "counts": {
       "same_range": 1,
       "inside_candles": 1,
-      "ema10_support": 35
+      "ema10_support": 40
     },
     "setups": {
       "same_range": [
@@ -6003,6 +7405,122 @@
           }
         },
         {
+          "symbol": "KRISHNADEF",
+          "name": "Krishna Defence & Allied Industries Ltd",
+          "close": 1421.800048828125,
+          "market_cap_category": "Small Cap",
+          "last_candle_date": "2026-12-28",
+          "details": {
+            "same_range": {
+              "candles_checked": 3,
+              "high_variation_pct": 6.329,
+              "low_variation_pct": 8.301,
+              "total_range_pct": 18.357,
+              "max_high": 1599.0,
+              "min_high": 1497.8,
+              "max_low": 1473.3,
+              "min_low": 1351.0,
+              "common_overlap_low": 1473.3,
+              "common_overlap_high": 1497.8,
+              "has_common_overlap": true,
+              "latest_close_breakout": false,
+              "previous_two_high": 1599.0,
+              "previous_two_low": 1420.0,
+              "high_variation_pass": false,
+              "low_variation_pass": false,
+              "total_range_pass": false
+            },
+            "inside_candles": {
+              "candles_checked": 3,
+              "mother_high": 1520.0,
+              "mother_low": 1420.0,
+              "inside_1_high": 1599.0,
+              "inside_1_low": 1473.3,
+              "inside_2_high": 1497.8,
+              "inside_2_low": 1351.0,
+              "lowest_inside_low": 1351.0,
+              "mother_high_to_lowest_inside_low_gap_pct": 11.118,
+              "both_inside_mother_range": false,
+              "tightness_pass": false,
+              "max_gap_pct": 6.0
+            },
+            "ema10_support": {
+              "evaluated_candle_date": "2026-12-28",
+              "ema10": 1376.34,
+              "ema10_lookback": 1303.11,
+              "ema_rising": true,
+              "ema_slope_pct_3_periods": 5.62,
+              "latest_low": 1351.0,
+              "latest_close": 1421.8,
+              "low_distance_pct": -1.84,
+              "low_in_support_zone": true,
+              "close_holds_ema": true,
+              "candles_evaluated": 1,
+              "ema_period": 10,
+              "ema_lookback_periods": 3,
+              "timeframe": "weekly"
+            }
+          }
+        },
+        {
+          "symbol": "LENSKART",
+          "name": "Lenskart Solutions Ltd",
+          "close": 730.0,
+          "market_cap_category": "Large Cap",
+          "last_candle_date": "2026-12-28",
+          "details": {
+            "same_range": {
+              "candles_checked": 3,
+              "high_variation_pct": 2.349,
+              "low_variation_pct": 1.972,
+              "total_range_pct": 7.04,
+              "max_high": 745.0,
+              "min_high": 727.5,
+              "max_low": 710.0,
+              "min_low": 696.0,
+              "common_overlap_low": 710.0,
+              "common_overlap_high": 727.5,
+              "has_common_overlap": true,
+              "latest_close_breakout": false,
+              "previous_two_high": 736.2,
+              "previous_two_low": 696.0,
+              "high_variation_pass": false,
+              "low_variation_pass": false,
+              "total_range_pass": false
+            },
+            "inside_candles": {
+              "candles_checked": 3,
+              "mother_high": 736.2,
+              "mother_low": 710.0,
+              "inside_1_high": 727.5,
+              "inside_1_low": 696.0,
+              "inside_2_high": 745.0,
+              "inside_2_low": 704.85,
+              "lowest_inside_low": 696.0,
+              "mother_high_to_lowest_inside_low_gap_pct": 5.46,
+              "both_inside_mother_range": false,
+              "tightness_pass": true,
+              "max_gap_pct": 6.0
+            },
+            "ema10_support": {
+              "evaluated_candle_date": "2026-12-28",
+              "ema10": 712.34,
+              "ema10_lookback": 702.72,
+              "ema_rising": true,
+              "ema_slope_pct_3_periods": 1.369,
+              "latest_low": 704.85,
+              "latest_close": 730.0,
+              "low_distance_pct": -1.05,
+              "low_in_support_zone": true,
+              "close_holds_ema": true,
+              "candles_evaluated": 1,
+              "ema_period": 10,
+              "ema_lookback_periods": 3,
+              "timeframe": "weekly"
+            }
+          }
+        },
+        {
           "symbol": "LMW",
           "name": "LMW Ltd",
           "close": 18525.0,
@@ -6235,6 +7753,64 @@
           }
         },
         {
+          "symbol": "MEESHO",
+          "name": "Meesho Ltd",
+          "close": 289.1499938964844,
+          "market_cap_category": "Large Cap",
+          "last_candle_date": "2026-12-28",
+          "details": {
+            "same_range": {
+              "candles_checked": 3,
+              "high_variation_pct": 8.263,
+              "low_variation_pct": 2.456,
+              "total_range_pct": 15.73,
+              "max_high": 296.5,
+              "min_high": 272.0,
+              "max_low": 262.65,
+              "min_low": 256.2,
+              "common_overlap_low": 262.65,
+              "common_overlap_high": 272.0,
+              "has_common_overlap": true,
+              "latest_close_breakout": true,
+              "previous_two_high": 273.2,
+              "previous_two_low": 256.2,
+              "high_variation_pass": false,
+              "low_variation_pass": false,
+              "total_range_pass": false
+            },
+            "inside_candles": {
+              "candles_checked": 3,
+              "mother_high": 272.0,
+              "mother_low": 256.2,
+              "inside_1_high": 273.2,
+              "inside_1_low": 260.0,
+              "inside_2_high": 296.5,
+              "inside_2_low": 262.65,
+              "lowest_inside_low": 260.0,
+              "mother_high_to_lowest_inside_low_gap_pct": 4.412,
+              "both_inside_mother_range": false,
+              "tightness_pass": true,
+              "max_gap_pct": 6.0
+            },
+            "ema10_support": {
+              "evaluated_candle_date": "2026-12-28",
+              "ema10": 260.33,
+              "ema10_lookback": 247.01,
+              "ema_rising": true,
+              "ema_slope_pct_3_periods": 5.39,
+              "latest_low": 262.65,
+              "latest_close": 289.15,
+              "low_distance_pct": 0.89,
+              "low_in_support_zone": true,
+              "close_holds_ema": true,
+              "candles_evaluated": 1,
+              "ema_period": 10,
+              "ema_lookback_periods": 3,
+              "timeframe": "weekly"
+            }
+          }
+        },
+        {
           "symbol": "MENONBE",
           "name": "Menon Bearings Limited",
           "close": 371.75,
@@ -6399,6 +7975,64 @@
               "latest_low": 752.0,
               "latest_close": 793.15,
               "low_distance_pct": 1.74,
+              "low_in_support_zone": true,
+              "close_holds_ema": true,
+              "candles_evaluated": 1,
+              "ema_period": 10,
+              "ema_lookback_periods": 3,
+              "timeframe": "weekly"
+            }
+          }
+        },
+        {
+          "symbol": "NEPHROPLUS",
+          "name": "Nephrocare Health Services Ltd",
+          "close": 685.25,
+          "market_cap_category": "Small Cap",
+          "last_candle_date": "2026-12-28",
+          "details": {
+            "same_range": {
+              "candles_checked": 3,
+              "high_variation_pct": 2.183,
+              "low_variation_pct": 0.636,
+              "total_range_pct": 7.612,
+              "max_high": 714.6,
+              "min_high": 699.0,
+              "max_low": 668.3,
+              "min_low": 664.05,
+              "common_overlap_low": 668.3,
+              "common_overlap_high": 699.0,
+              "has_common_overlap": true,
+              "latest_close_breakout": false,
+              "previous_two_high": 701.05,
+              "previous_two_low": 665.6,
+              "high_variation_pass": false,
+              "low_variation_pass": false,
+              "total_range_pass": false
+            },
+            "inside_candles": {
+              "candles_checked": 3,
+              "mother_high": 699.0,
+              "mother_low": 665.6,
+              "inside_1_high": 701.05,
+              "inside_1_low": 668.3,
+              "inside_2_high": 714.6,
+              "inside_2_low": 664.05,
+              "lowest_inside_low": 664.05,
+              "mother_high_to_lowest_inside_low_gap_pct": 5.0,
+              "both_inside_mother_range": false,
+              "tightness_pass": true,
+              "max_gap_pct": 6.0
+            },
+            "ema10_support": {
+              "evaluated_candle_date": "2026-12-28",
+              "ema10": 672.2,
+              "ema10_lookback": 658.26,
+              "ema_rising": true,
+              "ema_slope_pct_3_periods": 2.117,
+              "latest_low": 664.05,
+              "latest_close": 685.25,
+              "low_distance_pct": -1.21,
               "low_in_support_zone": true,
               "close_holds_ema": true,
               "candles_evaluated": 1,
@@ -6747,6 +8381,64 @@
               "latest_low": 24600.0,
               "latest_close": 25210.0,
               "low_distance_pct": -1.94,
+              "low_in_support_zone": true,
+              "close_holds_ema": true,
+              "candles_evaluated": 1,
+              "ema_period": 10,
+              "ema_lookback_periods": 3,
+              "timeframe": "weekly"
+            }
+          }
+        },
+        {
+          "symbol": "PWL",
+          "name": "Physicswallah Ltd",
+          "close": 143.97000122070312,
+          "market_cap_category": "Mid Cap",
+          "last_candle_date": "2026-12-28",
+          "details": {
+            "same_range": {
+              "candles_checked": 3,
+              "high_variation_pct": 0.879,
+              "low_variation_pct": 1.522,
+              "total_range_pct": 8.712,
+              "max_high": 149.11,
+              "min_high": 147.8,
+              "max_low": 139.28,
+              "min_low": 137.16,
+              "common_overlap_low": 139.28,
+              "common_overlap_high": 147.8,
+              "has_common_overlap": true,
+              "latest_close_breakout": false,
+              "previous_two_high": 148.8,
+              "previous_two_low": 137.16,
+              "high_variation_pass": false,
+              "low_variation_pass": false,
+              "total_range_pass": false
+            },
+            "inside_candles": {
+              "candles_checked": 3,
+              "mother_high": 147.8,
+              "mother_low": 137.16,
+              "inside_1_high": 148.8,
+              "inside_1_low": 138.72,
+              "inside_2_high": 149.11,
+              "inside_2_low": 139.28,
+              "lowest_inside_low": 138.72,
+              "mother_high_to_lowest_inside_low_gap_pct": 6.143,
+              "both_inside_mother_range": false,
+              "tightness_pass": false,
+              "max_gap_pct": 6.0
+            },
+            "ema10_support": {
+              "evaluated_candle_date": "2026-12-28",
+              "ema10": 138.94,
+              "ema10_lookback": 134.87,
+              "ema_rising": true,
+              "ema_slope_pct_3_periods": 3.023,
+              "latest_low": 139.28,
+              "latest_close": 143.97,
+              "low_distance_pct": 0.24,
               "low_in_support_zone": true,
               "close_holds_ema": true,
               "candles_evaluated": 1,
@@ -7148,7 +8840,5 @@
       "close_at_or_above_ema": true
     }
   },
-  "errors": [
-    "No daily OHLC data returned for ACE"
-  ]
+  "errors": []
 }
